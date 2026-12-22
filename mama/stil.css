@@ -1,0 +1,6 @@
+/* Mama: Das Foto ist die Postkarte des Tages und läuft über die ganze Breite. */
+:root { --grund: #f2f6f1; --tinte: #20302a; --leise: #56685f; --linie: #d5e0d6; --farbe: #1f5c4a; --hell: #e0ebe1; --akzent: #b03a5b; }
+.datum { color: var(--farbe); font-weight: 500; }
+.gruss { background: #fff; }
+.wunsch { margin-top: 8px; }
+.wunsch .innen { border-top: 1px solid var(--linie); margin: 0 var(--rand); padding: 26px 0; }

@@ -1,0 +1,137 @@
+{
+ "v": 3,
+ "createdOnFiles": {
+  "v": 1,
+  "at": "2026-12-20T09:00:00Z"
+ },
+ "title": "Entwurf Eltern-Apps",
+ "launch": {
+  "view": "focused",
+  "file": "Niklas.dc.html"
+ },
+ "pages": [],
+ "boards": {
+  "Main.dc.html": {
+   "x": 0,
+   "y": 0,
+   "w": 390,
+   "h": 2850,
+   "title": "Brigittes Crimson 1: Dienstagmorgen",
+   "is_interactive": true
+  },
+  "Mama-lesen.dc.html": {
+   "x": 470,
+   "y": 0,
+   "w": 390,
+   "h": 2850,
+   "title": "Brigittes Crimson 2: Tipp entfernt, Lied läuft",
+   "is_interactive": true
+  },
+  "Papa.dc.html": {
+   "x": 0,
+   "y": 3270,
+   "w": 390,
+   "h": 2810,
+   "title": "Martins Postille 1: Dienstagmorgen",
+   "is_interactive": true
+  },
+  "Papa-geloest.dc.html": {
+   "x": 470,
+   "y": 3270,
+   "w": 390,
+   "h": 2810,
+   "title": "Martins Postille 2: Quiz gelöst, Konzert entfernt",
+   "is_interactive": true
+  },
+  "Niklas.dc.html": {
+   "x": 0,
+   "y": 6600,
+   "w": 1440,
+   "h": 1440,
+   "title": "Du 1: Plan für sieben Tage",
+   "is_interactive": true,
+   "expand": "fill"
+  },
+  "Niklas-ersetzt.dc.html": {
+   "x": 1520,
+   "y": 6600,
+   "w": 1440,
+   "h": 1440,
+   "title": "Du 2: Witz abgelehnt mit Grund, Quiz verschoben",
+   "is_interactive": true,
+   "expand": "fill"
+  }
+ },
+ "order": [
+  "Main.dc.html",
+  "Mama-lesen.dc.html",
+  "Papa.dc.html",
+  "Papa-geloest.dc.html",
+  "Niklas.dc.html",
+  "Niklas-ersetzt.dc.html"
+ ],
+ "notes": {
+  "t1": {
+   "x": 0,
+   "y": -260,
+   "text": "Brigittes Crimson: Boston, Musik, Harvard, Forschung, Postkarte, Kultur",
+   "kind": "title1",
+   "maxW": 860
+  },
+  "t2": {
+   "x": 0,
+   "y": 3010,
+   "text": "Martins Postille: Boston, Musik, Harvard, Quiz, Witz, Konzerte",
+   "kind": "title1",
+   "maxW": 860
+  },
+  "t3": {
+   "x": 0,
+   "y": 6340,
+   "text": "Du: der Plan für sieben Tage",
+   "kind": "title1",
+   "maxW": 2960
+  },
+  "p1": {
+   "x": 940,
+   "y": 0,
+   "w": 400,
+   "text": "Design\nBrigittes Crimson ist an den Harvard Crimson angelehnt: Serifenschrift, Crimson-Rot, weißes Papier. Martins Postille ist an welt.de angelehnt: Blau mit Orange, kräftige Überschriften. Übernommen sind nur Farben und Schriftcharakter, kein Logo, kein Schriftzug, kein Originallayout. Fotos frei lizenziert, keine Zeichnungen.\n\nOffen: Beide Seiten sind jetzt gut dreieinhalb Bildschirme lang. Passt das?",
+   "fill": "pink",
+   "size": "m"
+  },
+  "p2": {
+   "x": 940,
+   "y": 520,
+   "w": 400,
+   "text": "User Flow\nBeide scrollen einmal durch. Keine Emojis, keine Sprachnachrichten. Bei Kulturtipps und Konzerten gibt es „Entfernen“, dann rückt ein neuer Vorschlag nach. Martin tippt beim Quiz eine von vier Antworten.\nDas Lied des Tages spielt mit einem Tipp in der App, als Ausschnitt von 30 Sekunden. Beide haben kein Spotify-Konto, ohne Konto spielt der Player nur diese Vorschau. Im Entwurf ist er gezeichnet.",
+   "fill": "blue",
+   "size": "m"
+  },
+  "p3": {
+   "x": 940,
+   "y": 1040,
+   "w": 400,
+   "text": "Module, in dieser Reihenfolge\nBrigitte: Boston, Lied des Tages, Heute in Harvard, Forschung aus Harvard oder MIT, Postkarte, drei Kulturtipps in Münster.\nMartin: Boston, Lied des Tages, Heute in Harvard, Quiz aus seiner Zeit, Herrenwitz, drei Konzerte im Großraum Münster.\nBrigittes Kultur steht am Ende, wie Martins Konzerte (mit dir abgestimmt).\nHeute in Harvard: jeden Tag die wichtigste öffentliche Veranstaltung, mit der Uhrzeit in Boston und bei uns.\nBoston: Beacon Hill, North End, Charlestown, Chinatown, Cambridge, Somerville, Cape Cod, Cape Ann. Neuer Tag um 6 Uhr deutscher Zeit.\n\nOffen: Brigittes Lieder haben alle mit Boston zu tun. Welche Musik mag sie?",
+   "fill": "orange",
+   "size": "m"
+  },
+  "p4": {
+   "x": 940,
+   "y": 1700,
+   "w": 400,
+   "text": "Content\nTermine, Quiz und Lieder sind echt und geprüft, Stand 22.12. Fotos von Wikimedia Commons mit Lizenz.\nHarvard: aus deiner Free Food Map, frisch gelaufen in einer Kopie, dein Repo ist unberührt. Dazu die Seiten der Museen geprüft: Vom 24. bis 28.12. sind Naturkunde- und Peabody-Museum zu, die Free Food Map listet sie trotzdem. Am 25.12. hat ganz Harvard zu.\nPostkarten: Sprüche wie aus dem Kartenständer, gefunden bei debeste.de.\nWitze komplett neu: gewagter, zweideutig, aus seiner Welt (Juristen, Dom, Fußball, Stones, Kneipe), nie über das Alter, nie gemein.\nDie Konzertwoche ist dünn: BAP war schon am 15.12. in Münster, die Donots-Abende in Osnabrück sind ausverkauft, ein Stones-Tribute gibt es erst wieder im neuen Jahr.",
+   "fill": "green",
+   "size": "m"
+  },
+  "p5": {
+   "x": 3040,
+   "y": 6600,
+   "w": 400,
+   "fill": "yellow",
+   "size": "m",
+   "text": "Dein Plan, nur am Laptop\nTippe einen Beitrag an, rechts siehst du ihn ganz. Verschieben tauscht ihn mit dem Beitrag am Zieltag. Ablehnen geht nur mit Grund: einen oder mehrere antippen oder einen eigenen schreiben. Dann legt Claude einen neuen hin, markiert mit „neu“.\nUnten unter „Deine Gründe“ sammelt sich alles, auch was Brigitte und Martin selbst entfernt haben. Danach richtet Claude die nächsten Vorschläge.\nKultur und Konzerte hängen am Datum, dort lehnst du einzelne Termine ab."
+  }
+ },
+ "designSystems": []
+}

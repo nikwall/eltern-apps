@@ -1,0 +1,150 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<title>Martins Postille</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;600;700;800&amp;family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&amp;display=swap">
+<style>
+body{margin:0}
+a:hover{color:#f18825}
+</style>
+</helmet>
+<div style="width: 390px; height: 2810px; box-sizing: border-box; overflow: hidden; background: #ededed; color: #1d1d1d; font-family: Figtree, Arial, sans-serif">
+<header style="background: #003a5a; color: #ffffff">
+<div style="padding: 52px 16px 12px; display: flex; flex-direction: column; gap: 4px">
+<h1 style="margin: 0; font-family: Figtree, Arial, sans-serif; font-size: 31px; line-height: 1; font-weight: 800; letter-spacing: -0.01em">Martins Postille</h1>
+<p style="margin: 0; font-size: 14px; color: #d3e2ec">Dienstag, 22. Dezember 2026</p>
+</div>
+<nav aria-label="Rubriken" style="display: flex; justify-content: space-between; padding: 0 16px; background: #004a73; font-size: 12px; font-weight: 800; letter-spacing: 0.04em; text-transform: uppercase"><a href="#boston2" style="display: inline-flex; align-items: center; min-height: 44px; padding: 0 2px; color: #ffffff; text-decoration: none; border-bottom: 3px solid #f18825; box-sizing: border-box">Boston</a><a href="#musik2" style="display: inline-flex; align-items: center; min-height: 44px; padding: 0 2px; color: #ffffff; text-decoration: none; border-bottom: 3px solid transparent; box-sizing: border-box">Musik</a><a href="#harvard2" style="display: inline-flex; align-items: center; min-height: 44px; padding: 0 2px; color: #ffffff; text-decoration: none; border-bottom: 3px solid transparent; box-sizing: border-box">Harvard</a><a href="#quiz" style="display: inline-flex; align-items: center; min-height: 44px; padding: 0 2px; color: #ffffff; text-decoration: none; border-bottom: 3px solid transparent; box-sizing: border-box">Quiz</a><a href="#witz" style="display: inline-flex; align-items: center; min-height: 44px; padding: 0 2px; color: #ffffff; text-decoration: none; border-bottom: 3px solid transparent; box-sizing: border-box">Witz</a><a href="#konzerte" style="display: inline-flex; align-items: center; min-height: 44px; padding: 0 2px; color: #ffffff; text-decoration: none; border-bottom: 3px solid transparent; box-sizing: border-box">Konzerte</a></nav>
+</header>
+<div style="display: flex; flex-direction: column; gap: 10px; padding: 10px 0 0">
+<section id="boston2" style="display: flex; flex-direction: column; gap: 10px; padding: 18px 16px; background: #ffffff; padding-top: 0">
+<img src="/_blob/1d74560f9dd5b1d27f1083faaf6daa3c" alt="Paul Revere House in Boston, ein dunkles Holzhaus mit Sprossenfenstern" style="display: block; width: 390px; height: 304px; margin: 0 -16px; object-fit: cover">
+<p style="margin: 0; font-family: Figtree, Arial, sans-serif; font-size: 13px; line-height: 1.4; color: #4d4d4d">Foto: Crisco 1492, CC BY-SA 4.0, Wikimedia Commons</p>
+<p style="margin: 0; font-family: Figtree, Arial, sans-serif; font-size: 12px; font-weight: 700; letter-spacing: 0.04em; text-transform: uppercase; color: #003a5a">Boston, Stück für Stück · North End</p>
+<h2 style="margin: 0; font-family: Figtree, Arial, sans-serif; font-size: 24px; line-height: 1.18; font-weight: 800; color: #1d1d1d">Paul Revere House</h2>
+<p style="margin: 0; font-family: Figtree, Arial, sans-serif; font-size: 18px; line-height: 1.45; color: #1d1d1d">Gebaut um 1680, das älteste Haus der Innenstadt. Paul Revere wohnte hier von 1770 bis 1800.</p>
+<p style="margin: 0; font-size: 15px; font-weight: 700; color: #003a5a">Morgen: Charlestown</p>
+</section>
+<section id="musik2" style="display: flex; flex-direction: column; gap: 10px; padding: 18px 16px; background: #ffffff">
+<p style="margin: 0; font-family: Figtree, Arial, sans-serif; font-size: 12px; font-weight: 700; letter-spacing: 0.04em; text-transform: uppercase; color: #003a5a">Das Lied zum Tag</p>
+<div style="display: flex; flex-direction: column; gap: 12px; padding: 14px; background: #003a5a; color: #ffffff; border-radius: 10px">
+<div style="display: flex; align-items: center; gap: 14px">
+<button onClick="{{ spiel }}" aria-label="{{ playLabel }}" style="flex: none; display: flex; align-items: center; justify-content: center; width: 52px; height: 52px; padding: 0; border: none; border-radius: 26px; background: #f18825; color: #003a5a; cursor: pointer"><sc-if value="{{ pausiert }}" hint-placeholder-val="{{ true }}"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24"><path d="M8 5.5v13l10.5-6.5z" fill="currentColor"/></svg></sc-if><sc-if value="{{ spielt }}" hint-placeholder-val="{{ false }}"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24"><path d="M7 5h3.5v14H7zM13.5 5H17v14h-3.5z" fill="currentColor"/></svg></sc-if></button>
+<div style="display: flex; flex-direction: column; gap: 2px; min-width: 0">
+<p style="margin: 0; font-family: Figtree, Arial, sans-serif; font-size: 18px; line-height: 1.2; font-weight: 700">Winter</p>
+<p style="margin: 0; font-family: Figtree, Arial, sans-serif; font-size: 14px; color: #d3e2ec">The Rolling Stones · 1973</p>
+</div>
+</div>
+<div style="display: flex; align-items: center; gap: 10px; font-family: Figtree, Arial, sans-serif; font-size: 12px; color: #d3e2ec">
+<span>{{ zeit }}</span>
+<div style="flex: 1; height: 4px; border-radius: 2px; background: #2b5d7a"><div style="width: {{ balken }}; height: 4px; border-radius: 2px; background: #f18825"></div></div>
+<span>30 Sekunden, Spotify</span>
+</div>
+</div>
+<p style="margin: 0; font-family: Figtree, Arial, sans-serif; font-size: 18px; line-height: 1.45; color: #1d1d1d">Aus „Goats Head Soup“. Mick Taylor spielt die Leadgitarre.</p>
+</section>
+<section id="harvard2" style="display: flex; flex-direction: column; gap: 10px; padding: 18px 16px; background: #ffffff">
+<p style="margin: 0; font-family: Figtree, Arial, sans-serif; font-size: 12px; font-weight: 700; letter-spacing: 0.04em; text-transform: uppercase; color: #003a5a">Heute in Harvard</p>
+<h2 style="margin: 0; font-family: Figtree, Arial, sans-serif; font-size: 24px; line-height: 1.18; font-weight: 800; color: #1d1d1d">On Location: Drawing the Outdoors</h2>
+<p style="margin: 0; font-size: 15px; font-weight: 700; color: #003a5a">Heute 10 bis 17 Uhr, bei uns 16 bis 23 Uhr</p>
+<p style="margin: 0; font-family: Figtree, Arial, sans-serif; font-size: 13px; line-height: 1.4; color: #4d4d4d">Harvard Art Museums, 32 Quincy Street · Eintritt frei</p>
+<p style="margin: 0; font-family: Figtree, Arial, sans-serif; font-size: 18px; line-height: 1.45; color: #1d1d1d">Rund 140 Zeichnungen, Aquarelle und Pastelle, die unter freiem Himmel entstanden sind: von Turner, Constable, Courbet, Manet, Morisot, Cézanne und van Gogh. Noch bis 17. Januar.</p>
+<p style="margin: 0; font-family: Figtree, Arial, sans-serif; font-size: 13px; line-height: 1.4; color: #4d4d4d">Quelle: harvardartmuseums.org</p>
+</section>
+<section id="quiz" style="display: flex; flex-direction: column; gap: 10px; padding: 18px 16px; background: #ffffff">
+<p style="margin: 0; font-family: Figtree, Arial, sans-serif; font-size: 12px; font-weight: 700; letter-spacing: 0.04em; text-transform: uppercase; color: #003a5a">Quiz · 1972</p>
+<h2 style="margin: 0; font-family: Figtree, Arial, sans-serif; font-size: 24px; line-height: 1.18; font-weight: 800; color: #1d1d1d">EM-Finale in Brüssel gegen die Sowjetunion, 3:0. Wer traf zweimal?</h2>
+<div role="group" aria-label="Antworten" style="display: flex; flex-direction: column; gap: 8px">
+<sc-for list="{{ antworten }}" as="a" hint-placeholder-count="4">
+<button onClick="{{ a.waehle }}" aria-pressed="{{ a.gewaehlt }}" style="display: flex; justify-content: space-between; align-items: center; gap: 8px; min-height: 50px; padding: 0 14px; border: 1.5px solid {{ a.rand }}; background: {{ a.bg }}; color: {{ a.fg }}; text-align: left; font-family: Figtree, Arial, sans-serif; font-size: 17px; font-weight: 600; cursor: pointer"><span>{{ a.text }}</span><span style="font-size: 13px; font-weight: 700">{{ a.mark }}</span></button>
+</sc-for>
+</div>
+<sc-if value="{{ geloest }}" hint-placeholder-val="{{ false }}"><p role="status" style="margin: 0; font-family: Figtree, Arial, sans-serif; font-size: 18px; line-height: 1.45; color: #1d1d1d">Gerd Müller traf zweimal, Herbert Wimmer einmal.</p></sc-if>
+</section>
+<section id="witz" style="display: flex; flex-direction: column; gap: 10px; padding: 18px 16px; background: #ffffff">
+<p style="margin: 0; font-family: Figtree, Arial, sans-serif; font-size: 12px; font-weight: 700; letter-spacing: 0.04em; text-transform: uppercase; color: #003a5a">Herrenwitz</p>
+<h2 style="margin: 0; font-family: Figtree, Arial, sans-serif; font-size: 24px; line-height: 1.18; font-weight: 800; color: #1d1d1d">Ich muss ja</h2>
+<p style="margin: 0; font-family: 'Source Serif 4', Georgia, serif; font-size: 20px; line-height: 1.5; color: #1d1d1d">Ein Mann kommt früher nach Hause und findet seine Frau mit seinem besten Freund im Bett. Er bleibt in der Tür stehen und schüttelt den Kopf: „Heinz, ich muss ja. Aber du?“</p>
+</section>
+<section id="konzerte" style="display: flex; flex-direction: column; gap: 10px; padding: 18px 16px; background: #ffffff">
+<p style="margin: 0; font-family: Figtree, Arial, sans-serif; font-size: 12px; font-weight: 700; letter-spacing: 0.04em; text-transform: uppercase; color: #003a5a">Konzerte rund um Münster</p>
+<h2 style="margin: 0; font-family: Figtree, Arial, sans-serif; font-size: 24px; line-height: 1.18; font-weight: 800; color: #1d1d1d">Drei Abende in den nächsten Tagen</h2>
+<div style="display: flex; flex-direction: column; border-bottom: 1px solid #d1d1d1">
+<sc-for list="{{ liste }}" as="t" hint-placeholder-count="3">
+<div style="display: flex; flex-direction: column; gap: 4px; padding: 14px 0; border-top: 1px solid #d1d1d1">
+<sc-if value="{{ t.wartet }}" hint-placeholder-val="{{ false }}"><p role="status" style="margin: 0; padding: 14px 0; font-family: Figtree, Arial, sans-serif; font-size: 15px; font-style: italic; color: #4d4d4d">Ein neuer Vorschlag kommt …</p></sc-if>
+<sc-if value="{{ t.da }}" hint-placeholder-val="{{ true }}">
+<p style="margin: 0; display: flex; flex-wrap: wrap; align-items: center; gap: 8px; font-family: Figtree, Arial, sans-serif; font-size: 14px; font-weight: 600; color: #003a5a"><span>{{ t.wann }}</span><sc-if value="{{ t.neu }}" hint-placeholder-val="{{ false }}"><span style="padding: 1px 7px; background: #003a5a; font-size: 12px; font-weight: 700; color: #ffffff">Neu</span></sc-if></p>
+<h3 style="margin: 0; font-family: Figtree, Arial, sans-serif; font-size: 20px; line-height: 1.2; font-weight: 800; color: #1d1d1d">{{ t.titel }}</h3>
+<p style="margin: 0; font-family: Figtree, Arial, sans-serif; font-size: 16px; line-height: 1.4; color: #333333">{{ t.ort }}</p>
+<sc-if value="{{ t.kann }}" hint-placeholder-val="{{ true }}"><button onClick="{{ t.weg }}" aria-label="{{ t.label }}" style="align-self: flex-start; display: inline-flex; align-items: center; gap: 6px; min-height: 44px; margin-top: 6px; padding: 0 14px; border: 1.5px solid #1d1d1d; border-radius: 0; background: #ffffff; color: #1d1d1d; font-family: Figtree, Arial, sans-serif; font-size: 15px; font-weight: 700; cursor: pointer"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" fill="none"/></svg><span>Entfernen</span></button></sc-if>
+<sc-if value="{{ t.leer }}" hint-placeholder-val="{{ false }}"><p style="margin: 4px 0 0; font-family: Figtree, Arial, sans-serif; font-size: 14px; color: #4d4d4d">Für heute gibt es keinen weiteren Vorschlag.</p></sc-if>
+</sc-if>
+</div>
+</sc-for>
+</div>
+</section>
+<footer style="padding: 16px 16px 32px; text-align: center">
+<p style="margin: 0; font-family: Figtree, Arial, sans-serif; font-size: 13px; line-height: 1.4; color: #4d4d4d">Die nächste Ausgabe erscheint morgen um 6 Uhr.</p>
+</footer>
+</div>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"stand":{"editor":"enum","options":["morgens","geloest"],"default":"morgens"},"$preview":{"width":390,"height":2810}}'>
+const D = {"liste": [{"id": "k1", "wann": "Heute und morgen, 19 Uhr"}, {"id": "k2", "wann": "Montag, 28.12., 20 Uhr"}, {"id": "k3", "wann": "Dienstag, 29.12., 19.30 Uhr"}], "pool": [{"id": "k4", "wann": "Dienstag, 29.12., 20 Uhr"}, {"id": "k5", "wann": "Freitag, 25.12., 16 Uhr"}], "events": {"k1": {"titel": "Tom Gaebel & His Orchestra: A Swinging Christmas", "kurz": "Tom Gaebel: Swinging Christmas", "ort": "Bürgerhaus Ibbenbüren. Weihnachtslieder und Swing mit großem Orchester, Karten ab 59,49 Euro"}, "k2": {"titel": "Ski’s Country Trash", "kurz": "Ski’s Country Trash", "ort": "Hyde Park, Osnabrück. Outlaw-Country und dreckiger Rock’n’Roll zwischen Johnny Cash und Elvis, Karten ab 25,30 Euro"}, "k3": {"titel": "Dirty Deeds: A Tribute to AC/DC", "kurz": "Dirty Deeds (AC/DC)", "ort": "Lagerhalle, Osnabrück. AC/DC-Tributeband seit 2001, mit den Songs der Bon-Scott-Jahre, Karten ab 23 Euro"}, "k4": {"titel": "Jaya The Cat", "kurz": "Jaya The Cat", "ort": "Skaters Palace, Münster. Punk, Reggae und Ska, die Band stammt aus Boston"}, "k5": {"titel": "Weihnachtskonzert „In dulci jubilo“", "kurz": "Weihnachtskonzert Theater", "ort": "Sinfonieorchester Münster, Theater Münster"}}, "lied": "Winter von The Rolling Stones", "opts": ["Herbert Wimmer", "Jupp Heynckes", "Gerd Müller", "Uli Hoeneß"], "richtig": 2};
+class Component extends DCLogic {
+  constructor(props) { super(props); this.state = { n: 0 }; }
+  componentWillUnmount() { clearTimeout(this.uhr); }
+  modell() {
+    const stand = this.props.stand ?? 'morgens';
+    if (!this.m || this.mStand !== stand) {
+      this.mStand = stand;
+      this.m = { liste: D.liste.map((e) => Object.assign({}, e)), pos: 0, wartet: -1, spielt: false, wahl: -1 };
+      if (stand === 'geloest') { this.m.wahl = D.richtig; this.m.liste[0] = Object.assign({ neu: true }, D.pool[0]); this.m.pos = 1; }
+    }
+    return this.m;
+  }
+  ersetze(m, j) {
+    const da = m.liste.map((e) => e.id);
+    while (m.pos < D.pool.length && da.indexOf(D.pool[m.pos].id) >= 0) m.pos++;
+    if (m.pos < D.pool.length) { m.liste[j] = Object.assign({ neu: true }, D.pool[m.pos]); m.pos++; }
+    else m.liste[j] = Object.assign({}, m.liste[j], { leer: true });
+  }
+  weg(j) {
+    const m = this.m;
+    if (m.wartet >= 0) return;
+    m.wartet = j; this.setState({ n: this.state.n + 1 });
+    clearTimeout(this.uhr);
+    this.uhr = setTimeout(() => { this.ersetze(m, j); m.wartet = -1; this.setState({ n: this.state.n + 1 }); }, 1300);
+  }
+  renderVals() {
+    const m = this.modell();
+    const liste = m.liste.map((e, j) => {
+      const x = D.events[e.id];
+      return { titel: x.titel, ort: x.ort, wann: e.wann, neu: !!e.neu, leer: !!e.leer, wartet: m.wartet === j, da: m.wartet !== j,
+        kann: m.wartet < 0 && !e.leer, label: 'Entfernen: ' + x.titel, weg: () => this.weg(j) };
+    });
+    const v = { liste: liste, spielt: m.spielt, pausiert: !m.spielt,
+      playLabel: (m.spielt ? 'Anhalten: ' : 'Ausschnitt abspielen: ') + D.lied,
+      spiel: () => { m.spielt = !m.spielt; this.setState({ n: this.state.n + 1 }); },
+      balken: m.spielt ? '40%' : '0%', zeit: m.spielt ? '0:12' : '0:00' };
+    const r = D.richtig;
+    v.geloest = m.wahl >= 0;
+    v.antworten = D.opts.map((t, i) => {
+      const ok = v.geloest && i === r, falsch = v.geloest && i === m.wahl && i !== r;
+      return { text: t, gewaehlt: i === m.wahl, waehle: () => { if (m.wahl < 0) { m.wahl = i; this.setState({ n: this.state.n + 1 }); } },
+        bg: ok ? '#003a5a' : (falsch ? '#d1d1d1' : '#ffffff'), fg: ok ? '#ffffff' : '#1d1d1d', rand: ok ? '#003a5a' : '#1d1d1d',
+        mark: ok ? 'Richtig' : (falsch ? 'Getippt' : '') };
+    });
+    return v;
+  }
+}
+</script>
+</body>
+</html>
