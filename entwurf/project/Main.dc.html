@@ -1,0 +1,138 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<title>Brigittes Crimson</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Crimson+Pro:wght@400;500;600;700&amp;family=Libre+Franklin:wght@400;500;600;700&amp;display=swap">
+<style>
+body{margin:0}
+a:hover{color:#a70003}
+</style>
+</helmet>
+<div style="width: 390px; height: 2850px; box-sizing: border-box; padding-top: 44px; overflow: hidden; background: #ffffff; color: #1a1a1a">
+<header style="padding: 0 16px">
+<div style="display: flex; justify-content: space-between; gap: 8px; padding-bottom: 10px; border-bottom: 1px solid #1a1a1a; font-family: 'Libre Franklin', Arial, sans-serif; font-size: 12px; font-weight: 500; letter-spacing: 0.04em; text-transform: uppercase">
+<span>Dienstag, 22. Dezember</span><span>Jahrgang I · Nr. 2</span>
+</div>
+<h1 style="margin: 0; padding: 16px 0 14px; text-align: center; font-family: 'Crimson Pro', Georgia, serif; font-size: 47px; line-height: 1; font-weight: 500; color: #a70003; letter-spacing: -0.01em">Brigittes Crimson</h1>
+<nav aria-label="Rubriken" style="display: flex; justify-content: space-between; border-top: 1px solid #1a1a1a; border-bottom: 1px solid #1a1a1a; font-family: 'Libre Franklin', Arial, sans-serif; font-size: 12px; font-weight: 500; letter-spacing: 0.03em; text-transform: uppercase"><a href="#boston" style="display: inline-flex; align-items: center; min-height: 44px; padding: 0 2px; color: #1a1a1a; text-decoration: none">Boston</a><a href="#musik" style="display: inline-flex; align-items: center; min-height: 44px; padding: 0 2px; color: #1a1a1a; text-decoration: none">Musik</a><a href="#harvard" style="display: inline-flex; align-items: center; min-height: 44px; padding: 0 2px; color: #1a1a1a; text-decoration: none">Harvard</a><a href="#forschung" style="display: inline-flex; align-items: center; min-height: 44px; padding: 0 2px; color: #1a1a1a; text-decoration: none">Forschung</a><a href="#karte" style="display: inline-flex; align-items: center; min-height: 44px; padding: 0 2px; color: #1a1a1a; text-decoration: none">Karte</a><a href="#kultur" style="display: inline-flex; align-items: center; min-height: 44px; padding: 0 2px; color: #1a1a1a; text-decoration: none">Kultur</a></nav>
+</header>
+<section id="boston" style="display: flex; flex-direction: column; gap: 10px; padding: 22px 16px; border-bottom: 1px solid #d6d6d6">
+<p style="margin: 0; font-family: 'Libre Franklin', Arial, sans-serif; font-size: 13px; font-weight: 600; color: #a70003">Boston, Stück für Stück · North End</p>
+<h2 style="margin: 0; font-family: 'Crimson Pro', Georgia, serif; font-size: 29px; line-height: 1.12; font-weight: 600; color: #141b2d">Paul Revere House</h2>
+<img src="/_blob/1d74560f9dd5b1d27f1083faaf6daa3c" alt="Paul Revere House in Boston, ein dunkles Holzhaus mit Sprossenfenstern" style="display: block; width: 358px; height: 279px; object-fit: cover">
+<p style="margin: 0; font-family: 'Libre Franklin', Arial, sans-serif; font-size: 13px; line-height: 1.4; color: #595959">Foto: Crisco 1492, CC BY-SA 4.0, Wikimedia Commons</p>
+<p style="margin: 0; font-family: 'Crimson Pro', Georgia, serif; font-size: 20px; line-height: 1.42; color: #1a1a1a">Gebaut um 1680, das älteste Haus der Innenstadt. Paul Revere wohnte hier von 1770 bis 1800.</p>
+<p style="margin: 0; font-family: 'Libre Franklin', Arial, sans-serif; font-size: 14px; font-weight: 600; color: #141b2d">Morgen: Charlestown</p>
+</section>
+<section id="musik" style="display: flex; flex-direction: column; gap: 10px; padding: 22px 16px; border-bottom: 1px solid #d6d6d6">
+<p style="margin: 0; font-family: 'Libre Franklin', Arial, sans-serif; font-size: 13px; font-weight: 600; color: #a70003">Das Lied zum Tag</p>
+<div style="display: flex; flex-direction: column; gap: 12px; padding: 14px; background: #141b2d; color: #ffffff; border-radius: 10px">
+<div style="display: flex; align-items: center; gap: 14px">
+<button onClick="{{ spiel }}" aria-label="{{ playLabel }}" style="flex: none; display: flex; align-items: center; justify-content: center; width: 52px; height: 52px; padding: 0; border: none; border-radius: 26px; background: #ffffff; color: #a70003; cursor: pointer"><sc-if value="{{ pausiert }}" hint-placeholder-val="{{ true }}"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24"><path d="M8 5.5v13l10.5-6.5z" fill="currentColor"/></svg></sc-if><sc-if value="{{ spielt }}" hint-placeholder-val="{{ false }}"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24"><path d="M7 5h3.5v14H7zM13.5 5H17v14h-3.5z" fill="currentColor"/></svg></sc-if></button>
+<div style="display: flex; flex-direction: column; gap: 2px; min-width: 0">
+<p style="margin: 0; font-family: 'Libre Franklin', Arial, sans-serif; font-size: 18px; line-height: 1.2; font-weight: 700">Massachusetts</p>
+<p style="margin: 0; font-family: 'Libre Franklin', Arial, sans-serif; font-size: 14px; color: #c9cfdb">Bee Gees · 1967</p>
+</div>
+</div>
+<div style="display: flex; align-items: center; gap: 10px; font-family: 'Libre Franklin', Arial, sans-serif; font-size: 12px; color: #c9cfdb">
+<span>{{ zeit }}</span>
+<div style="flex: 1; height: 4px; border-radius: 2px; background: #3a4358"><div style="width: {{ balken }}; height: 4px; border-radius: 2px; background: #ffffff"></div></div>
+<span>30 Sekunden, Spotify</span>
+</div>
+</div>
+<p style="margin: 0; font-family: 'Crimson Pro', Georgia, serif; font-size: 20px; line-height: 1.42; color: #1a1a1a">Ein Lied über das Heimweh nach Massachusetts, dem Staat, in dem Boston liegt. Die Bee Gees waren noch nie dort, als sie es schrieben.</p>
+</section>
+<section id="harvard" style="display: flex; flex-direction: column; gap: 10px; padding: 22px 16px; border-bottom: 1px solid #d6d6d6">
+<p style="margin: 0; font-family: 'Libre Franklin', Arial, sans-serif; font-size: 13px; font-weight: 600; color: #a70003">Heute in Harvard</p>
+<h2 style="margin: 0; font-family: 'Crimson Pro', Georgia, serif; font-size: 29px; line-height: 1.12; font-weight: 600; color: #141b2d">On Location: Drawing the Outdoors</h2>
+<p style="margin: 0; font-family: 'Libre Franklin', Arial, sans-serif; font-size: 15px; font-weight: 600; color: #141b2d">Heute 10 bis 17 Uhr, bei uns 16 bis 23 Uhr</p>
+<p style="margin: 0; font-family: 'Libre Franklin', Arial, sans-serif; font-size: 13px; line-height: 1.4; color: #595959">Harvard Art Museums, 32 Quincy Street · Eintritt frei</p>
+<p style="margin: 0; font-family: 'Crimson Pro', Georgia, serif; font-size: 20px; line-height: 1.42; color: #1a1a1a">Rund 140 Zeichnungen, Aquarelle und Pastelle, die unter freiem Himmel entstanden sind: von Turner, Constable, Courbet, Manet, Morisot, Cézanne und van Gogh. Noch bis 17. Januar.</p>
+<p style="margin: 0; font-family: 'Libre Franklin', Arial, sans-serif; font-size: 13px; line-height: 1.4; color: #595959">Quelle: harvardartmuseums.org</p>
+</section>
+<section id="forschung" style="display: flex; flex-direction: column; gap: 10px; padding: 22px 16px; border-bottom: 1px solid #d6d6d6">
+<p style="margin: 0; font-family: 'Libre Franklin', Arial, sans-serif; font-size: 13px; font-weight: 600; color: #a70003">Neu vom MIT</p>
+<h2 style="margin: 0; font-family: 'Crimson Pro', Georgia, serif; font-size: 29px; line-height: 1.12; font-weight: 600; color: #141b2d">Hauswände aus Seetang</h2>
+<p style="margin: 0; font-family: 'Crimson Pro', Georgia, serif; font-size: 20px; line-height: 1.42; color: #1a1a1a">Am Media Lab des MIT spinnt ein Roboter feinste Fasern aus Algen. Daraus entstehen ultraleichte Häute für Gebäude.</p>
+<p style="margin: 0; font-family: 'Libre Franklin', Arial, sans-serif; font-size: 13px; line-height: 1.4; color: #595959">MIT News, 17. Dezember 2026</p>
+</section>
+<section id="karte" style="display: flex; flex-direction: column; gap: 10px; padding: 22px 16px; border-bottom: 1px solid #d6d6d6">
+<p style="margin: 0; font-family: 'Libre Franklin', Arial, sans-serif; font-size: 13px; font-weight: 600; color: #a70003">Die Postkarte des Tages</p>
+<img src="/_blob/dba09466e31f4a188477da0331bf0b29" alt="Postkarte: ein gezeichnetes Sektglas, dazu „Komm, mach den Sekt auf, hält doch sonst keiner aus!“" style="display: block; width: 358px; height: 357px; object-fit: cover">
+<p style="margin: 0; font-family: 'Libre Franklin', Arial, sans-serif; font-size: 13px; line-height: 1.4; color: #595959">Gefunden bei debeste.de</p>
+</section>
+<section id="kultur" style="display: flex; flex-direction: column; gap: 10px; padding: 22px 16px; border-bottom: 1px solid #d6d6d6; border-bottom: none">
+<p style="margin: 0; font-family: 'Libre Franklin', Arial, sans-serif; font-size: 13px; font-weight: 600; color: #a70003">Kultur in Münster</p>
+<h2 style="margin: 0; font-family: 'Crimson Pro', Georgia, serif; font-size: 29px; line-height: 1.12; font-weight: 600; color: #141b2d">Drei Tipps für die Woche</h2>
+<div style="display: flex; flex-direction: column; border-bottom: 1px solid #d6d6d6">
+<sc-for list="{{ liste }}" as="t" hint-placeholder-count="3">
+<div style="display: flex; flex-direction: column; gap: 4px; padding: 14px 0; border-top: 1px solid #d6d6d6">
+<sc-if value="{{ t.wartet }}" hint-placeholder-val="{{ false }}"><p role="status" style="margin: 0; padding: 14px 0; font-family: 'Libre Franklin', Arial, sans-serif; font-size: 15px; font-style: italic; color: #595959">Ein neuer Vorschlag kommt …</p></sc-if>
+<sc-if value="{{ t.da }}" hint-placeholder-val="{{ true }}">
+<p style="margin: 0; display: flex; flex-wrap: wrap; align-items: center; gap: 8px; font-family: 'Libre Franklin', Arial, sans-serif; font-size: 14px; font-weight: 600; color: #a70003"><span>{{ t.wann }}</span><sc-if value="{{ t.neu }}" hint-placeholder-val="{{ false }}"><span style="padding: 1px 7px; border: 1px solid #141b2d; border-radius: 3px; font-size: 12px; font-weight: 600; color: #141b2d">Neu</span></sc-if></p>
+<h3 style="margin: 0; font-family: 'Crimson Pro', Georgia, serif; font-size: 23px; line-height: 1.2; font-weight: 600; color: #141b2d">{{ t.titel }}</h3>
+<p style="margin: 0; font-family: 'Crimson Pro', Georgia, serif; font-size: 18px; line-height: 1.4; color: #3d3d3d">{{ t.ort }}</p>
+<sc-if value="{{ t.kann }}" hint-placeholder-val="{{ true }}"><button onClick="{{ t.weg }}" aria-label="{{ t.label }}" style="align-self: flex-start; display: inline-flex; align-items: center; gap: 6px; min-height: 44px; margin-top: 6px; padding: 0 14px; border: 1px solid #1a1a1a; border-radius: 4px; background: #ffffff; color: #1a1a1a; font-family: 'Libre Franklin', Arial, sans-serif; font-size: 15px; font-weight: 500; cursor: pointer"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" fill="none"/></svg><span>Entfernen</span></button></sc-if>
+<sc-if value="{{ t.leer }}" hint-placeholder-val="{{ false }}"><p style="margin: 4px 0 0; font-family: 'Libre Franklin', Arial, sans-serif; font-size: 14px; color: #595959">Für heute gibt es keinen weiteren Vorschlag.</p></sc-if>
+</sc-if>
+</div>
+</sc-for>
+</div>
+<p style="margin: 0; font-family: 'Libre Franklin', Arial, sans-serif; font-size: 13px; line-height: 1.4; color: #595959">Picasso-Museum und LWL-Museum sind am 24., 25. und 31. Dezember zu, am 26. offen.</p>
+</section>
+<footer style="padding: 18px 16px 32px; border-top: 1px solid #1a1a1a; text-align: center">
+<p style="margin: 0; font-family: 'Libre Franklin', Arial, sans-serif; font-size: 13px; line-height: 1.4; color: #595959">Die nächste Ausgabe erscheint morgen um 6 Uhr.</p>
+</footer>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"stand":{"editor":"enum","options":["morgens","entfernt"],"default":"morgens"},"$preview":{"width":390,"height":2850}}'>
+const D = {"liste": [{"id": "e1", "wann": "Heute, 16 und 19 Uhr"}, {"id": "e2", "wann": "Di bis So, 10 bis 18 Uhr"}, {"id": "e5", "wann": "Täglich geöffnet"}], "pool": [{"id": "e3", "wann": "Di bis So, 10 bis 18 Uhr"}, {"id": "e10", "wann": "Immer zu sehen"}, {"id": "e6", "wann": "Immer zu sehen"}], "events": {"e1": {"titel": "Weihnachtskonzert „In dulci jubilo“", "kurz": "Konzert „In dulci jubilo“", "ort": "Sinfonieorchester Münster, Theater Münster"}, "e10": {"titel": "„Peaceful Colors“ von Gregor Eisenmann", "kurz": "Lichtkunst im Bahnhof", "ort": "Empfangshalle des Hauptbahnhofs"}, "e2": {"titel": "Picasso und die Keramik", "kurz": "Picasso und die Keramik", "ort": "Kunstmuseum Pablo Picasso, bis 21. Februar"}, "e3": {"titel": "Gerhard Richter: „Strich (auf Blau)“ und „Strich (auf Rot)“", "kurz": "Richter: zwei Striche", "ort": "LWL-Museum für Kunst und Kultur"}, "e5": {"titel": "Cityadvent: „Neige deines Herzens Ohr!“", "kurz": "Cityadvent Überwasser", "ort": "Liebfrauen-Überwasserkirche"}, "e6": {"titel": "„Himmelsleiter“ von Billi Thanner", "kurz": "Himmelsleiter Lamberti", "ort": "Am Turm von St. Lamberti"}}, "lied": "Massachusetts von Bee Gees"};
+class Component extends DCLogic {
+  constructor(props) { super(props); this.state = { n: 0 }; }
+  componentWillUnmount() { clearTimeout(this.uhr); }
+  modell() {
+    const stand = this.props.stand ?? 'morgens';
+    if (!this.m || this.mStand !== stand) {
+      this.mStand = stand;
+      this.m = { liste: D.liste.map((e) => Object.assign({}, e)), pos: 0, wartet: -1, spielt: false, wahl: -1 };
+      if (stand === 'entfernt') { this.m.liste[2] = Object.assign({ neu: true }, D.pool[0]); this.m.pos = 1; this.m.spielt = true; }
+    }
+    return this.m;
+  }
+  ersetze(m, j) {
+    const da = m.liste.map((e) => e.id);
+    while (m.pos < D.pool.length && da.indexOf(D.pool[m.pos].id) >= 0) m.pos++;
+    if (m.pos < D.pool.length) { m.liste[j] = Object.assign({ neu: true }, D.pool[m.pos]); m.pos++; }
+    else m.liste[j] = Object.assign({}, m.liste[j], { leer: true });
+  }
+  weg(j) {
+    const m = this.m;
+    if (m.wartet >= 0) return;
+    m.wartet = j; this.setState({ n: this.state.n + 1 });
+    clearTimeout(this.uhr);
+    this.uhr = setTimeout(() => { this.ersetze(m, j); m.wartet = -1; this.setState({ n: this.state.n + 1 }); }, 1300);
+  }
+  renderVals() {
+    const m = this.modell();
+    const liste = m.liste.map((e, j) => {
+      const x = D.events[e.id];
+      return { titel: x.titel, ort: x.ort, wann: e.wann, neu: !!e.neu, leer: !!e.leer, wartet: m.wartet === j, da: m.wartet !== j,
+        kann: m.wartet < 0 && !e.leer, label: 'Entfernen: ' + x.titel, weg: () => this.weg(j) };
+    });
+    const v = { liste: liste, spielt: m.spielt, pausiert: !m.spielt,
+      playLabel: (m.spielt ? 'Anhalten: ' : 'Ausschnitt abspielen: ') + D.lied,
+      spiel: () => { m.spielt = !m.spielt; this.setState({ n: this.state.n + 1 }); },
+      balken: m.spielt ? '40%' : '0%', zeit: m.spielt ? '0:12' : '0:00' };
+    
+    return v;
+  }
+}
+</script>
+</body>
+</html>
