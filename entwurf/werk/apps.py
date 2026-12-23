@@ -115,9 +115,9 @@ H2 = f'margin: 0; font-family: {SERIF}; font-size: 29px; line-height: 1.12; font
 TXTS = f'margin: 0; font-family: {SERIF}; font-size: 20px; line-height: 1.42; color: {TXT}'
 KLEIN = f'margin: 0; font-family: {SANS}; font-size: 13px; line-height: 1.4; color: {GRAU}'
 SEK = f'display: flex; flex-direction: column; gap: 10px; padding: 22px 16px; border-bottom: 1px solid {LINIE}'
-k1, b1, f1, s1, h1 = I['p6'], I['b1'], I['f1'], I['sb1'], I['h1']
+k1, b1, f1, s1, h1, l1 = I['p6'], I['b1'], I['f1'], I['sb1'], I['h1'], I['i1']
 
-nav = ''.join(f'<a href="#{a}" style="display: inline-flex; align-items: center; min-height: 44px; padding: 0 2px; color: {TXT}; text-decoration: none">{t}</a>' for a, t in [('boston', 'Boston'), ('musik', 'Musik'), ('harvard', 'Harvard'), ('forschung', 'Forschung'), ('karte', 'Karte'), ('kultur', 'Kultur')])
+nav = ''.join(f'<a href="#{a}" style="display: inline-flex; align-items: center; min-height: 44px; padding: 0 2px; color: {TXT}; text-decoration: none">{t}</a>' for a, t in [('boston', 'Boston'), ('musik', 'Musik'), ('harvard', 'Harvard'), ('lektion', 'Lektion'), ('forschung', 'Forschung'), ('karte', 'Karte'), ('kultur', 'Kultur')])
 
 def termine(fs, akz, linie, tag_neu, knopf):
     return f'''<div style="display: flex; flex-direction: column; border-bottom: 1px solid {linie}">
@@ -162,7 +162,7 @@ brigitte = f'''<div style="width: 390px; height: {HB}px; box-sizing: border-box;
 <span>{HEUTE}</span><span>Jahrgang I · Nr. 2</span>
 </div>
 <h1 style="margin: 0; padding: 16px 0 14px; text-align: center; font-family: {SERIF}; font-size: 47px; line-height: 1; font-weight: 500; color: {CR}; letter-spacing: -0.01em">Brigittes Crimson</h1>
-<nav aria-label="Rubriken" style="display: flex; justify-content: space-between; border-top: 1px solid {TXT}; border-bottom: 1px solid {TXT}; font-family: {SANS}; font-size: 12px; font-weight: 500; letter-spacing: 0.03em; text-transform: uppercase">{nav}</nav>
+<nav aria-label="Rubriken" style="display: flex; justify-content: space-between; border-top: 1px solid {TXT}; border-bottom: 1px solid {TXT}; font-family: {SANS}; font-size: 13px; font-weight: 500">{nav}</nav>
 </header>
 <section id="boston" style="{SEK}">
 <p style="{KICK}">Boston, Stück für Stück · {b1['viertel']}</p>
@@ -184,6 +184,13 @@ brigitte = f'''<div style="width: 390px; height: {HB}px; box-sizing: border-box;
 <p style="{KLEIN}">{h1['ort']} · {h1['eintritt']}</p>
 <p style="{TXTS}">{h1['text']}</p>
 <p style="{KLEIN}">Quelle: {h1['quelle']}</p>
+</section>
+<section id="lektion" style="{SEK}">
+<p style="{KICK}">Die Lektion des Tages</p>
+<img src="{l1['bild']}" alt="{l1['alt']}" style="display: block; width: 358px; height: auto">
+<p style="margin: 0; font-family: {SERIF}; font-size: 23px; line-height: 1.32; font-weight: 500; color: {NAVY}">{l1['text']}</p>
+<p style="margin: 0; font-family: {SANS}; font-size: 14px; line-height: 1.4; font-weight: 600; color: {NAVY}">{l1['herkunft']}</p>
+<p style="{KLEIN}">{l1['credit']}</p>
 </section>
 <section id="forschung" style="{SEK}">
 <p style="{KICK}">{f1['wer']}</p>
@@ -224,8 +231,8 @@ H22 = f'margin: 0; font-family: {FIG}; font-size: 24px; line-height: 1.18; font-
 KAR = 'display: flex; flex-direction: column; gap: 10px; padding: 18px 16px; background: #ffffff'
 TX2 = f'margin: 0; font-family: {FIG}; font-size: 18px; line-height: 1.45; color: {T2}'
 KL2 = f'margin: 0; font-family: {FIG}; font-size: 13px; line-height: 1.4; color: {G2}'
-w1, q1, s2, h1 = I['w1'], I['q1'], I['sm1'], I['h1']
-nav2 = ''.join(f'<a href="#{a}" style="display: inline-flex; align-items: center; min-height: 44px; padding: 0 2px; color: #ffffff; text-decoration: none; border-bottom: 3px solid {OR if i == 0 else "transparent"}; box-sizing: border-box">{t}</a>' for i, (a, t) in enumerate([('boston2', 'Boston'), ('musik2', 'Musik'), ('harvard2', 'Harvard'), ('quiz', 'Quiz'), ('witz', 'Witz'), ('konzerte', 'Konzerte')]))
+w1, q1, s2, h1, l1 = I['w1'], I['q1'], I['sm1'], I['h1'], I['i1']
+nav2 = ''.join(f'<a href="#{a}" style="display: inline-flex; align-items: center; min-height: 44px; padding: 0 2px; color: #ffffff; text-decoration: none; border-bottom: 3px solid {OR if i == 0 else "transparent"}; box-sizing: border-box">{t}</a>' for i, (a, t) in enumerate([('boston2', 'Boston'), ('musik2', 'Musik'), ('harvard2', 'Harvard'), ('lektion2', 'Lektion'), ('quiz', 'Quiz'), ('witz', 'Witz'), ('konzerte', 'Konzerte')]))
 KNOPF_M = f'align-self: flex-start; display: inline-flex; align-items: center; gap: 6px; min-height: 44px; margin-top: 6px; padding: 0 14px; border: 1.5px solid {T2}; border-radius: 0; background: #ffffff; color: {T2}; font-family: {FIG}; font-size: 15px; font-weight: 700; cursor: pointer'
 NEU_M = f'<span style="padding: 1px 7px; background: {BLAU}; font-size: 12px; font-weight: 700; color: #ffffff">Neu</span>'
 fsM = {'sans': FIG, 'grau': G2, 'titel': FIG, 'h3': '20px', 'h3w': '800', 'h3c': T2, 'ort': FIG, 'orts': '16px', 'ortc': '#333333'}
@@ -236,7 +243,7 @@ martin = f'''<div style="width: 390px; height: {HM}px; box-sizing: border-box; o
 <h1 style="margin: 0; font-family: {FIG}; font-size: 31px; line-height: 1; font-weight: 800; letter-spacing: -0.01em">Martins Postille</h1>
 <p style="margin: 0; font-size: 14px; color: #d3e2ec">{HEUTE} 2026</p>
 </div>
-<nav aria-label="Rubriken" style="display: flex; justify-content: space-between; padding: 0 16px; background: {BLAU2}; font-size: 12px; font-weight: 800; letter-spacing: 0.04em; text-transform: uppercase">{nav2}</nav>
+<nav aria-label="Rubriken" style="display: flex; justify-content: space-between; padding: 0 16px; background: {BLAU2}; font-size: 14px; font-weight: 700">{nav2}</nav>
 </header>
 <div style="display: flex; flex-direction: column; gap: 10px; padding: 10px 0 0">
 <section id="boston2" style="{KAR}; padding-top: 0">
@@ -259,6 +266,13 @@ martin = f'''<div style="width: 390px; height: {HM}px; box-sizing: border-box; o
 <p style="{KL2}">{h1['ort']} · {h1['eintritt']}</p>
 <p style="{TX2}">{h1['text']}</p>
 <p style="{KL2}">Quelle: {h1['quelle']}</p>
+</section>
+<section id="lektion2" style="{KAR}">
+<p style="{KICK2}">Die Lektion des Tages</p>
+<img src="{l1['bild']}" alt="{l1['alt']}" style="display: block; width: 358px; height: auto">
+<p style="margin: 0; font-family: {FIG}; font-size: 20px; line-height: 1.35; font-weight: 700; color: {T2}">{l1['text']}</p>
+<p style="margin: 0; font-size: 15px; line-height: 1.4; font-weight: 700; color: {BLAU}">{l1['herkunft']}</p>
+<p style="{KL2}">{l1['credit']}</p>
 </section>
 <section id="quiz" style="{KAR}">
 <p style="{KICK2}">Quiz · {q1['jahr']}</p>

@@ -24,6 +24,10 @@ def zelle(r, d):
         inhalt = (f'<img src="{{{{ {z}.bild }}}}" alt="" style="display: block; width: 100%; height: 66px; object-fit: cover; border-radius: 6px">'
                   f'<span style="font-weight: 500; {KLAMMER}; -webkit-line-clamp: 2">{{{{ {z}.titel }}}}</span>'
                   f'<span style="color: {GRAU}">{{{{ {z}.viertel }}}}</span>')
+    elif r == 'lektion':
+        inhalt = (f'<img src="{{{{ {z}.bild }}}}" alt="" style="display: block; width: 100%; height: 66px; object-fit: cover; border-radius: 6px">'
+                  f'<span style="font-weight: 500; {KLAMMER}; -webkit-line-clamp: 2">{{{{ {z}.titel }}}}</span>'
+                  f'<span style="color: {GRAU}">{{{{ {z}.art }}}}</span>')
     elif r == 'forschung':
         inhalt = f'<span style="{KLAMMER}; -webkit-line-clamp: 3">{{{{ {z}.titel }}}}</span>'
     elif r in ('kultur', 'konzerte'):
@@ -112,6 +116,12 @@ detail = f'''<section aria-label="Ausgewählter Beitrag" style="flex: 1 1 330px;
 <h2 style="margin: 0; font-size: 20px; line-height: 1.25">{{{{ d.titel }}}}</h2>
 <p style="margin: 0; color: {GRAU}">{{{{ d.viertel }}}}</p>
 <p style="margin: 0">{{{{ d.text }}}}</p>
+</sc-if>
+<sc-if value="{{{{ d.isLektion }}}}" hint-placeholder-val="{{{{ false }}}}">
+<img src="{{{{ d.bild }}}}" alt="{{{{ d.alt }}}}" style="display: block; width: 100%; height: auto; border-radius: 8px">
+<p style="margin: 0; color: {GRAU}; font-size: 13px">{{{{ d.credit }}}}</p>
+<h2 style="margin: 0; font-size: 19px; line-height: 1.35">{{{{ d.text }}}}</h2>
+<p style="margin: 0; font-weight: 500">{{{{ d.herkunft }}}}</p>
 </sc-if>
 <sc-if value="{{{{ d.isForschung }}}}" hint-placeholder-val="{{{{ false }}}}">
 <p style="margin: 0; color: {GRAU}; font-size: 13px">{{{{ d.quelle }}}}</p>

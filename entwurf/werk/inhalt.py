@@ -37,6 +37,34 @@ fo('f7', 'Neu aus Harvard', 'Harvard Gazette, September 2026', 'Ein Genlabor am 
 fo('f8', 'Neu vom MIT', 'MIT News, 9. Dezember 2026', 'Rechenzentren: Abgase aus dem All sichtbar', 'Satelliten zeigen deutlich mehr Stickoxide rund um ein großes Rechenzentrum in den USA.')
 fo('f9', 'Neu aus Harvard', 'Harvard Gazette, November 2026', 'Handyverbot hebt die Schulnoten', 'Eine große Studie aus den USA findet einen kleinen, aber spürbaren Effekt.')
 
+# ---------- Lektion (beide) ----------
+# Ein Bild, ein Satz, dazu Kurs oder Projekt. Alles hier ist öffentlich: nur veröffentlichte Projekte,
+# Kurswissen in eigenen Worten, keine Folien oder Kursunterlagen.
+def le(k, kurz, text, art, herkunft, credit, alt):
+    I[k] = {'titel': kurz, 'kurz': kurz, 'text': text, 'art': art, 'herkunft': art + ' ' + herkunft, 'credit': credit, 'alt': alt, 'bild': B[k]}
+le('i1', 'Warum es im Winter kalt ist', 'Anfang Januar ist die Erde der Sonne am nächsten, und kalt ist es trotzdem, weil die Nordhalbkugel dann von ihr weggeneigt ist.',
+   'Kurs', 'ASTRON 1, Harvard College', 'Grafik: Niklas, aus seiner App Harvard ASTRO1', 'Schaubild: die Erde an vier Punkten ihrer Bahn um die Sonne, die Achse immer gleich geneigt')
+le('i2', 'Ein Ausweg für den Gegner', 'Kennedy ließ Chruschtschow in der Kubakrise einen Ausweg ohne Demütigung: Wer Krieg vermeiden will, drängt den Gegner nicht in die Ecke.',
+   'Kurs', 'War and Peace, Harvard Business School, nach Robert F. Kennedy, „Thirteen Days“', 'Foto: Stanley Tretick, Wien 1961, gemeinfrei, Wikimedia Commons', 'Kennedy und Chruschtschow geben sich 1961 in Wien die Hand')
+le('i3', 'Der Orion ist alt', 'Das Licht der Beteigeuze im Orion war rund 600 Jahre unterwegs: Wer im Winter hinaufschaut, blickt ins Mittelalter.',
+   'Kurs', 'ASTRON 1, Harvard College', 'Foto: Rogelio Bernal Andreo, CC BY-SA 3.0, Wikimedia Commons, Ausschnitt. Beteigeuze leuchtet orange, oben links.', 'Das Sternbild Orion mit rötlichen Gaswolken, oben links der orange Stern Beteigeuze')
+le('i4', 'Gold braucht Jahrhunderte', 'Gold schützt über Jahrhunderte vor Inflation, über ein paar Jahre aber nicht.',
+   'Projekt', 'The Gold Board, nach Erb und Harvey, „The Golden Dilemma“, 2013', 'Ausschnitt aus der App: Goldpreis seit 1960 in heutigen Dollar', 'Kurve des Goldpreises seit 1960 mit Spitzen um 1980, 2011 und 2026')
+le('i5', 'Die Abwehr folgt dem Ball', 'Wie hoch eine Abwehr steht, liegt zu zwei Dritteln daran, wo der Ball ist, und nur zu einem Drittel an der Mannschaft.',
+   'Projekt', 'Whose line is it?, 20 Spiele der australischen Liga', 'Bild aus dem Projekt: Blau verteidigt, gestrichelt die Höhe der Abwehr, schwarz der Ball', 'Spielfeld von oben mit blauen und orangen Spielern, die Höhe der Abwehr ist gestrichelt')
+le('i6', 'KI irrt sich im Chor', 'Wer mehrere KI-Modelle fragt, bekommt kaum eine zweite Meinung: Sie machen mindestens 73 Prozent ihrer Fehler gemeinsam.',
+   'Projekt', 'Copies or Colleagues?, Working Paper 2026', 'Grafik aus dem Projekt, übersetzt: Anteil der Fehler, den die anderen auch machen', 'Schaubild: Die Fehler der Menschen laufen auseinander, die der KI-Modelle liegen eng zusammen')
+le('i7', 'Fünf Köpfe reichen', 'Für eine gute Prognose reichen wenige Köpfe: Schon der Durchschnitt von fünf holt 86 Prozent dessen heraus, was die ganze Gruppe schafft.',
+   'Projekt', 'Whom to Trust, and When?, Entwurf 2026', 'Grafik aus dem Projekt, übersetzt', 'Balken: zwei Menschen schaffen 54 Prozent, drei 71, fünf 86, zehn 95 und 24 schaffen 100 Prozent')
+le('i8', 'Alle irren in eine Richtung', 'Prognosen irren sich gemeinsam: Bei der US-Wahl im November lagen alle 27 Fehltipps des Modells auf derselben Seite.',
+   'Projekt', '2026 Midterms Forecast, Kurs API-232, Harvard Kennedy School', 'Ausschnitt aus der App: Chancen der Demokraten bei der Wahl zum Senat', 'Karte der US-Bundesstaaten als Kacheln, blau für die Demokraten, rot für die Republikaner')
+le('i9', 'Furcht, Ehre, Vorteil', 'Thukydides nannte vor 2.400 Jahren drei Antriebe der Macht, und sie gelten noch heute: Furcht, Ehre und Vorteil.',
+   'Kurs', 'War and Peace, Harvard Business School, nach Thukydides, „Der Peloponnesische Krieg“, Buch 1', 'Foto: shakko, CC BY-SA 3.0, Wikimedia Commons, Ausschnitt', 'Büste des Thukydides')
+le('i10', 'Eisen aus Sternen', 'Das Eisen im Blut und das Kalzium in den Knochen stammen aus Sternen, die explodiert sind, bevor es die Sonne gab.',
+   'Kurs', 'ASTRON 1, Harvard College', 'Foto: NASA, ESA, J. Hester und A. Loll, gemeinfrei. Der Krebsnebel, Rest eines explodierten Sterns.', 'Der Krebsnebel: ein leuchtendes Geflecht aus blauem, grünem und orangem Gas')
+le('i11', 'Neugier macht satt', 'In nur einer Oktoberwoche gab es in Harvard 58 Veranstaltungen mit Essen: Wer neugierig ist, wird hier satt.',
+   'Projekt', 'Free Food Map', 'Ausschnitt aus der App, Oktober 2026', 'Ausschnitt der App: Vorträge mit Mittagessen, daneben eine Karte von Cambridge')
+
 # ---------- Boston (beide) ----------
 BO = json.load(open('werk/boston.json', encoding='utf-8'))
 for k, v in BO.items():
@@ -110,7 +138,7 @@ ha('h8', 'Gold im Naturkundemuseum', 'Au: Origins Unearthed', 'Harvard Museum of
    'Nach den Feiertagen öffnet das Naturkundemuseum wieder. Die Ausstellung folgt dem Gold von seiner Entstehung in der Erde bis zu den Stücken von sechs Juwelieren.',
    'Eintritt 20 Dollar', 'hmnh.harvard.edu')
 ha('h9', 'Glasblumen', 'Die Glasblumen', 'Harvard Museum of Natural History, 26 Oxford Street', 'Täglich 9 bis 17 Uhr, vom 24. bis 28. Dezember zu',
-   'Mehr als 4.000 Pflanzenmodelle aus Glas, gefertigt von Leopold und Rudolf Blaschka in Dresden. Das berühmteste Stück des Museums.',
+   '4.300 Modelle aus Glas, die 780 Pflanzenarten zeigen. Leopold und Rudolf Blaschka fertigten sie von 1886 bis 1936 in ihrer Werkstatt bei Dresden.',
    'Eintritt 20 Dollar', 'hmnh.harvard.edu')
 ha('h10', 'From Iran', 'From Iran: A Visual Testimony', 'Peabody Museum, 11 Divinity Avenue', 'Täglich 9 bis 17 Uhr, vom 24. bis 28. Dezember zu',
    'Fotografien der iranischen Künstlerin Azadeh Akhlaghi.',
@@ -186,6 +214,7 @@ KONZERTE_POOL = [['k4', 'Di 29.12., 20 Uhr'], ['k6', 'So 27.12., 16 und 20 Uhr']
 PLAN = {
     'boston': ['b2', 'b3', 'b4', 'b5', 'b6', 'b7', 'b8'],
     'harvard': ['h2', 'h3', 'h4', 'h5', 'h6', 'h7', 'h8'],
+    'lektion': ['i2', 'i3', 'i4', 'i5', 'i6', 'i7', 'i8'],
     'musikb': ['sb2', 'sb3', 'sb4', 'sb5', 'sb6', 'sb7', 'sb8'],
     'forschung': ['f2', 'f3', 'f4', 'f5', 'f6', 'f7', 'f8'],
     'meme': ['p2', 'p3', 'p1', 'p5', 'p4', 'p8', 'p7'],
@@ -196,7 +225,7 @@ PLAN = {
     'konzerte': ['mu'] * 7,
 }
 POOL = {'meme': ['p9', 'p10'], 'forschung': ['f9'], 'musikb': ['sb9', 'sb10'], 'witz': ['w9', 'w10', 'w11'], 'quiz': ['q9', 'q10'],
-        'musikm': ['sm9', 'sm10'], 'harvard': ['h9', 'h10'], 'boston': {f'b{i}': f'b{i}a' for i in range(2, 9)}}
+        'musikm': ['sm9', 'sm10'], 'harvard': ['h9', 'h10'], 'lektion': ['i9', 'i10', 'i11'], 'boston': {f'b{i}': f'b{i}a' for i in range(2, 9)}}
 I['mu'] = {'titel': 'Drei Termine', 'kurz': 'Drei Termine'}
 
 BRIG = ('Brigitte', '#a70003', '#ffffff')
@@ -206,6 +235,7 @@ BEIDE = ('Beide', '#e4e6e5', '#1f2326')
 REIHEN = [
     ('boston', 'Boston', BEIDE, False, ['Foto schwach', 'Ort langweilig', 'Text zu dünn', 'schon gezeigt']),
     ('harvard', 'Harvard', BEIDE, False, ['nicht bedeutend genug', 'zu speziell', 'an dem Tag zu', 'schon gezeigt']),
+    ('lektion', 'Lektion', BEIDE, False, ['zu banal', 'zu kompliziert', 'Bild schwach', 'Satz zu lang', 'nicht für die Eltern']),
     ('musikb', 'Musik', BRIG, False, ['nicht ihr Geschmack', 'zu bekannt', 'passt nicht zum Tag']),
     ('forschung', 'Forschung', BRIG, False, ['langweilig', 'zu speziell', 'zu kompliziert', 'passt nicht zu Brigitte']),
     ('meme', 'Postkarte', BRIG, False, ['nicht witzig', 'zu platt', 'kenne ich schon', 'passt nicht zu Brigitte', 'schlecht zu lesen']),
