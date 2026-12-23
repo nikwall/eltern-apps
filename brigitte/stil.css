@@ -1,0 +1,31 @@
+/* Brigittes Crimson */
+:root { --rot: #a70003; --nacht: #141b2d; --text: #1a1a1a; --grau: #595959; --linie: #d6d6d6; --sans: "Libre Franklin", Arial, sans-serif; --serif: "Crimson Pro", Georgia, serif; }
+body { background: #ffffff; color: var(--text); font-family: var(--sans); }
+a:focus-visible, button:focus-visible { outline: 2px solid var(--nacht); outline-offset: 2px; }
+header { padding: calc(env(safe-area-inset-top) + 16px) 16px 0; }
+.zeile { display: flex; justify-content: space-between; gap: 8px; padding-bottom: 10px; border-bottom: 1px solid var(--text); font-size: 12px; font-weight: 500; letter-spacing: 0.04em; text-transform: uppercase; }
+h1 { padding: 16px 0 14px; text-align: center; font-family: var(--serif); font-size: min(47px, 12vw); line-height: 1; font-weight: 500; letter-spacing: -0.01em; color: var(--rot); white-space: nowrap; }
+nav { border-top: 1px solid var(--text); border-bottom: 1px solid var(--text); font-size: 13px; font-weight: 500; }
+nav a { color: var(--text); }
+section { padding: 22px 16px; border-bottom: 1px solid var(--linie); }
+section:last-child { border-bottom: 0; }
+.rubrik { font-size: 13px; font-weight: 600; color: var(--rot); }
+h2 { font-family: var(--serif); font-size: 29px; line-height: 1.12; font-weight: 600; color: var(--nacht); }
+.text { font-family: var(--serif); font-size: 20px; line-height: 1.42; }
+.klein { font-size: 13px; line-height: 1.4; color: var(--grau); }
+.wer { margin-top: -4px; font-size: 15px; color: var(--grau); }
+.morgen, .herkunft { font-size: 14px; line-height: 1.4; font-weight: 600; color: var(--nacht); }
+#harvard .wann { font-size: 15px; font-weight: 600; color: var(--nacht); }
+.satz { font-family: var(--serif); font-size: 23px; line-height: 1.32; font-weight: 500; color: var(--nacht); }
+/* Stadtführung: erst Rubrik und Titel, dann das Bild */
+#boston .rubrik { order: 1; } #boston h2 { order: 2; } #boston img { order: 3; } #boston .credit { order: 4; } #boston .text { order: 5; } #boston .morgen { order: 6; }
+.termine { border-bottom: 1px solid var(--linie); }
+.termine li { border-top: 1px solid var(--linie); }
+.termine .wann { font-size: 14px; font-weight: 600; color: var(--rot); }
+.termine h3 { font-family: var(--serif); font-size: 23px; line-height: 1.2; font-weight: 600; color: var(--nacht); }
+.termine .ort { font-family: var(--serif); font-size: 18px; line-height: 1.4; color: #3d3d3d; }
+.neu { margin-left: 4px; padding: 1px 7px; border: 1px solid var(--nacht); border-radius: 3px; font-size: 12px; color: var(--nacht); }
+.wartet { font-size: 15px; color: var(--grau); }
+.entfernen { border: 1px solid var(--text); border-radius: 4px; font-size: 15px; font-weight: 500; }
+footer { border-top: 1px solid var(--text); }
+@media (max-width: 385px) { nav { font-size: 12px; } nav a { padding: 0; } }

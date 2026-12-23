@@ -1,0 +1,1588 @@
+{
+ "erste": "2026-12-24",
+ "zaehler": 100,
+ "beitraege": {
+  "p1": {
+   "rubrik": "postkarte",
+   "titel": "Die Schokoladenseite",
+   "kurz": "Die Schokoladenseite",
+   "alt": "Postkarte: Schokoladenstücke, darauf der Spruch „Meine Schokoladenseite habe ich aufgegessen.“",
+   "quelle": "Gefunden bei debeste.de",
+   "bild": "p1.jpg",
+   "masse": [
+    550,
+    570
+   ]
+  },
+  "p2": {
+   "rubrik": "postkarte",
+   "titel": "Putzen vor den Feiertagen",
+   "kurz": "Putzen vor den Feiertagen",
+   "alt": "Postkarte: „An alle, die vor den Feiertagen putzen wie die Wahnsinnigen: Es kommt das Christkind und nicht das Gesundheitsamt.“",
+   "quelle": "Gefunden bei debeste.de",
+   "bild": "p2.jpg",
+   "masse": [
+    1100,
+    1140
+   ]
+  },
+  "p3": {
+   "rubrik": "postkarte",
+   "titel": "Kuchen ist Gemüse",
+   "kurz": "Kuchen ist Gemüse",
+   "alt": "Postkarte: ein Stück Schokoladenkuchen, dazu „Mehl ist pflanzlich. Zucker ist pflanzlich. Schokolade ist pflanzlich. Fazit: Kuchen ist Gemüse.“",
+   "quelle": "Gefunden bei debeste.de",
+   "bild": "p3.jpg",
+   "masse": [
+    1100,
+    1140
+   ]
+  },
+  "p4": {
+   "rubrik": "postkarte",
+   "titel": "Die neue Diät",
+   "kurz": "Die neue Diät",
+   "alt": "Postkarte: „Meine neue Diät: Ich verzichte auf alles, was dick macht. Waage, Spiegel und Fotos.“",
+   "quelle": "Gefunden bei debeste.de",
+   "bild": "p4.jpg",
+   "masse": [
+    1100,
+    1004
+   ]
+  },
+  "p5": {
+   "rubrik": "postkarte",
+   "titel": "Der Plan für Samstag",
+   "kurz": "Der Plan für Samstag",
+   "alt": "Postkarte: Croissant und Kaffee, dazu ein Plan für Samstag, aus dem ein langes Frühstück und ein Spaziergang werden",
+   "quelle": "Gefunden bei debeste.de",
+   "bild": "p5.jpg",
+   "masse": [
+    1100,
+    1410
+   ]
+  },
+  "p6": {
+   "rubrik": "postkarte",
+   "titel": "Mach den Sekt auf",
+   "kurz": "Mach den Sekt auf",
+   "alt": "Postkarte: ein gezeichnetes Sektglas, dazu „Komm, mach den Sekt auf, hält doch sonst keiner aus!“",
+   "quelle": "Gefunden bei debeste.de",
+   "bild": "p6.jpg",
+   "masse": [
+    1100,
+    1096
+   ]
+  },
+  "p7": {
+   "rubrik": "postkarte",
+   "titel": "Die zwei großen Probleme",
+   "kurz": "Die zwei großen Probleme",
+   "alt": "Postkarte: „Die 2 großen Probleme der Welt: 1. Kaffee wird von alleine kalt. 2. Bier nicht.“",
+   "quelle": "Gefunden bei debeste.de",
+   "bild": "p7.jpg",
+   "masse": [
+    550,
+    481
+   ]
+  },
+  "p8": {
+   "rubrik": "postkarte",
+   "titel": "Ruhe und Gelassenheit",
+   "kurz": "Ruhe und Gelassenheit",
+   "alt": "Postkarte: „Lieber Gott, gib mir Ruhe und Gelassenheit. Und falls das heute nicht klappt, dann wenigstens genug Kaffee.“",
+   "quelle": "Gefunden bei debeste.de",
+   "bild": "p8.jpg",
+   "masse": [
+    1100,
+    1004
+   ]
+  },
+  "p9": {
+   "rubrik": "postkarte",
+   "titel": "Schockiert",
+   "kurz": "Schockiert",
+   "alt": "Postkarte: „Ich bin schockiert. Oder wie heißt das nochmal, wenn man sich mit Schokolade vollkleckert?“",
+   "quelle": "Gefunden bei debeste.de",
+   "bild": "p9.jpg",
+   "masse": [
+    640,
+    481
+   ]
+  },
+  "p10": {
+   "rubrik": "postkarte",
+   "titel": "Kaffee statt beißen",
+   "kurz": "Kaffee statt beißen",
+   "alt": "Postkarte: „Ich mach jetzt diese neue Diät, wo ich schwarzen Kaffee trinke, anstatt Menschen zu beißen. Läuft ganz ok.“",
+   "quelle": "Gefunden bei debeste.de",
+   "bild": "p10.jpg",
+   "masse": [
+    550,
+    492
+   ]
+  },
+  "f1": {
+   "rubrik": "forschung",
+   "titel": "Hauswände aus Seetang",
+   "kurz": "Hauswände aus Seetang",
+   "wer": "Neu vom MIT",
+   "quelle": "MIT News, 17. Dezember 2026",
+   "text": "Am Media Lab des MIT spinnt ein Roboter feinste Fasern aus Algen. Daraus entstehen ultraleichte Häute für Gebäude."
+  },
+  "f2": {
+   "rubrik": "forschung",
+   "titel": "Warum das Herbstlaub so bunt wird",
+   "kurz": "Warum das Herbstlaub so bunt wird",
+   "wer": "Neu aus Harvard",
+   "quelle": "Harvard Gazette, November 2026",
+   "text": "Eine Forscherin aus Harvard erklärt die Chemie, die manche Blätter gelb und andere orange oder rot färbt."
+  },
+  "f3": {
+   "rubrik": "forschung",
+   "titel": "Sternenfeuer im Labor",
+   "kurz": "Sternenfeuer im Labor",
+   "wer": "Neu vom MIT",
+   "quelle": "MIT News, 11. Dezember 2026",
+   "text": "Forscher am MIT nutzen Experimente aus der Fusionsforschung, um die Reaktionen im Inneren von Sternen zu untersuchen."
+  },
+  "f4": {
+   "rubrik": "forschung",
+   "titel": "Warum so viele Menschen Neandertaler-Erbgut haben",
+   "kurz": "Warum so viele Menschen Neandertaler-Erbgut haben",
+   "wer": "Neu aus Harvard",
+   "quelle": "Harvard Gazette, November 2026",
+   "text": "Der Genetiker David Reich beantwortet Fragen von Lesern."
+  },
+  "f5": {
+   "rubrik": "forschung",
+   "titel": "Das Gehirn merkt, wenn es sich verhört",
+   "kurz": "Das Gehirn merkt, wenn es sich verhört",
+   "wer": "Neu vom MIT",
+   "quelle": "MIT News, 21. Dezember 2026",
+   "text": "Beim Hören schätzt das Gehirn seine eigene Unsicherheit erstaunlich genau ein."
+  },
+  "f6": {
+   "rubrik": "forschung",
+   "titel": "Blenden Scheinwerfer heute mehr?",
+   "kurz": "Blenden Scheinwerfer heute mehr?",
+   "wer": "Neu aus Harvard",
+   "quelle": "Harvard Gazette, November 2026",
+   "text": "Ein Augenarzt glaubt es nicht und erklärt, warum."
+  },
+  "f7": {
+   "rubrik": "forschung",
+   "titel": "Ein Genlabor am Hafen von Gloucester",
+   "kurz": "Ein Genlabor am Hafen von Gloucester",
+   "wer": "Neu aus Harvard",
+   "quelle": "Harvard Gazette, September 2026",
+   "text": "Was als Hilfe für die Fischer begann, ist heute ein Meereslabor auf Cape Ann."
+  },
+  "f8": {
+   "rubrik": "forschung",
+   "titel": "Rechenzentren: Abgase aus dem All sichtbar",
+   "kurz": "Rechenzentren: Abgase aus dem All sichtbar",
+   "wer": "Neu vom MIT",
+   "quelle": "MIT News, 9. Dezember 2026",
+   "text": "Satelliten zeigen deutlich mehr Stickoxide rund um ein großes Rechenzentrum in den USA."
+  },
+  "f9": {
+   "rubrik": "forschung",
+   "titel": "Handyverbot hebt die Schulnoten",
+   "kurz": "Handyverbot hebt die Schulnoten",
+   "wer": "Neu aus Harvard",
+   "quelle": "Harvard Gazette, November 2026",
+   "text": "Eine große Studie aus den USA findet einen kleinen, aber spürbaren Effekt."
+  },
+  "i1": {
+   "rubrik": "lektion",
+   "titel": "Warum es im Winter kalt ist",
+   "kurz": "Warum es im Winter kalt ist",
+   "text": "Anfang Januar ist die Erde der Sonne am nächsten, und kalt ist es trotzdem, weil die Nordhalbkugel dann von ihr weggeneigt ist.",
+   "art": "Kurs",
+   "herkunft": "Kurs ASTRON 1, Harvard College",
+   "credit": "Grafik: Niklas, aus seiner App Harvard ASTRO1",
+   "alt": "Schaubild: die Erde an vier Punkten ihrer Bahn um die Sonne, die Achse immer gleich geneigt",
+   "bild": "i1.png",
+   "masse": [
+    900,
+    526
+   ]
+  },
+  "i2": {
+   "rubrik": "lektion",
+   "titel": "Ein Ausweg für den Gegner",
+   "kurz": "Ein Ausweg für den Gegner",
+   "text": "Kennedy ließ Chruschtschow in der Kubakrise einen Ausweg ohne Demütigung: Wer Krieg vermeiden will, drängt den Gegner nicht in die Ecke.",
+   "art": "Kurs",
+   "herkunft": "Kurs War and Peace, Harvard Business School, nach Robert F. Kennedy, „Thirteen Days“",
+   "credit": "Foto: Stanley Tretick, Wien 1961, gemeinfrei, Wikimedia Commons",
+   "alt": "Kennedy und Chruschtschow geben sich 1961 in Wien die Hand",
+   "bild": "i2.jpg",
+   "masse": [
+    900,
+    600
+   ]
+  },
+  "i3": {
+   "rubrik": "lektion",
+   "titel": "Der Orion ist alt",
+   "kurz": "Der Orion ist alt",
+   "text": "Das Licht der Beteigeuze im Orion war rund 600 Jahre unterwegs: Wer im Winter hinaufschaut, blickt ins Mittelalter.",
+   "art": "Kurs",
+   "herkunft": "Kurs ASTRON 1, Harvard College",
+   "credit": "Foto: Rogelio Bernal Andreo, CC BY-SA 3.0, Wikimedia Commons, Ausschnitt. Beteigeuze leuchtet orange, oben links.",
+   "alt": "Das Sternbild Orion mit rötlichen Gaswolken, oben links der orange Stern Beteigeuze",
+   "bild": "i3.jpg",
+   "masse": [
+    900,
+    675
+   ]
+  },
+  "i4": {
+   "rubrik": "lektion",
+   "titel": "Gold braucht Jahrhunderte",
+   "kurz": "Gold braucht Jahrhunderte",
+   "text": "Gold schützt über Jahrhunderte vor Inflation, über ein paar Jahre aber nicht.",
+   "art": "Projekt",
+   "herkunft": "Projekt The Gold Board, nach Erb und Harvey, „The Golden Dilemma“, 2013",
+   "credit": "Ausschnitt aus der App: Goldpreis seit 1960 in heutigen Dollar",
+   "alt": "Kurve des Goldpreises seit 1960 mit Spitzen um 1980, 2011 und 2026",
+   "bild": "i4.png",
+   "masse": [
+    900,
+    386
+   ]
+  },
+  "i5": {
+   "rubrik": "lektion",
+   "titel": "Die Abwehr folgt dem Ball",
+   "kurz": "Die Abwehr folgt dem Ball",
+   "text": "Wie hoch eine Abwehr steht, liegt zu zwei Dritteln daran, wo der Ball ist, und nur zu einem Drittel an der Mannschaft.",
+   "art": "Projekt",
+   "herkunft": "Projekt Whose line is it?, 20 Spiele der australischen Liga",
+   "credit": "Bild aus dem Projekt: Blau verteidigt, gestrichelt die Höhe der Abwehr, schwarz der Ball",
+   "alt": "Spielfeld von oben mit blauen und orangen Spielern, die Höhe der Abwehr ist gestrichelt",
+   "bild": "i5.png",
+   "masse": [
+    900,
+    585
+   ]
+  },
+  "i6": {
+   "rubrik": "lektion",
+   "titel": "KI irrt sich im Chor",
+   "kurz": "KI irrt sich im Chor",
+   "text": "Wer mehrere KI-Modelle fragt, bekommt kaum eine zweite Meinung: Sie machen mindestens 73 Prozent ihrer Fehler gemeinsam.",
+   "art": "Projekt",
+   "herkunft": "Projekt Copies or Colleagues?, Working Paper 2026",
+   "credit": "Grafik aus dem Projekt, übersetzt: Anteil der Fehler, den die anderen auch machen",
+   "alt": "Schaubild: Die Fehler der Menschen laufen auseinander, die der KI-Modelle liegen eng zusammen",
+   "bild": "i6.png",
+   "masse": [
+    900,
+    706
+   ]
+  },
+  "i7": {
+   "rubrik": "lektion",
+   "titel": "Fünf Köpfe reichen",
+   "kurz": "Fünf Köpfe reichen",
+   "text": "Für eine gute Prognose reichen wenige Köpfe: Schon der Durchschnitt von fünf holt 86 Prozent dessen heraus, was die ganze Gruppe schafft.",
+   "art": "Projekt",
+   "herkunft": "Projekt Whom to Trust, and When?, Entwurf 2026",
+   "credit": "Grafik aus dem Projekt, übersetzt",
+   "alt": "Balken: zwei Menschen schaffen 54 Prozent, drei 71, fünf 86, zehn 95 und 24 schaffen 100 Prozent",
+   "bild": "i7.png",
+   "masse": [
+    900,
+    594
+   ]
+  },
+  "i8": {
+   "rubrik": "lektion",
+   "titel": "Alle irren in eine Richtung",
+   "kurz": "Alle irren in eine Richtung",
+   "text": "Prognosen irren sich gemeinsam: Bei der US-Wahl im November lagen alle 27 Fehltipps des Modells auf derselben Seite.",
+   "art": "Projekt",
+   "herkunft": "Projekt 2026 Midterms Forecast, Kurs API-232, Harvard Kennedy School",
+   "credit": "Ausschnitt aus der App: Chancen der Demokraten bei der Wahl zum Senat",
+   "alt": "Karte der US-Bundesstaaten als Kacheln, blau für die Demokraten, rot für die Republikaner",
+   "bild": "i8.png",
+   "masse": [
+    900,
+    628
+   ]
+  },
+  "i9": {
+   "rubrik": "lektion",
+   "titel": "Furcht, Ehre, Vorteil",
+   "kurz": "Furcht, Ehre, Vorteil",
+   "text": "Thukydides nannte vor 2.400 Jahren drei Antriebe der Macht, und sie gelten noch heute: Furcht, Ehre und Vorteil.",
+   "art": "Kurs",
+   "herkunft": "Kurs War and Peace, Harvard Business School, nach Thukydides, „Der Peloponnesische Krieg“, Buch 1",
+   "credit": "Foto: shakko, CC BY-SA 3.0, Wikimedia Commons, Ausschnitt",
+   "alt": "Büste des Thukydides",
+   "bild": "i9.jpg",
+   "masse": [
+    900,
+    1026
+   ]
+  },
+  "i10": {
+   "rubrik": "lektion",
+   "titel": "Eisen aus Sternen",
+   "kurz": "Eisen aus Sternen",
+   "text": "Das Eisen im Blut und das Kalzium in den Knochen stammen aus Sternen, die explodiert sind, bevor es die Sonne gab.",
+   "art": "Kurs",
+   "herkunft": "Kurs ASTRON 1, Harvard College",
+   "credit": "Foto: NASA, ESA, J. Hester und A. Loll, gemeinfrei. Der Krebsnebel, Rest eines explodierten Sterns.",
+   "alt": "Der Krebsnebel: ein leuchtendes Geflecht aus blauem, grünem und orangem Gas",
+   "bild": "i10.jpg",
+   "masse": [
+    900,
+    619
+   ]
+  },
+  "i11": {
+   "rubrik": "lektion",
+   "titel": "Neugier macht satt",
+   "kurz": "Neugier macht satt",
+   "text": "In nur einer Oktoberwoche gab es in Harvard 58 Veranstaltungen mit Essen: Wer neugierig ist, wird hier satt.",
+   "art": "Projekt",
+   "herkunft": "Projekt Free Food Map",
+   "credit": "Ausschnitt aus der App, Oktober 2026",
+   "alt": "Ausschnitt der App: Vorträge mit Mittagessen, daneben eine Karte von Cambridge",
+   "bild": "i11.png",
+   "masse": [
+    900,
+    675
+   ]
+  },
+  "b1": {
+   "rubrik": "boston",
+   "titel": "Paul Revere House",
+   "kurz": "Paul Revere House",
+   "viertel": "North End",
+   "text": "Gebaut um 1680, das älteste Haus der Innenstadt. Paul Revere wohnte hier von 1770 bis 1800.",
+   "credit": "Foto: Crisco 1492, CC BY-SA 4.0, Wikimedia Commons",
+   "bild": "b1.jpg",
+   "masse": [
+    960,
+    747
+   ],
+   "alt": "Paul Revere House, North End"
+  },
+  "b1a": {
+   "rubrik": "boston",
+   "titel": "Old North Church",
+   "kurz": "Old North Church",
+   "viertel": "North End",
+   "text": "Gebaut 1723, Bostons älteste noch stehende Kirche. Am 18. April 1775 hingen im Turm die zwei Laternen für Paul Revere.",
+   "credit": "Foto: LEvalyn, CC BY 4.0, Wikimedia Commons",
+   "bild": "b1a.jpg",
+   "masse": [
+    960,
+    720
+   ],
+   "alt": "Old North Church, North End"
+  },
+  "b2": {
+   "rubrik": "boston",
+   "titel": "USS Constitution",
+   "kurz": "USS Constitution",
+   "viertel": "Charlestown",
+   "text": "Vom Stapel gelaufen 1797. Das älteste Kriegsschiff der Welt, das noch schwimmt und im Dienst ist.",
+   "credit": "Foto: Ethan Long, CC BY-SA 2.0, Wikimedia Commons",
+   "bild": "b2.jpg",
+   "masse": [
+    960,
+    640
+   ],
+   "alt": "USS Constitution, Charlestown"
+  },
+  "b2a": {
+   "rubrik": "boston",
+   "titel": "Bunker Hill Monument",
+   "kurz": "Bunker Hill Monument",
+   "viertel": "Charlestown",
+   "text": "Ein 67 Meter hoher Obelisk aus Granit, fertig 1843. Wer hinauf will, steigt 294 Stufen.",
+   "credit": "Foto: Brian-R-Phillips, CC BY-SA 4.0, Wikimedia Commons",
+   "bild": "b2a.jpg",
+   "masse": [
+    960,
+    720
+   ],
+   "alt": "Bunker Hill Monument, Charlestown"
+  },
+  "b3": {
+   "rubrik": "boston",
+   "titel": "Chinatown Gate",
+   "kurz": "Chinatown Gate",
+   "viertel": "Chinatown",
+   "text": "Das Tor an der Beach Street kam 1982 als Geschenk aus Taiwan.",
+   "credit": "Foto: Abzeronow, CC BY 4.0, Wikimedia Commons",
+   "bild": "b3.jpg",
+   "masse": [
+    960,
+    720
+   ],
+   "alt": "Chinatown Gate, Chinatown"
+  },
+  "b3a": {
+   "rubrik": "boston",
+   "titel": "Löwentanz zum Neujahrsfest",
+   "kurz": "Löwentanz zum Neujahrsfest",
+   "viertel": "Chinatown",
+   "text": "Zum chinesischen Neujahr ziehen Löwentänzer mit Trommeln durch die Straßen.",
+   "credit": "Foto: Boston (Wikipedia), CC BY-SA 3.0, Wikimedia Commons",
+   "bild": "b3a.jpg",
+   "masse": [
+    960,
+    720
+   ],
+   "alt": "Löwentanz zum Neujahrsfest, Chinatown"
+  },
+  "b4": {
+   "rubrik": "boston",
+   "titel": "John Harvard Statue",
+   "kurz": "John Harvard Statue",
+   "viertel": "Cambridge",
+   "text": "Daniel Chester French schuf sie 1884. Man nennt sie die Statue der drei Lügen: Das Gesicht ist nicht seins, er war nicht der Gründer, und das Jahr 1638 stimmt auch nicht.",
+   "credit": "Foto: Jessica Williams, CC BY-SA 3.0, Wikimedia Commons",
+   "bild": "b4.jpg",
+   "masse": [
+    960,
+    741
+   ],
+   "alt": "John Harvard Statue, Cambridge"
+  },
+  "b4a": {
+   "rubrik": "boston",
+   "titel": "MIT Great Dome",
+   "kurz": "MIT Great Dome",
+   "viertel": "Cambridge",
+   "text": "Die große Kuppel über dem Killian Court ist von 1916. Studenten stellten 1994 sogar ein als Streifenwagen verkleidetes Auto darauf.",
+   "credit": "Foto: Peacearth, CC BY-SA 4.0, Wikimedia Commons",
+   "bild": "b4a.jpg",
+   "masse": [
+    960,
+    550
+   ],
+   "alt": "MIT Great Dome, Cambridge"
+  },
+  "b5": {
+   "rubrik": "boston",
+   "titel": "Prospect Hill Monument",
+   "kurz": "Prospect Hill Monument",
+   "viertel": "Somerville",
+   "text": "Der Steinturm von 1903 steht dort, wo am 1. Januar 1776 die Grand-Union-Flagge wehte, die erste Flagge der vereinten Kolonien.",
+   "credit": "Foto: Daderot, CC0, Wikimedia Commons",
+   "bild": "b5.jpg",
+   "masse": [
+    960,
+    720
+   ],
+   "alt": "Prospect Hill Monument, Somerville"
+  },
+  "b5a": {
+   "rubrik": "boston",
+   "titel": "Somerville Theatre",
+   "kurz": "Somerville Theatre",
+   "viertel": "Somerville",
+   "text": "Das Kino und Theater am Davis Square öffnete 1914 und spielt bis heute.",
+   "credit": "Foto: Beyond My Ken, CC BY-SA 4.0, Wikimedia Commons",
+   "bild": "b5a.jpg",
+   "masse": [
+    960,
+    658
+   ],
+   "alt": "Somerville Theatre, Somerville"
+  },
+  "b6": {
+   "rubrik": "boston",
+   "titel": "Highland Light",
+   "kurz": "Highland Light",
+   "viertel": "Cape Cod",
+   "text": "Der erste Leuchtturm auf Cape Cod stand hier 1797. Der heutige Turm von 1857 wurde 1996 rund 140 Meter landeinwärts gerückt, weil die Klippe abbrach.",
+   "credit": "Foto: Russ, CC BY 2.0, Wikimedia Commons",
+   "bild": "b6.jpg",
+   "masse": [
+    960,
+    638
+   ],
+   "alt": "Highland Light, Cape Cod"
+  },
+  "b6a": {
+   "rubrik": "boston",
+   "titel": "Pilgrim Monument",
+   "kurz": "Pilgrim Monument",
+   "viertel": "Cape Cod",
+   "text": "Der 77 Meter hohe Turm in Provincetown erinnert daran, dass die Pilger der Mayflower 1620 zuerst hier an Land gingen.",
+   "credit": "Foto: Jacob Beach, CC BY-SA 4.0, Wikimedia Commons",
+   "bild": "b6a.jpg",
+   "masse": [
+    960,
+    806
+   ],
+   "alt": "Pilgrim Monument, Cape Cod"
+  },
+  "b7": {
+   "rubrik": "boston",
+   "titel": "Motif No. 1",
+   "kurz": "Motif No. 1",
+   "viertel": "Cape Ann",
+   "text": "Ein roter Fischerschuppen im Hafen von Rockport, angeblich das meistgemalte Gebäude Amerikas. Nach dem Blizzard von 1978 wurde er neu aufgebaut.",
+   "credit": "Foto: John Phelan, CC BY-SA 4.0, Wikimedia Commons",
+   "bild": "b7.jpg",
+   "masse": [
+    960,
+    640
+   ],
+   "alt": "Motif No. 1, Cape Ann"
+  },
+  "b7a": {
+   "rubrik": "boston",
+   "titel": "Fisherman's Memorial",
+   "kurz": "Fisherman's Memorial",
+   "viertel": "Cape Ann",
+   "text": "Der Mann am Steuer in Gloucester, 1925 aufgestellt, erinnert an die Fischer der Stadt, die auf See geblieben sind.",
+   "credit": "Foto: Adavyd, CC BY-SA 3.0, Wikimedia Commons",
+   "bild": "b7a.jpg",
+   "masse": [
+    960,
+    643
+   ],
+   "alt": "Fisherman's Memorial, Cape Ann"
+  },
+  "b8": {
+   "rubrik": "boston",
+   "titel": "Massachusetts State House",
+   "kurz": "Massachusetts State House",
+   "viertel": "Beacon Hill",
+   "text": "Das Parlament von Massachusetts, entworfen von Charles Bulfinch und 1798 fertig. Die Kuppel ist seit 1874 vergoldet.",
+   "credit": "Foto: Aschulkins, CC BY-SA 4.0, Wikimedia Commons",
+   "bild": "b8.jpg",
+   "masse": [
+    960,
+    720
+   ],
+   "alt": "Massachusetts State House, Beacon Hill"
+  },
+  "b8a": {
+   "rubrik": "boston",
+   "titel": "Louisburg Square",
+   "kurz": "Louisburg Square",
+   "viertel": "Beacon Hill",
+   "text": "Backsteinhäuser um einen umzäunten Garten, gebaut zwischen 1834 und 1847. Der Platz gehört bis heute den Anwohnern gemeinsam.",
+   "credit": "Foto: Urban (Wikipedia), CC BY-SA 3.0, Wikimedia Commons",
+   "bild": "b8a.jpg",
+   "masse": [
+    960,
+    1294
+   ],
+   "alt": "Louisburg Square, Beacon Hill"
+  },
+  "sb1": {
+   "rubrik": "musikb",
+   "titel": "Massachusetts",
+   "kurz": "Massachusetts",
+   "wer": "Bee Gees",
+   "jahr": "1967",
+   "spotify": "2R30N7DHSavVqORsbMApqV",
+   "text": "Ein Lied über das Heimweh nach Massachusetts, dem Staat, in dem Boston liegt. Die Bee Gees waren noch nie dort, als sie es schrieben."
+  },
+  "sb2": {
+   "rubrik": "musikb",
+   "titel": "Dirty Water",
+   "kurz": "Dirty Water",
+   "wer": "The Standells",
+   "jahr": "1966",
+   "spotify": "3NINDFPIYnyT26cWWRomOQ",
+   "text": "Bostons heimliche Hymne. Im Fenway Park läuft sie nach jedem Heimsieg der Red Sox."
+  },
+  "sb3": {
+   "rubrik": "musikb",
+   "titel": "Sleigh Ride",
+   "kurz": "Sleigh Ride",
+   "wer": "Boston Pops, Arthur Fiedler",
+   "spotify": "0BL0Xz97IkXED5bhYndUUB",
+   "text": "Geschrieben hat es Leroy Anderson, ein Harvard-Absolvent. Die Boston Pops spielten es 1948 zum ersten Mal."
+  },
+  "sb4": {
+   "rubrik": "musikb",
+   "titel": "Jingle Bells",
+   "kurz": "Jingle Bells",
+   "wer": "Ella Fitzgerald",
+   "jahr": "1960",
+   "spotify": "3SKKn2RJgtKoxX4t6S35VI",
+   "text": "Medford bei Boston sagt, das Lied sei dort 1850 entstanden. Ob das stimmt, ist umstritten."
+  },
+  "sb5": {
+   "rubrik": "musikb",
+   "titel": "M.T.A.",
+   "kurz": "M.T.A.",
+   "wer": "The Kingston Trio",
+   "jahr": "1959",
+   "spotify": "7czDlyNEoVpFzh8A4bNSdS",
+   "text": "Das Lied von Charlie, der in Bostons U-Bahn festsitzt. Die Fahrkarte dort heißt bis heute CharlieCard."
+  },
+  "sb6": {
+   "rubrik": "musikb",
+   "titel": "Old Cape Cod",
+   "kurz": "Old Cape Cod",
+   "wer": "Patti Page",
+   "jahr": "1957",
+   "spotify": "1H625U2yTSLAEZrHFasZ3b",
+   "text": "Der Ohrwurm über Cape Cod."
+  },
+  "sb7": {
+   "rubrik": "musikb",
+   "titel": "More Than a Feeling",
+   "kurz": "More Than a Feeling",
+   "wer": "Boston",
+   "jahr": "1976",
+   "spotify": "1QEEqeFIZktqIpPI4jSVSF",
+   "text": "Die Band heißt wie die Stadt. Tom Scholz nahm einen Großteil des ersten Albums in seinem Keller auf."
+  },
+  "sb8": {
+   "rubrik": "musikb",
+   "titel": "Please Come to Boston",
+   "kurz": "Please Come to Boston",
+   "wer": "Dave Loggins",
+   "jahr": "1974",
+   "spotify": "1pfSKTDigM2xnWG2Y0AquA",
+   "text": "Eine Einladung nach Boston, für den Frühling."
+  },
+  "sb9": {
+   "rubrik": "musikb",
+   "titel": "Sweet Baby James",
+   "kurz": "Sweet Baby James",
+   "wer": "James Taylor",
+   "jahr": "1970",
+   "spotify": "1lZJzhTAzXWgEY3RSw9cvx",
+   "text": "James Taylor stammt aus Boston. Im Lied fährt er durch den Schnee von Stockbridge nach Boston."
+  },
+  "sb10": {
+   "rubrik": "musikb",
+   "titel": "Sweet Caroline",
+   "kurz": "Sweet Caroline",
+   "wer": "Neil Diamond",
+   "jahr": "1969",
+   "spotify": "62AuGbAkt8Ox2IrFFb8GKV",
+   "text": "Im Fenway Park singen es alle mit, bei jedem Heimspiel der Red Sox."
+  },
+  "sm1": {
+   "rubrik": "musikm",
+   "titel": "Winter",
+   "kurz": "Winter",
+   "wer": "The Rolling Stones",
+   "jahr": "1973",
+   "spotify": "5BquOJwWEEJMGqXsUNWjHu",
+   "text": "Aus „Goats Head Soup“. Mick Taylor spielt die Leadgitarre."
+  },
+  "sm2": {
+   "rubrik": "musikm",
+   "titel": "Verdamp lang her",
+   "kurz": "Verdamp lang her",
+   "wer": "BAP",
+   "jahr": "live 1984",
+   "spotify": "6oF2MOllrrHKm3zvojde2k",
+   "text": "Wolfgang Niedecken singt über seinen Vater. Hier live, von „Live & Deutlich“."
+  },
+  "sm3": {
+   "rubrik": "musikm",
+   "titel": "Run Rudolph Run",
+   "kurz": "Run Rudolph Run",
+   "wer": "Keith Richards",
+   "jahr": "1978",
+   "spotify": "0wB9KBcgpWsDaHYgrY6gYQ",
+   "text": "Keiths erste Solo-Single, ein Song von Chuck Berry. Erschienen zu Weihnachten 1978."
+  },
+  "sm4": {
+   "rubrik": "musikm",
+   "titel": "Wild Horses",
+   "kurz": "Wild Horses",
+   "wer": "The Rolling Stones",
+   "jahr": "1971",
+   "spotify": "52dm9op3rbfAkc1LGXgipW",
+   "text": "Aus „Sticky Fingers“, eine der schönsten Balladen der Band."
+  },
+  "sm5": {
+   "rubrik": "musikm",
+   "titel": "Do kanns zaubere",
+   "kurz": "Do kanns zaubere",
+   "wer": "BAP",
+   "jahr": "1982",
+   "spotify": "10eOF4NYTk7mGzXyF7Uxby",
+   "text": "Die große Liebesballade von BAP, aus „Vun drinne noh drusse“."
+  },
+  "sm6": {
+   "rubrik": "musikm",
+   "titel": "Gimme Shelter",
+   "kurz": "Gimme Shelter",
+   "wer": "The Rolling Stones",
+   "jahr": "1969",
+   "spotify": "6H3kDe7CGoWYBabAeVWGiD",
+   "text": "Merry Clayton singt die zweite Stimme. Sie wurde dafür mitten in der Nacht ins Studio geholt."
+  },
+  "sm7": {
+   "rubrik": "musikm",
+   "titel": "Mit 18",
+   "kurz": "Mit 18",
+   "wer": "Westernhagen",
+   "jahr": "1978",
+   "spotify": "0rb4TvajfVkHvxO5ismHvh",
+   "text": "Aus „Mit Pfefferminz bin ich dein Prinz“. Ein Blick zurück auf die Jugend."
+  },
+  "sm8": {
+   "rubrik": "musikm",
+   "titel": "It’s a Long Way to the Top",
+   "kurz": "It’s a Long Way to the Top",
+   "wer": "AC/DC",
+   "jahr": "1975",
+   "spotify": "7nemcVsXVFZF01iqpIIo2Y",
+   "text": "Bon Scott spielt Dudelsack. Die Tributeband Dirty Deeds spielt seine Songs am 29. Dezember in Osnabrück."
+  },
+  "sm9": {
+   "rubrik": "musikm",
+   "titel": "You Can’t Always Get What You Want",
+   "kurz": "You Can’t Always Get What You Want",
+   "wer": "The Rolling Stones",
+   "jahr": "1969",
+   "spotify": "6lFZbCc7pn6Lme1NP7qQqQ",
+   "text": "Am Anfang singt der London Bach Choir."
+  },
+  "sm10": {
+   "rubrik": "musikm",
+   "titel": "Cello",
+   "kurz": "Cello",
+   "wer": "Udo Lindenberg",
+   "jahr": "1973",
+   "spotify": "0PBOJadCOGsJGUv6zqr8PO",
+   "text": "Udos Lied über die Schulfreundin, die Cello spielte."
+  },
+  "w1": {
+   "rubrik": "witz",
+   "titel": "Ich muss ja",
+   "kurz": "Ich muss ja",
+   "text": "Ein Mann kommt früher nach Hause und findet seine Frau mit seinem besten Freund im Bett. Er bleibt in der Tür stehen und schüttelt den Kopf: „Heinz, ich muss ja. Aber du?“"
+  },
+  "w2": {
+   "rubrik": "witz",
+   "titel": "Hätten Sie aber können",
+   "kurz": "Hätten Sie aber können",
+   "text": "Ein Paar übernachtet in einem teuren Hotel. Am Morgen liegt eine Rechnung über 900 Euro auf dem Tresen. „Für eine Nacht?“ – „Wir haben Sauna, Schwimmbad und Golfplatz. Das stand Ihnen alles zur Verfügung.“ – „Wir haben nichts davon benutzt.“ – „Hätten Sie aber können.“ Der Mann streicht die 900 Euro durch. „Was soll das?“ – „Sie haben mit meiner Frau geschlafen.“ – „Habe ich nicht!“ – „Hätten Sie aber können.“"
+  },
+  "w3": {
+   "rubrik": "witz",
+   "titel": "Drei gute Adressen",
+   "kurz": "Drei gute Adressen",
+   "text": "Ein Mann geht im Dom zur Beichte: „Herr Pfarrer, ich hatte etwas mit einer verheirateten Frau.“ – „War es die Frau Terhorst?“ – „Das sage ich nicht.“ – „Die Frau Brinkmann?“ – „Das sage ich nicht.“ – „Die Frau Schulte?“ – „Das sage ich auch nicht.“ – „Dann gibt es keine Absolution.“ Draußen wartet sein Freund: „Und?“ – „Keine Absolution. Aber drei gute Adressen.“"
+  },
+  "w4": {
+   "rubrik": "witz",
+   "titel": "Was Schmutziges",
+   "kurz": "Was Schmutziges",
+   "text": "Sie flüstert ihm im Bett ins Ohr: „Sag mir was Schmutziges.“ Er denkt kurz nach: „Küche, Bad, Flur.“"
+  },
+  "w5": {
+   "rubrik": "witz",
+   "titel": "Der Teebeutel",
+   "kurz": "Der Teebeutel",
+   "text": "Was ist der Unterschied zwischen Schalke und einem Teebeutel? Der Teebeutel bleibt länger im Pokal."
+  },
+  "w6": {
+   "rubrik": "witz",
+   "titel": "Grund genug",
+   "kurz": "Grund genug",
+   "text": "Eine Frau beim Scheidungsanwalt. „Haben Sie denn einen Grund?“ – „Ja, zwei Hektar in Wolbeck.“ – „Ich meine: Leben Sie in Gütergemeinschaft?“ – „Nein, in Gievenbeck.“ – „Gute Frau, warum wollen Sie sich überhaupt scheiden lassen?“ – „Mit meinem Mann kann man einfach nicht reden.“"
+  },
+  "w7": {
+   "rubrik": "witz",
+   "titel": "Länger leben",
+   "kurz": "Länger leben",
+   "text": "Der Arzt nach der Untersuchung: „Ab heute kein Alkohol, keine Zigarren und keine Frauen.“ – „Lebe ich dann länger?“ – „Das nicht. Aber es kommt Ihnen länger vor.“"
+  },
+  "w8": {
+   "rubrik": "witz",
+   "titel": "Der letzte Arzt",
+   "kurz": "Der letzte Arzt",
+   "text": "Keith Richards beim Arzt. „Herr Richards, wenn Sie so weitermachen, sind Sie in fünf Jahren tot.“ Keith zündet sich eine an: „Das hat mein letzter Arzt auch gesagt. Ich war auf seiner Beerdigung.“"
+  },
+  "w9": {
+   "rubrik": "witz",
+   "titel": "Die Hälfte",
+   "kurz": "Die Hälfte",
+   "text": "„Schatz, was würdest du machen, wenn ich im Lotto gewinne?“ – „Die Hälfte nehmen und abhauen.“ – „Gut. Ich habe zwölf Euro gewonnen. Hier sind sechs. Tschüss.“"
+  },
+  "w10": {
+   "rubrik": "witz",
+   "titel": "Drei Fragen",
+   "kurz": "Drei Fragen",
+   "text": "„Was kostet bei Ihnen eine Rechtsauskunft?“ – „300 Euro für drei Fragen.“ – „Ist das nicht ziemlich teuer?“ – „Ja. Und Ihre dritte Frage?“"
+  },
+  "w11": {
+   "rubrik": "witz",
+   "titel": "Drei Bier",
+   "kurz": "Drei Bier",
+   "text": "Ein Mann bestellt in seiner Kneipe jeden Abend drei Bier, für sich und seine zwei Brüder in Amerika. Eines Abends bestellt er nur zwei. Der Wirt: „Mein Beileid.“ – „Nein, nein, den beiden geht’s gut. Ich hab nur aufgehört zu trinken.“"
+  },
+  "h3": {
+   "rubrik": "harvard",
+   "titel": "Gottesdienst an Heiligabend",
+   "kurz": "Heiligabend, Memorial Church",
+   "ort": "Memorial Church, Harvard Yard",
+   "wann": "Heute 17 Uhr, bei uns 23 Uhr",
+   "text": "Der Heiligabend-Gottesdienst der Universitätskirche, es predigt Matthew Ichihashi Potts. Er wird live auf YouTube und im Radiosender WHRB übertragen.",
+   "eintritt": "Eintritt frei",
+   "quelle": "memorialchurch.harvard.edu"
+  },
+  "h4": {
+   "rubrik": "harvard",
+   "titel": "Harvard hat zu: der Gottesdienst von gestern zum Nachhören",
+   "kurz": "Gottesdienst zum Nachhören",
+   "ort": "Memorial Church, Harvard Yard",
+   "wann": "Jederzeit",
+   "text": "Am ersten Feiertag sind Universität und Museen geschlossen. Die Aufnahme des Heiligabend-Gottesdienstes steht auf der Seite der Memorial Church.",
+   "eintritt": "Frei",
+   "quelle": "memorialchurch.harvard.edu"
+  },
+  "h5": {
+   "rubrik": "harvard",
+   "titel": "Alfonso Ossorio: Line and Lineage",
+   "kurz": "Alfonso Ossorio",
+   "ort": "Harvard Art Museums, 32 Quincy Street",
+   "wann": "Heute 10 bis 17 Uhr, bei uns 16 bis 23 Uhr",
+   "text": "Ossorio wurde auf den Philippinen geboren, studierte in Harvard Kunstgeschichte und gehörte nach dem Krieg zur Avantgarde in New York. Zu sehen sind Drucke, Zeichnungen und Bilder in Wachs.",
+   "eintritt": "Eintritt frei",
+   "quelle": "harvardartmuseums.org"
+  },
+  "h6": {
+   "rubrik": "harvard",
+   "titel": "The Way We Never Were",
+   "kurz": "The Way We Never Were",
+   "ort": "Harvard Art Museums, 32 Quincy Street",
+   "wann": "Heute 10 bis 17 Uhr, bei uns 16 bis 23 Uhr",
+   "text": "Fotografien aus einer Sammlung amerikanischer Berufsfotografen. Sie zeigen, wie solche Bilder prägten, wie Amerika sich nach dem Krieg selbst sah.",
+   "eintritt": "Eintritt frei",
+   "quelle": "harvardartmuseums.org"
+  },
+  "h7": {
+   "rubrik": "harvard",
+   "titel": "Midwinter Revels: die letzte Vorstellung",
+   "kurz": "Revels, letzte Vorstellung",
+   "ort": "Sanders Theatre, 45 Quincy Street",
+   "wann": "Heute 13 Uhr, bei uns 19 Uhr",
+   "text": "Zum letzten Mal in diesem Winter. Ab morgen gibt es die Show bis 10. Januar auch als Video.",
+   "eintritt": "Karten 47 bis 107 Dollar",
+   "quelle": "Harvard Box Office"
+  },
+  "h8": {
+   "rubrik": "harvard",
+   "titel": "Au: Origins Unearthed",
+   "kurz": "Gold im Naturkundemuseum",
+   "ort": "Harvard Museum of Natural History, 26 Oxford Street",
+   "wann": "Heute 9 bis 17 Uhr, bei uns 15 bis 23 Uhr",
+   "text": "Nach den Feiertagen öffnet das Naturkundemuseum wieder. Die Ausstellung folgt dem Gold von seiner Entstehung in der Erde bis zu den Stücken von sechs Juwelieren.",
+   "eintritt": "Eintritt 20 Dollar",
+   "quelle": "hmnh.harvard.edu"
+  },
+  "h10": {
+   "rubrik": "harvard",
+   "titel": "From Iran: A Visual Testimony",
+   "kurz": "From Iran",
+   "ort": "Peabody Museum, 11 Divinity Avenue",
+   "wann": "Täglich 9 bis 17 Uhr, bei uns 15 bis 23 Uhr",
+   "text": "Fotografien der iranischen Künstlerin Azadeh Akhlaghi.",
+   "eintritt": "Eintritt 20 Dollar",
+   "quelle": "peabody.harvard.edu",
+   "ab": "2026-12-29",
+   "zu": [
+    "2027-01-01"
+   ]
+  },
+  "q1": {
+   "rubrik": "quiz",
+   "titel": "EM 1972: Wer traf zweimal?",
+   "kurz": "EM 1972: Wer traf zweimal?",
+   "jahr": "1972",
+   "frage": "EM-Finale in Brüssel gegen die Sowjetunion, 3:0. Wer traf zweimal?",
+   "opts": [
+    "Herbert Wimmer",
+    "Jupp Heynckes",
+    "Gerd Müller",
+    "Uli Hoeneß"
+   ],
+   "richtig": 2,
+   "aufloesung": "Gerd Müller traf zweimal, Herbert Wimmer einmal."
+  },
+  "q2": {
+   "rubrik": "quiz",
+   "titel": "1970: Wo kniete Brandt?",
+   "kurz": "1970: Wo kniete Brandt?",
+   "jahr": "1970",
+   "frage": "Willy Brandt kniet vor einem Denkmal nieder. In welcher Stadt?",
+   "opts": [
+    "Prag",
+    "Moskau",
+    "Erfurt",
+    "Warschau"
+   ],
+   "richtig": 3,
+   "aufloesung": "Am 7. Dezember 1970 in Warschau, am Denkmal für die Helden des Ghettos."
+  },
+  "q3": {
+   "rubrik": "quiz",
+   "titel": "1969: Wo spielten die Stones gratis?",
+   "kurz": "1969: Wo spielten die Stones gratis?",
+   "jahr": "1969",
+   "frage": "Zwei Tage nach dem Tod von Brian Jones geben die Stones ein Gratiskonzert. Wo?",
+   "opts": [
+    "Altamont, Kalifornien",
+    "Hyde Park, London",
+    "Waldbühne Berlin",
+    "Wembley-Stadion"
+   ],
+   "richtig": 1,
+   "aufloesung": "Am 5. Juli 1969 im Londoner Hyde Park."
+  },
+  "q4": {
+   "rubrik": "quiz",
+   "titel": "1983: Welches neue Grundrecht?",
+   "kurz": "1983: Welches neue Grundrecht?",
+   "jahr": "1983",
+   "frage": "Mit dem Volkszählungsurteil entwickelt das Bundesverfassungsgericht ein neues Grundrecht. Welches?",
+   "opts": [
+    "Fernmeldegeheimnis",
+    "Vertraulichkeit von IT-Systemen",
+    "Informationelle Selbstbestimmung",
+    "Recht auf Vergessenwerden"
+   ],
+   "richtig": 2,
+   "aufloesung": "Das Recht auf informationelle Selbstbestimmung, verkündet am 15. Dezember 1983. Das IT-Grundrecht kam erst 2008."
+  },
+  "q5": {
+   "rubrik": "quiz",
+   "titel": "1977: Gladbachs Gegner in Rom?",
+   "kurz": "1977: Gladbachs Gegner in Rom?",
+   "jahr": "1977",
+   "frage": "Borussia Mönchengladbach steht im Finale des Europapokals der Landesmeister in Rom. Gegen wen?",
+   "opts": [
+    "Real Madrid",
+    "FC Liverpool",
+    "Ajax Amsterdam",
+    "Juventus Turin"
+   ],
+   "richtig": 1,
+   "aufloesung": "Gegen den FC Liverpool, der 3:1 gewann."
+  },
+  "q6": {
+   "rubrik": "quiz",
+   "titel": "1963: Wie lange blieb Preußen?",
+   "kurz": "1963: Wie lange blieb Preußen?",
+   "jahr": "1963",
+   "frage": "Preußen Münster spielt in der ersten Bundesliga-Saison. Wie lange blieb der Verein?",
+   "opts": [
+    "Fünf Spielzeiten",
+    "Bis 1972",
+    "Eine Saison",
+    "Drei Spielzeiten"
+   ],
+   "richtig": 2,
+   "aufloesung": "Nur eine Saison: 1964 stieg Preußen wieder ab."
+  },
+  "q7": {
+   "rubrik": "quiz",
+   "titel": "EM 1976: Wer schoss drüber?",
+   "kurz": "EM 1976: Wer schoss drüber?",
+   "jahr": "1976",
+   "frage": "EM-Finale in Belgrad gegen die Tschechoslowakei, Elfmeterschießen. Wer schoss über das Tor?",
+   "opts": [
+    "Rainer Bonhof",
+    "Franz Beckenbauer",
+    "Dieter Müller",
+    "Uli Hoeneß"
+   ],
+   "richtig": 3,
+   "aufloesung": "Uli Hoeneß. Danach lupfte Antonín Panenka den Ball zum Sieg ins Tor."
+  },
+  "q8": {
+   "rubrik": "quiz",
+   "titel": "1989: Wer verlas die Reiseregelung?",
+   "kurz": "1989: Wer verlas die Reiseregelung?",
+   "jahr": "1989",
+   "frage": "Am Abend des 9. November verliest ein SED-Funktionär die neue Reiseregelung. Wer?",
+   "opts": [
+    "Erich Honecker",
+    "Günter Schabowski",
+    "Hans Modrow",
+    "Egon Krenz"
+   ],
+   "richtig": 1,
+   "aufloesung": "Günter Schabowski, auf einer Pressekonferenz in Ost-Berlin."
+  },
+  "q9": {
+   "rubrik": "quiz",
+   "titel": "1966: Wer entschied auf Tor?",
+   "kurz": "1966: Wer entschied auf Tor?",
+   "jahr": "1966",
+   "frage": "Das Wembley-Tor im WM-Finale. Welcher Linienrichter entschied auf Tor?",
+   "opts": [
+    "Gottfried Dienst",
+    "Kurt Tschenscher",
+    "Tofiq Bachramow",
+    "Jack Taylor"
+   ],
+   "richtig": 2,
+   "aufloesung": "Tofiq Bachramow. Schiedsrichter Gottfried Dienst hatte ihn gefragt."
+  },
+  "q10": {
+   "rubrik": "quiz",
+   "titel": "1971: Welches Album mit Reißverschluss?",
+   "kurz": "1971: Welches Album mit Reißverschluss?",
+   "jahr": "1971",
+   "frage": "Andy Warhol entwirft ein Plattencover mit echtem Reißverschluss. Für welches Album der Stones?",
+   "opts": [
+    "Exile on Main St.",
+    "Some Girls",
+    "Let It Bleed",
+    "Sticky Fingers"
+   ],
+   "richtig": 3,
+   "aufloesung": "„Sticky Fingers“, 1971."
+  },
+  "h9": {
+   "rubrik": "harvard",
+   "titel": "Die Glasblumen",
+   "kurz": "Glasblumen",
+   "ort": "Harvard Museum of Natural History, 26 Oxford Street",
+   "wann": "Heute 9 bis 17 Uhr, bei uns 15 bis 23 Uhr",
+   "text": "4.300 Modelle aus Glas, die 780 Pflanzenarten zeigen. Leopold und Rudolf Blaschka fertigten sie von 1886 bis 1936 in ihrer Werkstatt bei Dresden.",
+   "eintritt": "Eintritt 20 Dollar",
+   "quelle": "hmnh.harvard.edu"
+  },
+  "h1": {
+   "rubrik": "harvard",
+   "titel": "On Location: Drawing the Outdoors",
+   "kurz": "On Location",
+   "ort": "Harvard Art Museums, 32 Quincy Street",
+   "wann": "Heute 10 bis 15 Uhr, bei uns 16 bis 21 Uhr",
+   "text": "Rund 140 Zeichnungen, Aquarelle und Pastelle, die unter freiem Himmel entstanden sind: von Turner, Constable, Courbet, Manet, Morisot, Cézanne und van Gogh. Noch bis 17. Januar.",
+   "eintritt": "Eintritt frei",
+   "quelle": "harvardartmuseums.org",
+   "beleg": "https://harvardartmuseums.org/visit/policies/hours-closings"
+  },
+  "e1": {
+   "rubrik": "kultur",
+   "titel": "Weihnachtskonzert „In dulci jubilo“",
+   "kurz": "Konzert „In dulci jubilo“",
+   "ort": "Sinfonieorchester Münster, Theater Münster",
+   "termine": [
+    [
+     "2026-12-25",
+     "16 Uhr"
+    ]
+   ]
+  },
+  "e2": {
+   "rubrik": "kultur",
+   "titel": "Picasso und die Keramik",
+   "kurz": "Picasso und die Keramik",
+   "ort": "Kunstmuseum Pablo Picasso, bis 21. Februar",
+   "zeiten": {
+    "2": "10 bis 18 Uhr",
+    "3": "10 bis 18 Uhr",
+    "4": "10 bis 18 Uhr",
+    "5": "10 bis 18 Uhr",
+    "6": "10 bis 18 Uhr",
+    "7": "10 bis 18 Uhr"
+   },
+   "zu": [
+    "2026-12-24",
+    "2026-12-25",
+    "2026-12-31",
+    "2027-01-01"
+   ],
+   "bis": "2027-02-21",
+   "beleg": "https://www.kunstmuseum-picasso-muenster.de/"
+  },
+  "e3": {
+   "rubrik": "kultur",
+   "titel": "Gerhard Richter: „Strich (auf Blau)“ und „Strich (auf Rot)“",
+   "kurz": "Richter: zwei Striche",
+   "ort": "LWL-Museum für Kunst und Kultur",
+   "zeiten": {
+    "2": "10 bis 18 Uhr",
+    "3": "10 bis 18 Uhr",
+    "4": "10 bis 18 Uhr",
+    "5": "10 bis 18 Uhr",
+    "6": "10 bis 18 Uhr",
+    "7": "10 bis 18 Uhr"
+   },
+   "zu": [
+    "2026-12-24",
+    "2026-12-25",
+    "2026-12-31",
+    "2027-01-01"
+   ]
+  },
+  "e4": {
+   "rubrik": "kultur",
+   "titel": "Gerhard Richter: „Zwei graue Doppelspiegel für ein Pendel“",
+   "kurz": "Richter: Doppelspiegel",
+   "ort": "Dominikanerkirche",
+   "zeiten": {
+    "3": "11 bis 18 Uhr",
+    "4": "11 bis 18 Uhr",
+    "5": "11 bis 18 Uhr",
+    "6": "11 bis 18 Uhr",
+    "7": "11 bis 18 Uhr"
+   },
+   "zu": [
+    "2026-12-24",
+    "2026-12-25",
+    "2026-12-31",
+    "2027-01-01",
+    "2026-12-26"
+   ]
+  },
+  "e6": {
+   "rubrik": "kultur",
+   "titel": "„Himmelsleiter“ von Billi Thanner",
+   "kurz": "Himmelsleiter Lamberti",
+   "ort": "Am Turm von St. Lamberti",
+   "immer": true
+  },
+  "e10": {
+   "rubrik": "kultur",
+   "titel": "„Peaceful Colors“ von Gregor Eisenmann",
+   "kurz": "Lichtkunst im Bahnhof",
+   "ort": "Empfangshalle des Hauptbahnhofs",
+   "immer": true
+  },
+  "e7": {
+   "rubrik": "kultur",
+   "titel": "Xmas Lights „Fire & Ice“",
+   "kurz": "Xmas Lights im Zoo",
+   "ort": "Allwetterzoo, bis 10. Januar",
+   "zeiten": {
+    "1": "17 bis 21 Uhr",
+    "2": "17 bis 21 Uhr",
+    "3": "17 bis 21 Uhr",
+    "4": "17 bis 21 Uhr",
+    "5": "17 bis 21 Uhr",
+    "6": "17 bis 21 Uhr",
+    "7": "17 bis 21 Uhr"
+   },
+   "zu": [
+    "2026-12-24",
+    "2026-12-31",
+    "2027-01-01"
+   ],
+   "bis": "2027-01-10",
+   "beleg": "https://xmas-lights.de/"
+  },
+  "e8": {
+   "rubrik": "kultur",
+   "titel": "Stadtmuseum: Münster seit 793",
+   "kurz": "Stadtmuseum",
+   "ort": "Stadtmuseum Münster",
+   "zeiten": {
+    "2": "10 bis 18 Uhr",
+    "3": "10 bis 18 Uhr",
+    "4": "10 bis 18 Uhr",
+    "5": "10 bis 18 Uhr",
+    "6": "11 bis 18 Uhr",
+    "7": "11 bis 18 Uhr"
+   },
+   "zu": [
+    "2026-12-24",
+    "2026-12-25",
+    "2026-12-31"
+   ],
+   "sonder": {
+    "2027-01-01": "11 bis 18 Uhr"
+   },
+   "beleg": "https://www.stadt-muenster.de/museum/aktuelles"
+  },
+  "e9": {
+   "rubrik": "kultur",
+   "titel": "Friedenssaal im Historischen Rathaus",
+   "kurz": "Friedenssaal",
+   "ort": "Historisches Rathaus, Prinzipalmarkt",
+   "zeiten": {
+    "2": "10 bis 17 Uhr",
+    "3": "10 bis 17 Uhr",
+    "4": "10 bis 17 Uhr",
+    "5": "10 bis 17 Uhr",
+    "6": "10 bis 16 Uhr",
+    "7": "10 bis 16 Uhr"
+   },
+   "zu": [
+    "2026-12-24",
+    "2026-12-25",
+    "2026-12-31",
+    "2027-01-01",
+    "2026-12-26"
+   ],
+   "beleg": "https://www.stadt-muenster.de/tourismus/sehenswertes/altstadt/rathaus-stadtweinhaus"
+  },
+  "k2": {
+   "rubrik": "konzerte",
+   "titel": "Ski’s Country Trash",
+   "kurz": "Ski’s Country Trash",
+   "ort": "Hyde Park, Osnabrück. Outlaw-Country und dreckiger Rock’n’Roll zwischen Johnny Cash und Elvis, Karten ab 25,30 Euro",
+   "termine": [
+    [
+     "2026-12-28",
+     "20 Uhr"
+    ]
+   ]
+  },
+  "k3": {
+   "rubrik": "konzerte",
+   "titel": "Dirty Deeds: A Tribute to AC/DC",
+   "kurz": "Dirty Deeds (AC/DC)",
+   "ort": "Lagerhalle, Osnabrück. AC/DC-Tributeband seit 2001, mit den Songs der Bon-Scott-Jahre, Karten ab 23 Euro",
+   "termine": [
+    [
+     "2026-12-29",
+     "19.30 Uhr"
+    ]
+   ]
+  },
+  "k4": {
+   "rubrik": "konzerte",
+   "titel": "Jaya The Cat",
+   "kurz": "Jaya The Cat",
+   "ort": "Skaters Palace, Münster. Punk, Reggae und Ska, die Band stammt aus Boston",
+   "termine": [
+    [
+     "2026-12-29",
+     "20 Uhr"
+    ]
+   ]
+  },
+  "k5": {
+   "rubrik": "konzerte",
+   "titel": "Weihnachtskonzert „In dulci jubilo“",
+   "kurz": "Weihnachtskonzert Theater",
+   "ort": "Sinfonieorchester Münster, Theater Münster",
+   "termine": [
+    [
+     "2026-12-25",
+     "16 Uhr"
+    ]
+   ]
+  },
+  "k6": {
+   "rubrik": "konzerte",
+   "titel": "Vivaldi: Die vier Jahreszeiten",
+   "kurz": "Vivaldi, Vier Jahreszeiten",
+   "ort": "Philharmonie der Solisten, Friedenskapelle Münster",
+   "termine": [
+    [
+     "2026-12-27",
+     "16 und 20 Uhr"
+    ]
+   ]
+  },
+  "k7": {
+   "rubrik": "konzerte",
+   "titel": "Orgelkonzert in der Silvesternacht",
+   "kurz": "Orgel zu Silvester",
+   "ort": "Apostelkirche Münster",
+   "termine": [
+    [
+     "2026-12-31",
+     "22 Uhr"
+    ]
+   ]
+  },
+  "k8": {
+   "rubrik": "konzerte",
+   "titel": "Voodoo Lounge: Europe’s Greatest Rolling Stones Show",
+   "kurz": "Voodoo Lounge (Stones)",
+   "ort": "Rare Guitar, Hafenstraße, Münster. Tribute an die Stones, Karten ab 25 Euro",
+   "termine": [
+    [
+     "2027-02-06",
+     "20 Uhr"
+    ]
+   ],
+   "beleg": "https://bar.rareguitar.de/events/liste/"
+  },
+  "k9": {
+   "rubrik": "konzerte",
+   "titel": "Purple Rising: A Tribute to Deep Purple",
+   "kurz": "Purple Rising (Deep Purple)",
+   "ort": "Rare Guitar, Hafenstraße, Münster. Karten ab 20 Euro",
+   "termine": [
+    [
+     "2027-01-15",
+     "20 Uhr"
+    ]
+   ],
+   "beleg": "https://bar.rareguitar.de/events/liste/"
+  },
+  "k10": {
+   "rubrik": "konzerte",
+   "titel": "Abi Wallenstein & Chris Kramer",
+   "kurz": "Abi Wallenstein (Blues)",
+   "ort": "Hot Jazz Club, Münster. Ein Bluesabend, Karten ab 25,30 Euro",
+   "termine": [
+    [
+     "2027-01-14",
+     "20 Uhr"
+    ]
+   ],
+   "beleg": "https://www.hotjazzclub.de/event/abi-wallenstein-chris-kramer-2027/"
+  },
+  "k11": {
+   "rubrik": "konzerte",
+   "titel": "Grammophon Jazzband: The Beatles Rejazzed",
+   "kurz": "Beatles als Jazz",
+   "ort": "Hot Jazz Club, Münster. Beatles-Songs als Jazz, Karten ab 22,10 Euro",
+   "termine": [
+    [
+     "2027-01-16",
+     "20 Uhr"
+    ]
+   ],
+   "beleg": "https://www.hotjazzclub.de/event/grammophon-jazzband/"
+  },
+  "k12": {
+   "rubrik": "konzerte",
+   "titel": "The Silver Beatles",
+   "kurz": "The Silver Beatles",
+   "ort": "Halle Münsterland, Münster. Beatles-Tribute-Show am Nachmittag",
+   "termine": [
+    [
+     "2027-01-22",
+     "15 Uhr"
+    ]
+   ],
+   "beleg": "https://www.mcc-halle-muensterland.de/de/gaeste/veranstaltungen"
+  }
+ },
+ "plan": {
+  "2026-12-24": {
+   "boston": "b3",
+   "harvard": "h3",
+   "lektion": "i3",
+   "musikb": "sb3",
+   "musikm": "sm3",
+   "forschung": "f3",
+   "postkarte": "p2",
+   "quiz": "q3",
+   "witz": "w3",
+   "kultur": [
+    "e6",
+    "e1",
+    "e2"
+   ],
+   "konzerte": [
+    "k5",
+    "k2",
+    "k8"
+   ]
+  },
+  "2026-12-25": {
+   "boston": "b4",
+   "harvard": "h4",
+   "lektion": "i4",
+   "musikb": "sb4",
+   "musikm": "sm4",
+   "forschung": "f4",
+   "postkarte": "p1",
+   "quiz": "q4",
+   "witz": "w4",
+   "kultur": [
+    "e1",
+    "e6",
+    "e2"
+   ],
+   "konzerte": [
+    "k5",
+    "k2",
+    "k3"
+   ]
+  },
+  "2026-12-26": {
+   "boston": "b5",
+   "harvard": "h5",
+   "lektion": "i5",
+   "musikb": "sb5",
+   "musikm": "sm5",
+   "forschung": "f5",
+   "postkarte": "p5",
+   "quiz": "q5",
+   "witz": "w5",
+   "kultur": [
+    "e2",
+    "e3",
+    "e7"
+   ],
+   "konzerte": [
+    "k6",
+    "k2",
+    "k3"
+   ]
+  },
+  "2026-12-27": {
+   "boston": "b6",
+   "harvard": "h6",
+   "lektion": "i6",
+   "musikb": "sb6",
+   "musikm": "sm6",
+   "forschung": "f6",
+   "postkarte": "p4",
+   "quiz": "q6",
+   "witz": "w6",
+   "kultur": [
+    "e8",
+    "e4",
+    "e9"
+   ],
+   "konzerte": [
+    "k6",
+    "k2",
+    "k3"
+   ]
+  },
+  "2026-12-28": {
+   "boston": "b7",
+   "harvard": "h7",
+   "lektion": "i7",
+   "musikb": "sb7",
+   "musikm": "sm7",
+   "forschung": "f7",
+   "postkarte": "p8",
+   "quiz": "q7",
+   "witz": "w7",
+   "kultur": [
+    "e7",
+    "e10",
+    "e2"
+   ],
+   "konzerte": [
+    "k2",
+    "k3",
+    "k4"
+   ]
+  },
+  "2026-12-29": {
+   "boston": "b8",
+   "harvard": "h8",
+   "lektion": "i8",
+   "musikb": "sb8",
+   "musikm": "sm8",
+   "forschung": "f8",
+   "postkarte": "p7",
+   "quiz": "q8",
+   "witz": "w8",
+   "kultur": [
+    "e2",
+    "e8",
+    "e7"
+   ],
+   "konzerte": [
+    "k3",
+    "k4",
+    "k7"
+   ]
+  },
+  "2026-12-30": {
+   "boston": "b1",
+   "harvard": "h9",
+   "lektion": "i2",
+   "musikb": "sb1",
+   "musikm": "sm1",
+   "forschung": "f1",
+   "postkarte": "p3",
+   "quiz": "q1",
+   "witz": "w1",
+   "kultur": [
+    "e4",
+    "e2",
+    "e7"
+   ],
+   "konzerte": [
+    "k8",
+    "k9",
+    "k10"
+   ]
+  },
+  "2026-12-31": {
+   "boston": "b2",
+   "harvard": "h1",
+   "lektion": "i1",
+   "musikb": "sb2",
+   "musikm": "sm2",
+   "forschung": "f9",
+   "postkarte": "p6",
+   "quiz": "q2",
+   "witz": "w2",
+   "kultur": [
+    "e10",
+    "e6",
+    "e8"
+   ],
+   "konzerte": [
+    "k7",
+    "k9",
+    "k8"
+   ]
+  }
+ },
+ "pool": {
+  "boston": [
+   "b1a",
+   "b2a",
+   "b3a",
+   "b4a",
+   "b5a",
+   "b6a",
+   "b7a",
+   "b8a"
+  ],
+  "harvard": [
+   "h10"
+  ],
+  "lektion": [
+   "i9",
+   "i10",
+   "i11"
+  ],
+  "musikb": [
+   "sb9",
+   "sb10"
+  ],
+  "musikm": [
+   "sm9",
+   "sm10"
+  ],
+  "forschung": [
+   "f2"
+  ],
+  "postkarte": [
+   "p9",
+   "p10"
+  ],
+  "quiz": [
+   "q9",
+   "q10"
+  ],
+  "witz": [
+   "w9",
+   "w10",
+   "w11"
+  ],
+  "kultur": [],
+  "konzerte": [
+   "k11",
+   "k12"
+  ]
+ }
+}

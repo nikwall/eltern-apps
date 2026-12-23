@@ -1,0 +1,40 @@
+/* Martins Postille */
+:root { --blau: #003a5a; --blau2: #004a73; --orange: #f18825; --text: #1d1d1d; --grau: #4d4d4d; --sans: Figtree, Arial, sans-serif; --serif: "Source Serif 4", Georgia, serif; }
+html { background: var(--blau); }
+body { background: #ededed; color: var(--text); font-family: var(--sans); }
+a:focus-visible, button:focus-visible { outline: 3px solid var(--orange); outline-offset: 2px; }
+header { background: var(--blau); color: #ffffff; }
+.zeile { display: flex; flex-direction: column; gap: 4px; padding: calc(env(safe-area-inset-top) + 18px) 16px 12px; }
+h1 { font-size: 31px; line-height: 1; font-weight: 800; letter-spacing: -0.01em; }
+.zeile p { font-size: 14px; color: #d3e2ec; }
+nav { padding: 0 16px; background: var(--blau2); font-size: 14px; font-weight: 700; }
+nav a { color: #ffffff; border-top: 3px solid transparent; border-bottom: 3px solid transparent; }
+nav a:first-child { border-bottom-color: var(--orange); }
+main { display: flex; flex-direction: column; gap: 10px; padding-top: 10px; }
+section { padding: 18px 16px; background: #ffffff; }
+.rubrik { font-size: 12px; font-weight: 700; letter-spacing: 0.04em; text-transform: uppercase; color: var(--blau); }
+h2 { font-size: 24px; line-height: 1.18; font-weight: 800; }
+.text { font-size: 18px; line-height: 1.45; }
+.witztext { font-family: var(--serif); font-size: 20px; line-height: 1.5; }
+.klein { font-size: 13px; line-height: 1.4; color: var(--grau); }
+.wer { margin-top: -4px; font-size: 15px; color: var(--grau); }
+.morgen, .herkunft, #harvard .wann { font-size: 15px; line-height: 1.4; font-weight: 700; color: var(--blau); }
+.satz { font-size: 20px; line-height: 1.35; font-weight: 700; }
+#boston { padding-top: 0; }
+#boston img { width: calc(100% + 32px); margin: 0 -16px; }
+.antworten { display: flex; flex-direction: column; gap: 8px; }
+.antworten button { display: flex; justify-content: space-between; align-items: center; gap: 8px; min-height: 50px; padding: 6px 14px; border: 1.5px solid var(--text); background: #ffffff; text-align: left; font-size: 17px; font-weight: 600; }
+.antworten [aria-disabled] { cursor: default; }
+.antworten .richtig { border-color: var(--blau); background: var(--blau); color: #ffffff; }
+.antworten .falsch { background: #d1d1d1; }
+.marke { font-size: 13px; font-weight: 700; }
+.termine { border-bottom: 1px solid #d1d1d1; }
+.termine li { border-top: 1px solid #d1d1d1; }
+.termine .wann { font-size: 14px; font-weight: 600; color: var(--blau); }
+.termine h3 { font-size: 20px; line-height: 1.2; font-weight: 800; }
+.termine .ort { font-size: 16px; line-height: 1.4; color: #333333; }
+.neu { margin-left: 4px; padding: 1px 7px; background: var(--blau); font-size: 12px; font-weight: 700; color: #ffffff; }
+.wartet { font-size: 15px; color: var(--grau); }
+.entfernen { border: 1.5px solid var(--text); font-size: 15px; font-weight: 700; }
+.keinnetz, .laden { min-height: 100vh; background: #ededed; }
+@media (max-width: 385px) { nav { font-size: 13px; } }
