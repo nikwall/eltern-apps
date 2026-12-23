@@ -68,11 +68,14 @@ Knöpfe und Antworten lassen sich anklicken. Der Spotify-Player ist im Entwurf n
 
 Nach einer Änderung an den Inhalten neu bauen, aus `entwurf/`:
 
-    python -I werk/apps.py 2850 2810
-    python -I werk/niklas.py 1440
+    python -I werk/apps.py 3320 3260
+    python -I werk/niklas.py 1600
 
 Die Zahlen sind die Höhen in Pixeln: Brigitte, Martin, Plan. Wird eine Seite länger, die Zahl erhöhen und in
 `project/canvas.json` bei den Brettern nachziehen.
+
+Die Lektion des Tages (`le(...)` in `inhalt.py`) hat ein Bild, einen Satz und die Herkunft, Kurs oder Projekt. Weil das Repository
+öffentlich ist, kommen nur veröffentlichte Projekte hinein und Kurswissen in eigenen Worten, keine Folien oder Kursunterlagen.
 
 Ein neues Bild als Datei in `entwurf/_blob/` legen und in `werk/bilder.json` eintragen. Bilder von Wikimedia Commons holt
 `python -I werk/hol_commons.py <ordner> <name>=<Dateiname auf Commons>`, mit Lizenz und Urheber. Für den Entwurf bei Claude

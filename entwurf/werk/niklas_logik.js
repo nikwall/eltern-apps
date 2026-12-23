@@ -9,7 +9,7 @@ class Component extends DCLogic {
     return this.m;
   }
   anfang(stand) {
-    const m = { plan: {}, ev: {}, neu: {}, versch: {}, alt: {}, weil: {}, ohne: {}, pos: {}, evPos: {}, wartet: null, frage: null, wahl: {}, text: '', gruende: [], sel: { r: 'harvard', d: 0 } };
+    const m = { plan: {}, ev: {}, neu: {}, versch: {}, alt: {}, weil: {}, ohne: {}, pos: {}, evPos: {}, wartet: null, frage: null, wahl: {}, text: '', gruende: [], sel: { r: 'lektion', d: 0 } };
     for (const R of D.reihen) m.plan[R.key] = D.plan[R.key].slice();
     for (const r of ['kultur', 'konzerte']) m.ev[r] = D.termine[r].map((t) => t.map((e) => ({ id: e[0], wann: e[1] })));
     if (stand === 'ersetzt') {
@@ -103,7 +103,7 @@ class Component extends DCLogic {
         const it = D.items[id] || {};
         const sel = m.sel.r === r && m.sel.d === d;
         const c = {
-          titel: it.kurz || it.titel || '', bild: it.bild || '', viertel: it.viertel || '', quelle: it.quelle || '', wer: it.wer || '',
+          titel: it.kurz || it.titel || '', bild: it.bild || '', viertel: it.viertel || '', quelle: it.quelle || '', wer: it.wer || '', art: it.art || '',
           an: sel, ring: sel ? '#1f2326' : 'transparent',
           neu: !!m.neu[id], versch: !!m.versch[id], wartet: !!(m.wartet && m.wartet.r === r && m.wartet.d === d),
           pick: () => this.waehle(r, d)
@@ -125,7 +125,7 @@ class Component extends DCLogic {
     const det = {
       app: R.app, appBg: R.appBg, appFg: R.appFg, rubrik: R.name, tag: D.tage[d][1] + (D.tage[d][2] ? ', ' + D.tage[d][2] : ''),
       isMeme: r === 'meme', isBoston: r === 'boston', isForschung: r === 'forschung', isTermine: !!R.fest,
-      isWitz: r === 'witz', isQuiz: r === 'quiz', isMusik: r === 'musikb' || r === 'musikm', isHarvard: r === 'harvard',
+      isWitz: r === 'witz', isQuiz: r === 'quiz', isMusik: r === 'musikb' || r === 'musikm', isHarvard: r === 'harvard', isLektion: r === 'lektion', herkunft: it.herkunft || '',
       ort: it.ort || '', wann: it.wann || '', eintritt: it.eintritt || '',
       titel: it.titel || '', text: it.text || '', bild: it.bild || '', alt: it.alt || '', viertel: it.viertel || '',
       credit: it.credit || '', quelle: it.quelle || '', jahr: it.jahr || '', frage: it.frage || '', wer: it.wer || '',
