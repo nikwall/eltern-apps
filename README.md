@@ -2,8 +2,14 @@
 
 Zwei private Apps mit je einem Startbildschirm und ein Panel, um sie zu füllen.
 
-Stand 22.12.2026: Der abgestimmte Entwurf liegt in `entwurf/` (siehe unten). Die Apps in `mama/`, `papa/` und `panel/`
-zeigen noch die erste Fassung mit Foto und Gruß. Sie werden umgebaut, sobald der Entwurf steht.
+Zum Ansehen, Stand 23.12.2026:
+
+- Brigittes Crimson: https://nikwall.github.io/eltern-apps/brigitte/
+- Martins Postille: https://nikwall.github.io/eltern-apps/martin/
+- Plan für sieben Tage: https://nikwall.github.io/eltern-apps/plan/
+
+Diese drei Seiten zeigen den Entwurf aus `entwurf/` (siehe unten): Sie speichern nichts, und die Ausgabe ist fest auf
+Dienstag, 22. Dezember gestellt. Die Apps in `mama/`, `papa/` und `panel/` sind noch die erste Fassung mit Foto und Gruß.
 
 | Ordner | Zweck |
 |---|---|
@@ -13,6 +19,7 @@ zeigen noch die erste Fassung mit Foto und Gruß. Sie werden umgebaut, sobald de
 | `gemeinsam/` | was beide Apps teilen; Rubriken je App stehen in `konfig.js` |
 | `werkzeug/` | Datenbank, Schlüssel, Laptop-Aufgabe |
 | `entwurf/` | Entwurf: Brigittes Crimson, Martins Postille, dein Plan für sieben Tage |
+| `brigitte/`, `martin/`, `plan/` | je eine Seite, die den Entwurf auf Handy und Laptop zeigt |
 | `.geheim/` | Schlüssel und Links, nicht im Repository |
 
 Gedacht ist: Die Seiten sind öffentlich erreichbar, die Inhalte nicht. Sie liegen in Supabase und kommen nur mit dem passenden Schlüssel heraus.
@@ -56,6 +63,7 @@ Knöpfe und Antworten lassen sich anklicken. Der Spotify-Player ist im Entwurf n
 | `entwurf/werk/bilder.json` | welches Bild zu welchem Beitrag gehört, die Dateien liegen in `entwurf/_blob/` |
 | `entwurf/werk/apps.py` | baut die beiden Apps |
 | `entwurf/werk/niklas.py`, `niklas_logik.js` | bauen deinen Plan |
+| `entwurf/laufzeit.js` | zeichnet die Seiten aus `project/` im Browser |
 | `entwurf/project/` | die gebauten Seiten und `canvas.json`, so wie im Entwurf bei Claude |
 
 Nach einer Änderung an den Inhalten neu bauen, aus `entwurf/`:
@@ -70,4 +78,4 @@ Ein neues Bild als Datei in `entwurf/_blob/` legen und in `werk/bilder.json` ein
 `python -I werk/hol_commons.py <ordner> <name>=<Dateiname auf Commons>`, mit Lizenz und Urheber. Für den Entwurf bei Claude
 muss ein neues Bild dort hochgeladen werden.
 
-Das Repository ist privat. Die Inhalte nennen Vornamen und Münster, deshalb nicht öffentlich schalten, ohne das vorher zu prüfen.
+Das Repository ist öffentlich. Familienfotos, Grüße, Schlüssel und Adressen gehören nicht hinein.
