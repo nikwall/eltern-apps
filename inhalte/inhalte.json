@@ -50,18 +50,6 @@
     1004
    ]
   },
-  "p5": {
-   "rubrik": "postkarte",
-   "titel": "Der Plan für Samstag",
-   "kurz": "Der Plan für Samstag",
-   "alt": "Postkarte: Croissant und Kaffee, dazu ein Plan für Samstag, aus dem ein langes Frühstück und ein Spaziergang werden",
-   "quelle": "Gefunden bei debeste.de",
-   "bild": "p5.jpg",
-   "masse": [
-    1100,
-    1410
-   ]
-  },
   "p6": {
    "rubrik": "postkarte",
    "titel": "Mach den Sekt auf",
@@ -72,54 +60,6 @@
    "masse": [
     1100,
     1096
-   ]
-  },
-  "p7": {
-   "rubrik": "postkarte",
-   "titel": "Die zwei großen Probleme",
-   "kurz": "Die zwei großen Probleme",
-   "alt": "Postkarte: „Die 2 großen Probleme der Welt: 1. Kaffee wird von alleine kalt. 2. Bier nicht.“",
-   "quelle": "Gefunden bei debeste.de",
-   "bild": "p7.jpg",
-   "masse": [
-    550,
-    481
-   ]
-  },
-  "p8": {
-   "rubrik": "postkarte",
-   "titel": "Ruhe und Gelassenheit",
-   "kurz": "Ruhe und Gelassenheit",
-   "alt": "Postkarte: „Lieber Gott, gib mir Ruhe und Gelassenheit. Und falls das heute nicht klappt, dann wenigstens genug Kaffee.“",
-   "quelle": "Gefunden bei debeste.de",
-   "bild": "p8.jpg",
-   "masse": [
-    1100,
-    1004
-   ]
-  },
-  "p9": {
-   "rubrik": "postkarte",
-   "titel": "Schockiert",
-   "kurz": "Schockiert",
-   "alt": "Postkarte: „Ich bin schockiert. Oder wie heißt das nochmal, wenn man sich mit Schokolade vollkleckert?“",
-   "quelle": "Gefunden bei debeste.de",
-   "bild": "p9.jpg",
-   "masse": [
-    640,
-    481
-   ]
-  },
-  "p10": {
-   "rubrik": "postkarte",
-   "titel": "Kaffee statt beißen",
-   "kurz": "Kaffee statt beißen",
-   "alt": "Postkarte: „Ich mach jetzt diese neue Diät, wo ich schwarzen Kaffee trinke, anstatt Menschen zu beißen. Läuft ganz ok.“",
-   "quelle": "Gefunden bei debeste.de",
-   "bild": "p10.jpg",
-   "masse": [
-    550,
-    492
    ]
   },
   "f1": {
@@ -774,47 +714,17 @@
    "kurz": "Hätten Sie aber können",
    "text": "Ein Paar übernachtet in einem teuren Hotel. Am Morgen liegt eine Rechnung über 900 Euro auf dem Tresen. „Für eine Nacht?“ – „Wir haben Sauna, Schwimmbad und Golfplatz. Das stand Ihnen alles zur Verfügung.“ – „Wir haben nichts davon benutzt.“ – „Hätten Sie aber können.“ Der Mann streicht die 900 Euro durch. „Was soll das?“ – „Sie haben mit meiner Frau geschlafen.“ – „Habe ich nicht!“ – „Hätten Sie aber können.“"
   },
-  "w3": {
-   "rubrik": "witz",
-   "titel": "Drei gute Adressen",
-   "kurz": "Drei gute Adressen",
-   "text": "Ein Mann geht im Dom zur Beichte: „Herr Pfarrer, ich hatte etwas mit einer verheirateten Frau.“ – „War es die Frau Terhorst?“ – „Das sage ich nicht.“ – „Die Frau Brinkmann?“ – „Das sage ich nicht.“ – „Die Frau Schulte?“ – „Das sage ich auch nicht.“ – „Dann gibt es keine Absolution.“ Draußen wartet sein Freund: „Und?“ – „Keine Absolution. Aber drei gute Adressen.“"
-  },
   "w4": {
    "rubrik": "witz",
    "titel": "Was Schmutziges",
    "kurz": "Was Schmutziges",
    "text": "Sie flüstert ihm im Bett ins Ohr: „Sag mir was Schmutziges.“ Er denkt kurz nach: „Küche, Bad, Flur.“"
   },
-  "w5": {
-   "rubrik": "witz",
-   "titel": "Der Teebeutel",
-   "kurz": "Der Teebeutel",
-   "text": "Was ist der Unterschied zwischen Schalke und einem Teebeutel? Der Teebeutel bleibt länger im Pokal."
-  },
-  "w6": {
-   "rubrik": "witz",
-   "titel": "Grund genug",
-   "kurz": "Grund genug",
-   "text": "Eine Frau beim Scheidungsanwalt. „Haben Sie denn einen Grund?“ – „Ja, zwei Hektar in Wolbeck.“ – „Ich meine: Leben Sie in Gütergemeinschaft?“ – „Nein, in Gievenbeck.“ – „Gute Frau, warum wollen Sie sich überhaupt scheiden lassen?“ – „Mit meinem Mann kann man einfach nicht reden.“"
-  },
   "w7": {
    "rubrik": "witz",
    "titel": "Länger leben",
    "kurz": "Länger leben",
    "text": "Der Arzt nach der Untersuchung: „Ab heute kein Alkohol, keine Zigarren und keine Frauen.“ – „Lebe ich dann länger?“ – „Das nicht. Aber es kommt Ihnen länger vor.“"
-  },
-  "w8": {
-   "rubrik": "witz",
-   "titel": "Der letzte Arzt",
-   "kurz": "Der letzte Arzt",
-   "text": "Keith Richards beim Arzt. „Herr Richards, wenn Sie so weitermachen, sind Sie in fünf Jahren tot.“ Keith zündet sich eine an: „Das hat mein letzter Arzt auch gesagt. Ich war auf seiner Beerdigung.“"
-  },
-  "w9": {
-   "rubrik": "witz",
-   "titel": "Die Hälfte",
-   "kurz": "Die Hälfte",
-   "text": "„Schatz, was würdest du machen, wenn ich im Lotto gewinne?“ – „Die Hälfte nehmen und abhauen.“ – „Gut. Ich habe zwölf Euro gewonnen. Hier sind sechs. Tschüss.“"
   },
   "w10": {
    "rubrik": "witz",
@@ -1376,7 +1286,6 @@
    "forschung": "f3",
    "postkarte": "p2",
    "quiz": "q3",
-   "witz": "w3",
    "kultur": [
     "e6",
     "e1",
@@ -1386,7 +1295,8 @@
     "k5",
     "k2",
     "k8"
-   ]
+   ],
+   "witz": "w10"
   },
   "2026-12-25": {
    "boston": "b4",
@@ -1412,13 +1322,10 @@
   "2026-12-26": {
    "boston": "b5",
    "harvard": "h5",
-   "lektion": "i5",
    "musikb": "sb5",
    "musikm": "sm5",
    "forschung": "f5",
-   "postkarte": "p5",
    "quiz": "q5",
-   "witz": "w5",
    "kultur": [
     "e2",
     "e3",
@@ -1428,7 +1335,9 @@
     "k6",
     "k2",
     "k3"
-   ]
+   ],
+   "witz": "w11",
+   "lektion": "i2"
   },
   "2026-12-27": {
    "boston": "b6",
@@ -1439,7 +1348,6 @@
    "forschung": "f6",
    "postkarte": "p4",
    "quiz": "q6",
-   "witz": "w6",
    "kultur": [
     "e8",
     "e4",
@@ -1458,7 +1366,6 @@
    "musikb": "sb7",
    "musikm": "sm7",
    "forschung": "f7",
-   "postkarte": "p8",
    "quiz": "q7",
    "witz": "w7",
    "kultur": [
@@ -1479,9 +1386,7 @@
    "musikb": "sb8",
    "musikm": "sm8",
    "forschung": "f8",
-   "postkarte": "p7",
    "quiz": "q8",
-   "witz": "w8",
    "kultur": [
     "e2",
     "e8",
@@ -1496,7 +1401,6 @@
   "2026-12-30": {
    "boston": "b1",
    "harvard": "h9",
-   "lektion": "i2",
    "musikb": "sb1",
    "musikm": "sm1",
    "forschung": "f1",
@@ -1512,7 +1416,8 @@
     "k8",
     "k9",
     "k10"
-   ]
+   ],
+   "lektion": "i5"
   },
   "2026-12-31": {
    "boston": "b2",
@@ -1566,19 +1471,12 @@
   "forschung": [
    "f2"
   ],
-  "postkarte": [
-   "p9",
-   "p10"
-  ],
+  "postkarte": [],
   "quiz": [
    "q9",
    "q10"
   ],
-  "witz": [
-   "w9",
-   "w10",
-   "w11"
-  ],
+  "witz": [],
   "kultur": [],
   "konzerte": [
    "k11",
