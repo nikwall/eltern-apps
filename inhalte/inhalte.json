@@ -1,6 +1,6 @@
 {
  "erste": "2026-12-24",
- "zaehler": 100,
+ "zaehler": 125,
  "beitraege": {
   "p1": {
    "rubrik": "postkarte",
@@ -1274,6 +1274,274 @@
     ]
    ],
    "beleg": "https://www.mcc-halle-muensterland.de/de/gaeste/veranstaltungen"
+  },
+  "postkarte-101": {
+   "titel": "Anderer Meinung",
+   "kurz": "Anderer Meinung",
+   "quelle": "Gemälde: Jan Vermeer, um 1665",
+   "alt": "Postkarte: Vermeers Mädchen mit dem Perlenohrring, dazu „Ich höre zu. Ich bin nur anderer Meinung.“",
+   "beleg": "https://commons.wikimedia.org/wiki/File:1665_Girl_with_a_Pearl_Earring.jpg",
+   "rubrik": "postkarte",
+   "bild": "postkarte-101.jpg",
+   "masse": [
+    1100,
+    1162
+   ]
+  },
+  "postkarte-102": {
+   "titel": "Gute Aussichten",
+   "kurz": "Gute Aussichten",
+   "quelle": "Gemälde: Caspar David Friedrich, um 1817",
+   "alt": "Postkarte: Friedrichs Wanderer über dem Nebelmeer, dazu „Gute Aussichten. Und weit und breit keiner, der was will.“",
+   "beleg": "https://commons.wikimedia.org/wiki/File:Caspar_David_Friedrich_-_Wanderer_above_the_Sea_of_Fog.jpeg",
+   "rubrik": "postkarte",
+   "bild": "postkarte-102.jpg",
+   "masse": [
+    1100,
+    1146
+   ]
+  },
+  "postkarte-103": {
+   "titel": "Eben",
+   "kurz": "Eben",
+   "quelle": "Gemälde: Grant Wood, 1930",
+   "alt": "Postkarte: das ernste Paar aus „American Gothic“, dazu „Ich hab doch gar nichts gesagt.“ „Eben.“",
+   "beleg": "https://commons.wikimedia.org/wiki/File:Grant_Wood_-_American_Gothic_(1930).jpg",
+   "rubrik": "postkarte",
+   "bild": "postkarte-103.jpg",
+   "masse": [
+    1100,
+    1162
+   ]
+  },
+  "postkarte-104": {
+   "titel": "Anders als die anderen",
+   "kurz": "Anders als die anderen",
+   "quelle": "Gemälde: Jan Vermeer, um 1658",
+   "alt": "Postkarte: Vermeers Briefleserin am offenen Fenster, dazu „Er schreibt, er sei anders als die anderen. Das schreiben sie alle.“",
+   "beleg": "https://commons.wikimedia.org/wiki/File:Jan_Vermeer_van_Delft_-_Brieflezend_meisje_bij_het_venster_(ca._1657-59).jpg",
+   "rubrik": "postkarte",
+   "bild": "postkarte-104.jpg",
+   "masse": [
+    1100,
+    1140
+   ]
+  },
+  "postkarte-105": {
+   "titel": "Keine Zustimmung",
+   "kurz": "Keine Zustimmung",
+   "quelle": "Gemälde: Leonardo da Vinci, um 1505",
+   "alt": "Postkarte: die Mona Lisa, dazu „Ich lächle. Von Zustimmung war nie die Rede.“",
+   "beleg": "https://commons.wikimedia.org/wiki/File:Mona_Lisa,_by_Leonardo_da_Vinci,_from_C2RMF_retouched.jpg",
+   "rubrik": "postkarte",
+   "bild": "postkarte-105.jpg",
+   "masse": [
+    1100,
+    1162
+   ]
+  },
+  "postkarte-106": {
+   "titel": "Nicht nachtragend",
+   "kurz": "Nicht nachtragend",
+   "quelle": "Gemälde: Leonardo da Vinci, um 1490",
+   "alt": "Postkarte: Leonardos Dame mit dem Hermelin, dazu „Ich bin nicht nachtragend. Ich führe nur Buch.“",
+   "beleg": "https://commons.wikimedia.org/wiki/File:Lady_with_an_Ermine_-_Leonardo_da_Vinci_(adjusted_levels).jpg",
+   "rubrik": "postkarte",
+   "bild": "postkarte-106.jpg",
+   "masse": [
+    1100,
+    1162
+   ]
+  },
+  "postkarte-107": {
+   "titel": "Gartenarbeit",
+   "kurz": "Gartenarbeit",
+   "quelle": "Gemälde: Claude Monet, 1867",
+   "alt": "Postkarte: Monets Frau im Garten, dazu „Ein Garten macht viel Arbeit. Man könnte ihr stundenlang zusehen.“",
+   "beleg": "https://commons.wikimedia.org/wiki/File:Claude_Monet_022.jpg",
+   "rubrik": "postkarte",
+   "bild": "postkarte-107.jpg",
+   "masse": [
+    1100,
+    1152
+   ]
+  },
+  "witz-108": {
+   "titel": "Der Sattel",
+   "kurz": "Der Sattel",
+   "text": "Zwei Freundinnen in Münster. „Woran hast du gemerkt, dass er eine andere hat?“ – „An meinem Fahrrad.“ – „Wieso das?“ – „Der Sattel stand zehn Zentimeter höher. Beine hat sie also auch noch.“",
+   "rubrik": "witz"
+  },
+  "witz-109": {
+   "titel": "Der Notar",
+   "kurz": "Der Notar",
+   "text": "„Wie ist dein Neuer im Bett?“ – „Er ist Notar.“ – „Und?“ – „Erst liest er alles laut vor. Dann fragt er, ob ich alles verstanden habe. Und zum Schluss unterschreiben wir beide.“ – „Und dazwischen?“ – „Welches Dazwischen?“",
+   "rubrik": "witz"
+  },
+  "witz-110": {
+   "titel": "Wie Gladbach",
+   "kurz": "Wie Gladbach",
+   "text": "„Und, wie war ich?“, fragt er danach. – „Wie Gladbach am 29. April 1978.“ Er strahlt: „Zwölf zu null?“ – „In der ersten Minute geschossen. Und am Ende hat es trotzdem nicht gereicht.“",
+   "rubrik": "witz"
+  },
+  "witz-111": {
+   "titel": "Nach dem Konzert",
+   "kurz": "Nach dem Konzert",
+   "text": "Sie kommt am nächsten Mittag vom Rockkonzert nach Hause. „Wo ist dein BH?“ – „Auf die Bühne geworfen.“ – „Und dein Slip?“ – „Den hat mir der Schlagzeuger wiedergegeben. Beim Frühstück.“",
+   "rubrik": "witz"
+  },
+  "witz-112": {
+   "titel": "Der Zugewinn",
+   "kurz": "Der Zugewinn",
+   "text": "„Herr Anwalt, mein Mann hat was mit seiner Sekretärin. Was steht mir bei der Scheidung zu?“ – „Die Hälfte von allem, was er in der Ehe dazugewonnen hat.“ Sie überlegt kurz. „Die Sekretärin kann er ganz behalten.“",
+   "rubrik": "witz"
+  },
+  "harvard-113": {
+   "titel": "Neujahr unter Bäumen: das Arnold Arboretum",
+   "kurz": "Arnold Arboretum",
+   "ort": "Arnold Arboretum, Boston",
+   "wann": "Heute von Sonnenaufgang bis Sonnenuntergang",
+   "text": "An Neujahr sind Harvards Museen geschlossen, sein Baumgarten ist offen wie an jedem Tag des Jahres. Es ist der älteste öffentliche Baumgarten Nordamerikas.",
+   "eintritt": "Eintritt frei",
+   "quelle": "Boston University, bu.edu",
+   "beleg": "https://www.bu.edu/articles/2019/arnold-arboretum/",
+   "rubrik": "harvard"
+  },
+  "harvard-114": {
+   "titel": "Einführung in die Kunstgeschichte: der letzte Tag",
+   "kurz": "Kunstgeschichte, letzter Tag",
+   "ort": "Harvard Art Museums, 32 Quincy Street",
+   "wann": "Heute 10 bis 17 Uhr, bei uns 16 bis 23 Uhr",
+   "text": "Die kleine Schau gehört zu einem Kurs der Universität. Sie zeigt an ausgewählten Werken, wie Kunst in verschiedenen Teilen der Welt entstand, von der Antike bis zur Moderne.",
+   "eintritt": "Eintritt frei",
+   "quelle": "harvardartmuseums.org",
+   "beleg": "https://harvardartmuseums.org/exhibitions/6763/introduction-to-the-history-of-art",
+   "rubrik": "harvard"
+  },
+  "harvard-115": {
+   "titel": "Egypt Eternal: 4.000 Jahre Faszination",
+   "kurz": "Egypt Eternal",
+   "ort": "Harvard Museum of the Ancient Near East, Cambridge",
+   "wann": "Heute 11 bis 16 Uhr, bei uns 17 bis 22 Uhr",
+   "text": "Warum lässt uns das alte Ägypten nicht los? Zu sehen sind der Mumiensarg des Padimut und ein Nachbau von Tutanchamuns Thron aus Teakholz und Elfenbein.",
+   "eintritt": "Eintritt frei",
+   "quelle": "hmsc.harvard.edu",
+   "beleg": "https://hmsc.harvard.edu/exhibitions/egypt-eternal/",
+   "rubrik": "harvard"
+  },
+  "forschung-116": {
+   "titel": "Warum gute Vorsätze so schwer sind",
+   "wer": "Neu aus Harvard",
+   "quelle": "Harvard Gazette, 10. Dezember 2026",
+   "text": "Am Charakter liegt es nicht, sagt die Ärztin Anne Thorndike. Besser klappt es, wenn der Alltag zum Vorsatz passt und ein schlechter Tag nicht gleich das Ende ist.",
+   "beleg": "https://news.harvard.edu/gazette/story/2026/12/how-to-stick-to-new-years-resolutions-according-to-a-doctor/",
+   "kurz": "Warum gute Vorsätze so schwer sind",
+   "rubrik": "forschung"
+  },
+  "forschung-117": {
+   "titel": "Eine Eule legt sich mit Spaziergängern an",
+   "wer": "Neu aus Harvard",
+   "quelle": "Harvard Gazette, 2. Dezember 2026",
+   "text": "In Brookline bei Boston soll ein einziger Streifenkauz mehrere Fußgänger angegriffen haben. Ein Fachmann rät: Dreht die Eule den Kopf und schaut einen direkt an, ist man zu nah.",
+   "beleg": "https://news.harvard.edu/gazette/story/2026/12/who-dunnit/",
+   "kurz": "Eine Eule legt sich mit Spaziergängern an",
+   "rubrik": "forschung"
+  },
+  "forschung-118": {
+   "titel": "Aus Plastikmüll werden Vitamine",
+   "wer": "Neu vom MIT",
+   "quelle": "MIT News, 24. Dezember 2026",
+   "text": "Forscher am MIT haben Bakterien so verändert, dass sie aus Resten von Plastik Vitamin B2, Beta-Carotin und Eiweiß machen. Als Lebensmittel zugelassen ist das noch nicht.",
+   "beleg": "https://news.mit.edu/2026/mit-engineers-turn-plastic-waste-into-food-ingredients-1224",
+   "kurz": "Aus Plastikmüll werden Vitamine",
+   "rubrik": "forschung"
+  },
+  "musikb-119": {
+   "titel": "Fast Car",
+   "wer": "Tracy Chapman",
+   "jahr": "1988",
+   "spotify": "2M9ro2krNb7nr7HSprkEgo",
+   "text": "Als Studentin in der Nähe von Boston machte Tracy Chapman Straßenmusik am Harvard Square. Kurz darauf kam dieses Lied.",
+   "beleg": "https://en.wikipedia.org/wiki/Tracy_Chapman",
+   "kurz": "Fast Car",
+   "rubrik": "musikb"
+  },
+  "musikb-120": {
+   "titel": "Dream On",
+   "wer": "Aerosmith",
+   "jahr": "1973",
+   "spotify": "5MxNLUsfh7uzROypsoO5qe",
+   "text": "Aerosmith kommt aus Boston. Dort war das Lied schon 1973 ein Hit, im ganzen Land erst drei Jahre später.",
+   "beleg": "https://en.wikipedia.org/wiki/Dream_On_(Aerosmith_song)",
+   "kurz": "Dream On",
+   "rubrik": "musikb"
+  },
+  "musikm-121": {
+   "titel": "Angie",
+   "wer": "The Rolling Stones",
+   "jahr": "1973",
+   "spotify": "1GcVa4jFySlun4jLSuMhiq",
+   "text": "Geschrieben in der Schweiz, erschienen auf „Goats Head Soup“. Wer Angie war, darüber wird bis heute gerätselt.",
+   "beleg": "https://de.wikipedia.org/wiki/Angie_(Lied)",
+   "kurz": "Angie",
+   "rubrik": "musikm"
+  },
+  "musikm-122": {
+   "titel": "Kristallnaach",
+   "wer": "BAP",
+   "jahr": "1982",
+   "spotify": "2aZsp1KAJLMOaW2socza14",
+   "text": "Wolfgang Niedecken schrieb es gegen alte und neue Nazis. Seit 1982 spielt BAP das Lied auf jeder Tour.",
+   "beleg": "https://de.wikipedia.org/wiki/Kristallnaach",
+   "kurz": "Kristallnaach",
+   "rubrik": "musikm"
+  },
+  "quiz-123": {
+   "titel": "1965: Wo starteten die Stones?",
+   "jahr": "1965",
+   "frage": "Die Rolling Stones geben ihr erstes Konzert in Deutschland. In welcher Halle?",
+   "opts": [
+    "Grugahalle, Essen",
+    "Halle Münsterland, Münster",
+    "Ernst-Merck-Halle, Hamburg",
+    "Waldbühne, Berlin"
+   ],
+   "richtig": 1,
+   "aufloesung": "Am 11. September 1965 in Münster. Sie spielten acht Songs in einer knappen halben Stunde.",
+   "beleg": "https://westfalen.museum-digital.de/object/44",
+   "kurz": "1965: Wo starteten die Stones?",
+   "rubrik": "quiz"
+  },
+  "quiz-124": {
+   "titel": "1972: Wie viele fehlten Barzel?",
+   "jahr": "1972",
+   "frage": "Rainer Barzel will Willy Brandt mit einem Misstrauensvotum ablösen. Wie viele Stimmen fehlen ihm?",
+   "opts": [
+    "Elf",
+    "Fünf",
+    "Eine",
+    "Zwei"
+   ],
+   "richtig": 3,
+   "aufloesung": "Am 27. April 1972 bekam er 247 Stimmen, nötig waren 249.",
+   "beleg": "https://www.bundestag.de/dokumente/textarchiv/1972-04-27-misstrauensvotum-brandt-890810",
+   "kurz": "1972: Wie viele fehlten Barzel?",
+   "rubrik": "quiz"
+  },
+  "lektion-125": {
+   "titel": "Zweimal Flut am Tag",
+   "kurz": "Zweimal Flut am Tag",
+   "text": "Der Mond zieht an der nahen Seite der Erde stärker als an der fernen: So entstehen zwei Flutberge, und das Meer steigt zweimal am Tag.",
+   "art": "Kurs",
+   "herkunft": "Kurs ASTRON 1, Harvard College",
+   "credit": "Foto: Gregory H. Revera, CC BY-SA 3.0, Wikimedia Commons",
+   "alt": "Der Vollmond vor schwarzem Himmel",
+   "rubrik": "lektion",
+   "bild": "lektion-125.jpg",
+   "masse": [
+    960,
+    912
+   ]
   }
  },
  "plan": {
@@ -1377,7 +1645,8 @@
     "k2",
     "k3",
     "k4"
-   ]
+   ],
+   "postkarte": "postkarte-106"
   },
   "2026-12-29": {
    "boston": "b8",
@@ -1396,7 +1665,9 @@
     "k3",
     "k4",
     "k7"
-   ]
+   ],
+   "postkarte": "postkarte-101",
+   "witz": "witz-108"
   },
   "2026-12-30": {
    "boston": "b1",
@@ -1439,43 +1710,108 @@
     "k9",
     "k8"
    ]
+  },
+  "2027-01-01": {
+   "boston": "b1a",
+   "lektion": "i9",
+   "musikb": "sb9",
+   "musikm": "sm9",
+   "forschung": "f2",
+   "quiz": "q9",
+   "kultur": [
+    "e6",
+    "e8",
+    "e10"
+   ],
+   "konzerte": [
+    "k10",
+    "k9",
+    "k11"
+   ],
+   "postkarte": "postkarte-102",
+   "witz": "witz-109",
+   "harvard": "harvard-113"
+  },
+  "2027-01-02": {
+   "boston": "b2a",
+   "harvard": "h10",
+   "lektion": "i10",
+   "musikb": "sb10",
+   "musikm": "sm10",
+   "quiz": "q10",
+   "kultur": [
+    "e6",
+    "e2",
+    "e3"
+   ],
+   "konzerte": [
+    "k10",
+    "k9",
+    "k11"
+   ],
+   "postkarte": "postkarte-103",
+   "witz": "witz-110",
+   "forschung": "forschung-116"
+  },
+  "2027-01-03": {
+   "boston": "b3a",
+   "lektion": "i11",
+   "kultur": [
+    "e6",
+    "e2",
+    "e3"
+   ],
+   "konzerte": [
+    "k10",
+    "k9",
+    "k11"
+   ],
+   "postkarte": "postkarte-104",
+   "witz": "witz-111",
+   "harvard": "harvard-114",
+   "forschung": "forschung-117",
+   "musikb": "musikb-119",
+   "musikm": "musikm-121",
+   "quiz": "quiz-123"
+  },
+  "2027-01-04": {
+   "boston": "b4a",
+   "kultur": [
+    "e6",
+    "e7",
+    "e10"
+   ],
+   "konzerte": [
+    "k10",
+    "k9",
+    "k11"
+   ],
+   "postkarte": "postkarte-105",
+   "witz": "witz-112",
+   "harvard": "harvard-115",
+   "forschung": "forschung-118",
+   "musikb": "musikb-120",
+   "musikm": "musikm-122",
+   "quiz": "quiz-124",
+   "lektion": "lektion-125"
   }
  },
  "pool": {
   "boston": [
-   "b1a",
-   "b2a",
-   "b3a",
-   "b4a",
    "b5a",
    "b6a",
    "b7a",
    "b8a"
   ],
-  "harvard": [
-   "h10"
+  "harvard": [],
+  "lektion": [],
+  "musikb": [],
+  "musikm": [],
+  "forschung": [],
+  "postkarte": [
+   "postkarte-107"
   ],
-  "lektion": [
-   "i9",
-   "i10",
-   "i11"
-  ],
-  "musikb": [
-   "sb9",
-   "sb10"
-  ],
-  "musikm": [
-   "sm9",
-   "sm10"
-  ],
-  "forschung": [
-   "f2"
-  ],
-  "postkarte": [],
-  "quiz": [
-   "q9",
-   "q10"
-  ],
+  "quiz": [],
   "witz": [],
   "kultur": [],
   "konzerte": [
