@@ -1,6 +1,6 @@
 {
  "erste": "2026-12-24",
- "zaehler": 125,
+ "zaehler": 134,
  "beitraege": {
   "p1": {
    "rubrik": "postkarte",
@@ -1366,36 +1366,6 @@
     1152
    ]
   },
-  "witz-108": {
-   "titel": "Der Sattel",
-   "kurz": "Der Sattel",
-   "text": "Zwei Freundinnen in Münster. „Woran hast du gemerkt, dass er eine andere hat?“ – „An meinem Fahrrad.“ – „Wieso das?“ – „Der Sattel stand zehn Zentimeter höher. Beine hat sie also auch noch.“",
-   "rubrik": "witz"
-  },
-  "witz-109": {
-   "titel": "Der Notar",
-   "kurz": "Der Notar",
-   "text": "„Wie ist dein Neuer im Bett?“ – „Er ist Notar.“ – „Und?“ – „Erst liest er alles laut vor. Dann fragt er, ob ich alles verstanden habe. Und zum Schluss unterschreiben wir beide.“ – „Und dazwischen?“ – „Welches Dazwischen?“",
-   "rubrik": "witz"
-  },
-  "witz-110": {
-   "titel": "Wie Gladbach",
-   "kurz": "Wie Gladbach",
-   "text": "„Und, wie war ich?“, fragt er danach. – „Wie Gladbach am 29. April 1978.“ Er strahlt: „Zwölf zu null?“ – „In der ersten Minute geschossen. Und am Ende hat es trotzdem nicht gereicht.“",
-   "rubrik": "witz"
-  },
-  "witz-111": {
-   "titel": "Nach dem Konzert",
-   "kurz": "Nach dem Konzert",
-   "text": "Sie kommt am nächsten Mittag vom Rockkonzert nach Hause. „Wo ist dein BH?“ – „Auf die Bühne geworfen.“ – „Und dein Slip?“ – „Den hat mir der Schlagzeuger wiedergegeben. Beim Frühstück.“",
-   "rubrik": "witz"
-  },
-  "witz-112": {
-   "titel": "Der Zugewinn",
-   "kurz": "Der Zugewinn",
-   "text": "„Herr Anwalt, mein Mann hat was mit seiner Sekretärin. Was steht mir bei der Scheidung zu?“ – „Die Hälfte von allem, was er in der Ehe dazugewonnen hat.“ Sie überlegt kurz. „Die Sekretärin kann er ganz behalten.“",
-   "rubrik": "witz"
-  },
   "harvard-113": {
    "titel": "Neujahr unter Bäumen: das Arnold Arboretum",
    "kurz": "Arnold Arboretum",
@@ -1542,6 +1512,60 @@
     960,
     912
    ]
+  },
+  "witz-126": {
+   "titel": "In der Dorfkneipe",
+   "kurz": "In der Dorfkneipe",
+   "text": "Zwei Bauern sitzen in einer Dorfkneipe im Münsterland und trinken. Eine Stunde lang sagt keiner ein Wort. Dann hebt der eine sein Glas: „Prost.“ Der andere stellt seins ab: „Sag mal, sind wir zum Trinken hier oder zum Quatschen?“",
+   "rubrik": "witz"
+  },
+  "witz-127": {
+   "titel": "Die Brieftasche",
+   "kurz": "Die Brieftasche",
+   "text": "Der Richter: „Warum haben Sie die gefundene Brieftasche nicht sofort abgegeben?“ – „Es war schon spät, Herr Richter.“ – „Und am nächsten Morgen?“ – „Da war sie leer.“",
+   "rubrik": "witz"
+  },
+  "witz-128": {
+   "titel": "Jede Nacht",
+   "kurz": "Jede Nacht",
+   "text": "„Herr Doktor, jede Nacht spielen Mäuse unter meinem Bett Fußball.“ – „Nehmen Sie heute Abend diese Tablette, dann ist Ruhe.“ – „Geht das auch morgen? Heute ist Endspiel.“",
+   "rubrik": "witz"
+  },
+  "witz-129": {
+   "titel": "Die Blutprobe",
+   "kurz": "Die Blutprobe",
+   "text": "Der Verteidiger kommt in die Zelle: „Ihre Blutprobe ist zurück. Ich habe eine schlechte und eine gute Nachricht.“ – „Erst die schlechte.“ – „Es ist dasselbe Blut wie am Tatort.“ – „Und die gute?“ – „Ihr Cholesterin ist hervorragend.“",
+   "rubrik": "witz"
+  },
+  "witz-130": {
+   "titel": "Der Chauffeur",
+   "kurz": "Der Chauffeur",
+   "text": "Der Papst will auf der Autobahn einmal selbst ans Steuer, sein Chauffeur setzt sich nach hinten. Prompt hält die Polizei sie an. Der junge Beamte funkt seinen Chef an: „Ich habe hier jemanden, der ist richtig wichtig.“ – „Der Bürgermeister?“ – „Wichtiger.“ – „Der Bundeskanzler?“ – „Noch wichtiger.“ – „Wer denn dann?“ – „Keine Ahnung. Aber der Papst ist sein Chauffeur.“",
+   "rubrik": "witz"
+  },
+  "witz-131": {
+   "titel": "Kostenloser Rat",
+   "kurz": "Kostenloser Rat",
+   "text": "Ein Arzt klagt auf einem Fest: „Überall wollen die Leute kostenlosen Rat von mir. Was machen Sie dagegen, Herr Anwalt?“ – „Ich gebe den Rat und schicke am nächsten Tag eine Rechnung.“ – „Großartig, das mache ich ab sofort auch!“ Am nächsten Tag liegt beim Arzt eine Rechnung im Briefkasten. Vom Anwalt.",
+   "rubrik": "witz"
+  },
+  "witz-132": {
+   "titel": "Bevor der Ärger losgeht",
+   "kurz": "Bevor der Ärger losgeht",
+   "text": "Ein Mann stürmt in die Kneipe: „Schnell ein Bier, bevor der Ärger losgeht!“ Er trinkt es in einem Zug. „Noch eins, bevor der Ärger losgeht!“ Nach dem fünften fragt der Wirt: „Wann geht der Ärger denn los?“ – „Jetzt. Ich habe kein Geld dabei.“",
+   "rubrik": "witz"
+  },
+  "witz-133": {
+   "titel": "Die Zitrone",
+   "kurz": "Die Zitrone",
+   "text": "Der Wirt presst mit der Faust eine Zitrone aus: „1.000 Euro für jeden, der da noch einen Tropfen rausholt.“ Ein Möbelpacker versucht es, ein Ringer, ein Schmied. Nichts. Dann kommt ein schmächtiger Mann mit Aktentasche und drückt noch drei Tropfen heraus. „Donnerwetter! Was machen Sie beruflich?“ – „Finanzamt.“",
+   "rubrik": "witz"
+  },
+  "witz-134": {
+   "titel": "Abgerechnet",
+   "kurz": "Abgerechnet",
+   "text": "Ein Anwalt steht vor Petrus und schimpft: „Das muss ein Irrtum sein. Ich bin erst 52!“ Petrus blättert in den Akten: „Merkwürdig. Nach den Stunden, die Sie abgerechnet haben, sind Sie 94.“",
+   "rubrik": "witz"
   }
  },
  "plan": {
@@ -1667,7 +1691,7 @@
     "k7"
    ],
    "postkarte": "postkarte-101",
-   "witz": "witz-108"
+   "witz": "w1"
   },
   "2026-12-30": {
    "boston": "b1",
@@ -1677,7 +1701,6 @@
    "forschung": "f1",
    "postkarte": "p3",
    "quiz": "q1",
-   "witz": "w1",
    "kultur": [
     "e4",
     "e2",
@@ -1688,7 +1711,8 @@
     "k9",
     "k10"
    ],
-   "lektion": "i5"
+   "lektion": "i5",
+   "witz": "w2"
   },
   "2026-12-31": {
    "boston": "b2",
@@ -1699,7 +1723,6 @@
    "forschung": "f9",
    "postkarte": "p6",
    "quiz": "q2",
-   "witz": "w2",
    "kultur": [
     "e10",
     "e6",
@@ -1709,7 +1732,8 @@
     "k7",
     "k9",
     "k8"
-   ]
+   ],
+   "witz": "witz-126"
   },
   "2027-01-01": {
    "boston": "b1a",
@@ -1729,8 +1753,8 @@
     "k11"
    ],
    "postkarte": "postkarte-102",
-   "witz": "witz-109",
-   "harvard": "harvard-113"
+   "harvard": "harvard-113",
+   "witz": "witz-127"
   },
   "2027-01-02": {
    "boston": "b2a",
@@ -1750,8 +1774,8 @@
     "k11"
    ],
    "postkarte": "postkarte-103",
-   "witz": "witz-110",
-   "forschung": "forschung-116"
+   "forschung": "forschung-116",
+   "witz": "witz-128"
   },
   "2027-01-03": {
    "boston": "b3a",
@@ -1767,12 +1791,12 @@
     "k11"
    ],
    "postkarte": "postkarte-104",
-   "witz": "witz-111",
    "harvard": "harvard-114",
    "forschung": "forschung-117",
    "musikb": "musikb-119",
    "musikm": "musikm-121",
-   "quiz": "quiz-123"
+   "quiz": "quiz-123",
+   "witz": "witz-129"
   },
   "2027-01-04": {
    "boston": "b4a",
@@ -1787,13 +1811,13 @@
     "k11"
    ],
    "postkarte": "postkarte-105",
-   "witz": "witz-112",
    "harvard": "harvard-115",
    "forschung": "forschung-118",
    "musikb": "musikb-120",
    "musikm": "musikm-122",
    "quiz": "quiz-124",
-   "lektion": "lektion-125"
+   "lektion": "lektion-125",
+   "witz": "witz-130"
   }
  },
  "pool": {
@@ -1812,7 +1836,12 @@
    "postkarte-107"
   ],
   "quiz": [],
-  "witz": [],
+  "witz": [
+   "witz-131",
+   "witz-132",
+   "witz-133",
+   "witz-134"
+  ],
   "kultur": [],
   "konzerte": [
    "k11",
