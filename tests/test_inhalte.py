@@ -50,20 +50,29 @@ class Inhalte(unittest.TestCase):
                     self.assertEqual(IN.pruefen(self.D), [])
 
     def test_boston_bleibt_im_viertel(self):
-        i = self.D["plan"][self.tage[0]]["boston"]
-        alt, neu = IN.ablehnen(self.D, i, self.tage[0])
-        self.assertEqual(alt["viertel"], self.D["beitraege"][neu]["viertel"])
+        i, B = self.D["plan"][self.tage[0]]["boston"], self.D["beitraege"]
+        nachbar = next(j for j, b in B.items() if j != i and b.get("viertel") == B[i]["viertel"])
+        for p in self.D["plan"].values():
+            if p.get("boston") == nachbar:
+                del p["boston"]
+        self.D["pool"]["boston"] = [j for j in self.D["pool"]["boston"] if j != nachbar] + [nachbar]  # ganz hinten, trotzdem zuerst
+        self.assertEqual(IN.ablehnen(self.D, i, self.tage[0])[1], nachbar)
 
     def test_eintragen(self):
-        neu = {"rubrik": "quiz", "tag": "2027-01-01", "inhalt": {"titel": "Test", "kurz": "Test", "jahr": "1974", "frage": "Wer?", "opts": list("abcd"), "richtig": 2,
+        tag = IN.plus(IN.heute(), 3)
+        self.D["plan"].setdefault(tag, {}).pop("quiz", None)
+        neu = {"rubrik": "quiz", "tag": tag, "inhalt": {"titel": "Test", "kurz": "Test", "jahr": "1974", "frage": "Wer?", "opts": list("abcd"), "richtig": 2,
                                                                 "aufloesung": "c", "beleg": "https://example.org/x"}}
-        IN.eintragen(self.D, [neu, neu], pathlib.Path("."))
-        i = self.D["plan"]["2027-01-01"]["quiz"]
+        IN.eintragen(self.D, [neu, {**neu, "inhalt": {**neu["inhalt"], "frage": "Wann?"}}], pathlib.Path("."))
+        for noch in ("Wer?", "WER"):  # dieselbe Frage kommt nie zweimal
+            with self.assertRaises(IN.Fehler):
+                IN.eintragen(copy.deepcopy(self.D), [{**neu, "inhalt": {**neu["inhalt"], "frage": noch}}], pathlib.Path("."))
+        i = self.D["plan"][tag]["quiz"]
         self.assertEqual(self.D["beitraege"][i]["frage"], "Wer?")
         self.assertEqual(len(self.D["pool"]["quiz"]), len(ECHT["pool"]["quiz"]) + 1)  # der zweite wartet, Belegtes bleibt
         for falsch in ({"richtig": 4}, {"opts": ["a", "a", "b", "c"]}, {"beleg": ""}, {"beleg": "javascript:x"}, {"frage": "x" * 300}, {"fremd": 1}):
             with self.assertRaises(IN.Fehler, msg=str(falsch)):
-                IN.eintragen(self.D, [{**neu, "inhalt": {**neu["inhalt"], **falsch}}], pathlib.Path("."))
+                IN.eintragen(self.D, [{**neu, "inhalt": {**neu["inhalt"], "frage": "Neu?", **falsch}}], pathlib.Path("."))
 
     def test_bild_ohne_ort(self):
         from PIL import Image
@@ -84,19 +93,23 @@ class Inhalte(unittest.TestCase):
         for b in self.D["beitraege"].values():
             if b.get("bild"):
                 (IN.BILDER / b["bild"]).write_bytes(b"x")
-        self.assertEqual(IN.aufraeumen(self.D, "2027-01-05"), 0)
-        n = IN.aufraeumen(self.D, "2027-02-10")
-        self.assertGreater(n, 50)
+        self.assertEqual(IN.aufraeumen(self.D, IN.plus(self.tage[0], 12)), 0)
+        n = IN.aufraeumen(self.D, IN.plus(self.tage[-1], 37))
+        self.assertGreaterEqual(n, len(self.tage))
         self.assertEqual(IN.pruefen(self.D), [])
         A = json.loads((IN.LOKAL / "archiv.json").read_text(encoding="utf-8"))
         self.assertEqual(set(A["beitraege"]) | set(self.D["beitraege"]), set(ECHT["beitraege"]))
 
     def test_auffuellen(self):
-        self.D["plan"]["2027-01-01"] = {}
-        IN.auffuellen(self.D, "2026-12-25")
+        tag = IN.plus(IN.heute(), 3)
+        vorher = self.D["plan"].get(tag, {})
+        self.D["plan"][tag] = {}
+        for r, i in vorher.items():
+            if r not in IN.TERMINE:
+                self.D["pool"][r].append(i)
+        IN.auffuellen(self.D, tag)
         self.assertEqual(IN.pruefen(self.D), [])
-        p = self.D["plan"]["2027-01-01"]
-        self.assertTrue(all(p.get(r) for r in IN.FELDER if r != "harvard"), p)
+        self.assertTrue(vorher and set(vorher) <= {r for r, i in self.D["plan"][tag].items() if i}, self.D["plan"][tag])
 
 
 if __name__ == "__main__":

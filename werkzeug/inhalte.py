@@ -1,6 +1,8 @@
 """Die Inhalte beider Apps: lesen, prüfen, ergänzen, in die Apps schicken.
 
   python werkzeug/inhalte.py stand                was fehlt, was im Vorrat ist, Niklas' Gründe, was entfernt wurde
+  python werkzeug/inhalte.py auffuellen            leere Plätze aus dem Vorrat füllen
+  python werkzeug/inhalte.py lied ID [ID …]        was hinter einer Spotify-Titel-ID steckt und ob es einen Ausschnitt gibt
   python werkzeug/inhalte.py eintragen datei.json  neue Beiträge prüfen und ablegen (Form: werkzeug/aufgabe.md)
   python werkzeug/inhalte.py pruefen               alles prüfen
   python werkzeug/inhalte.py senden "Nachricht"    prüfen, aufräumen und zu GitHub schicken
@@ -16,6 +18,7 @@ import re
 import shutil
 import subprocess
 import sys
+import urllib.request
 import zoneinfo
 
 WURZEL = pathlib.Path(__file__).resolve().parent.parent
@@ -245,9 +248,33 @@ def bild_ablegen(quelle, name):
         return ziel.name, list(im.size)
 
 
+def lied(kennung):
+    """Name, Interpreten und ob der Ausschnitt ohne Konto läuft, von der Seite des Spotify-Players."""
+    if not re.fullmatch(r"[A-Za-z0-9]{22}", kennung):
+        raise Fehler(f"{kennung} ist keine Titel-ID")
+    a = urllib.request.Request(f"https://open.spotify.com/embed/track/{kennung}", headers={"User-Agent": "Mozilla/5.0"})
+    try:
+        with urllib.request.urlopen(a, timeout=20) as r:
+            seite = r.read().decode("utf-8")
+        e = json.loads(re.search(r'<script id="__NEXT_DATA__"[^>]*>(.*?)</script>', seite, re.S).group(1))["props"]["pageProps"]["state"]["data"]["entity"]
+    except (OSError, AttributeError, KeyError, ValueError) as f:
+        raise Fehler(f"Lied {kennung} nicht gefunden ({type(f).__name__})")
+    return {"titel": e["name"], "wer": [k["name"] for k in e.get("artists", [])], "ausschnitt": bool((e.get("audioPreview") or {}).get("url"))}
+
+
+def schluessel(b):
+    return re.sub(r"\W+", "", (b.get("frage") or b["titel"]).casefold())
+
+
+def alle_je(D):
+    """Alles, was es je gab: laufend, abgelehnt und im Archiv."""
+    return {**_json(LOKAL / "archiv.json", {"beitraege": {}})["beitraege"], **D["beitraege"], **{g["id"]: g["beitrag"] for g in lokal()["gruende"]}}
+
+
 def eintragen(D, liste, ordner):
     """Neue Beiträge. Mit „tag“ nur auf einen freien Platz, sonst in den Vorrat. Belegtes bleibt immer stehen."""
     meldungen, neue_bilder = [], []
+    gab_es = {(b["rubrik"], schluessel(b)) for b in alle_je(D).values()}
     try:
         for n, x in enumerate(liste, 1):
             b, tag, wo = dict(x["inhalt"]), x.get("tag"), f"Eintrag {n}"
@@ -262,6 +289,14 @@ def eintragen(D, liste, ordner):
                 b["bild"], b["masse"] = bild_ablegen(ordner / x["bilddatei"], i)
                 neue_bilder.append(BILDER / b["bild"])
             pruefe_beitrag(b, wo)
+            if (r, schluessel(b)) in gab_es:
+                raise Fehler(f"{wo}: „{b['titel']}“ gab es schon")
+            gab_es.add((r, schluessel(b)))
+            if r in ("musikb", "musikm"):
+                L = lied(b["spotify"])
+                if not L["ausschnitt"]:
+                    raise Fehler(f"{wo}: „{b['titel']}“ hat bei Spotify keinen Ausschnitt")
+                meldungen.append(f"{i}: bei Spotify „{L['titel']}“ von {', '.join(L['wer'])}")
             D["beitraege"][i] = b
             p = D["plan"].setdefault(tag, {}) if tag else None
             if r in TERMINE:
@@ -357,9 +392,8 @@ def senden(nachricht):
 # ---------- Übersicht für die tägliche Aufgabe ----------
 def stand(D):
     h, L = heute(), lokal()
-    A = _json(LOKAL / "archiv.json", {"beitraege": {}})
     tage = [plus(h, n) for n in range(1, VORLAUF)]
-    alle = {**A["beitraege"], **D["beitraege"], **{g["id"]: g["beitrag"] for g in L["gruende"]}}
+    alle = alle_je(D)
     return {
         "heute": h,
         "fehlt": [{"tag": t, "rubrik": r} for t in tage for r in FELDER if (len(D["plan"].get(t, {}).get(r, [])) < 3 if r in TERMINE else r not in D["plan"].get(t, {}))],
@@ -381,6 +415,12 @@ def main():
             f = pruefen(D)
             print("\n".join(f) or "Alles in Ordnung.")
             sys.exit(bool(f))
+        elif a == ["auffuellen"]:
+            print("\n".join(auffuellen(D, heute())) or "Nichts aufzufüllen.")
+            schreiben(D)
+        elif len(a) > 1 and a[0] == "lied":
+            for k in a[1:]:
+                print(k, json.dumps(lied(k), ensure_ascii=False))
         elif len(a) == 2 and a[0] == "eintragen":
             datei = pathlib.Path(a[1]).resolve()
             print("\n".join(eintragen(D, json.loads(datei.read_text(encoding="utf-8")), datei.parent)))
