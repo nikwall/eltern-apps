@@ -23,7 +23,7 @@ import zoneinfo
 
 WURZEL = pathlib.Path(__file__).resolve().parent.parent
 DATEI, BILDER, LOKAL = WURZEL / "inhalte/inhalte.json", WURZEL / "bilder", WURZEL / "lokal"
-VORLAUF, BEHALTEN, VORRAT = 8, 14, 3
+VORLAUF, BEHALTEN, VORRAT = 8, 60, 3
 TERMINE = ("kultur", "konzerte")
 APP = {"musikb": "Brigitte", "forschung": "Brigitte", "postkarte": "Brigitte", "kultur": "Brigitte",
        "musikm": "Martin", "quiz": "Martin", "witz": "Martin", "konzerte": "Martin"}
@@ -338,7 +338,7 @@ def auffuellen(D, ab):
 
 
 def aufraeumen(D, ab):
-    """Tage, die länger als zwei Wochen her sind, ins Archiv auf dem Laptop. Hält die App klein."""
+    """Tage, die länger als BEHALTEN her sind, ins Archiv auf dem Laptop. So weit lässt sich in den Apps zurückblättern."""
     grenze = plus(ab, -BEHALTEN)
     alt = {t: D["plan"].pop(t) for t in list(D["plan"]) if t < grenze}
     for r in TERMINE:

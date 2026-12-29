@@ -29,20 +29,21 @@ export function ausgabetag(jetzt = new Date()) {
 // Dazu ab, bis, zu (geschlossene Tage) und sonder (abweichende Zeiten an einem Tag).
 export const gilt = (b, tag) => !(b.ab && tag < b.ab) && !(b.bis && tag > b.bis) && !(b.zu ?? []).includes(tag);
 const offen = (e, tag) => (gilt(e, tag) ? e.sonder?.[tag] ?? e.zeiten[mittag(tag).getUTCDay() || 7] ?? null : null);
-function wort(heute, tag) {
-  const n = abstand(heute, tag);
+function wort(heute, tag, fest) {
+  const n = fest ? null : abstand(heute, tag);
   return n === 0 ? "Heute" : n === 1 ? "Morgen" : `${datum(tag, { weekday: "long" })}, ${datum(tag, { day: "numeric", month: "numeric" })}`;
 }
 // Wann ist der Termin, vom Tag aus gesehen? null heißt: vorbei oder in den nächsten sieben Tagen zu.
-export function wann(e, tag) {
+// Mit fest steht immer das Datum da, für frühere Ausgaben.
+export function wann(e, tag, fest = false) {
   if (e.termine) {
     const t = e.termine.find(([d]) => d >= tag);
-    return t ? { tag: t[0], text: `${wort(tag, t[0])}, ${t[1]}` } : null;
+    return t ? { tag: t[0], text: `${wort(tag, t[0], fest)}, ${t[1]}` } : null;
   }
   if (e.immer) return gilt(e, tag) ? { tag, text: "Immer zu sehen" } : null;
   for (let n = 0; n < 8; n++) {
     const d = plus(tag, n), z = offen(e, d);
-    if (z) return { tag: d, text: `${wort(tag, d)}, ${z}` };
+    if (z) return { tag: d, text: `${wort(tag, d, fest)}, ${z}` };
   }
   return null;
 }

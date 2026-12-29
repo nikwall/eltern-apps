@@ -3,7 +3,13 @@
 body { background: #ffffff; color: var(--text); font-family: var(--sans); }
 a:focus-visible, button:focus-visible { outline: 2px solid var(--nacht); outline-offset: 2px; }
 header { padding: calc(env(safe-area-inset-top) + 16px) 16px 0; }
-.zeile { display: flex; justify-content: space-between; gap: 8px; padding-bottom: 10px; border-bottom: 1px solid var(--text); font-size: 12px; font-weight: 500; letter-spacing: 0.04em; text-transform: uppercase; }
+.zeile { padding-bottom: 6px; border-bottom: 1px solid var(--text); font-size: 12px; font-weight: 500; letter-spacing: 0.04em; text-transform: uppercase; }
+.pfeil:first-child { margin-left: -12px; } .pfeil:last-child { margin-right: -12px; }
+.tag { text-align: center; line-height: 1.45; }
+.tag span { display: block; }
+.tag .nummer { color: var(--grau); }
+.zuheute, .weiter button { border: 1px solid var(--text); border-radius: 4px; background: #ffffff; font-size: 15px; font-weight: 500; letter-spacing: 0; text-transform: none; }
+.zuheute { margin: 2px 0 6px; }
 h1 { padding: 16px 0 14px; text-align: center; font-family: var(--serif); font-size: min(47px, 12vw); line-height: 1; font-weight: 500; letter-spacing: -0.01em; color: var(--rot); white-space: nowrap; }
 nav { border-top: 1px solid var(--text); border-bottom: 1px solid var(--text); font-size: 13px; font-weight: 500; }
 nav a { color: var(--text); }

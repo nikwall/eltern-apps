@@ -6,7 +6,11 @@ a:focus-visible, button:focus-visible { outline: 3px solid var(--orange); outlin
 header { background: var(--blau); color: #ffffff; }
 .zeile { display: flex; flex-direction: column; gap: 4px; padding: calc(env(safe-area-inset-top) + 18px) 16px 12px; }
 h1 { font-size: 31px; line-height: 1; font-weight: 800; letter-spacing: -0.01em; }
-.zeile p { font-size: 14px; color: #d3e2ec; }
+.zeile { gap: 0; padding-bottom: 6px; }
+.tag { font-size: 14px; color: #d3e2ec; text-align: center; }
+.pfeil:first-child { margin-left: -12px; } .pfeil:last-child { margin-right: -12px; }
+.zuheute { margin: 2px 0 8px; border: 1.5px solid #ffffff; background: transparent; font-size: 15px; font-weight: 700; }
+.weiter button { border: 1.5px solid var(--text); font-size: 15px; font-weight: 700; }
 nav { padding: 0 16px; background: var(--blau2); font-size: 14px; font-weight: 700; }
 nav a { color: #ffffff; border-top: 3px solid transparent; border-bottom: 3px solid transparent; }
 nav a:first-child { border-bottom-color: var(--orange); }

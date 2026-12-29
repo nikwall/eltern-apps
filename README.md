@@ -33,6 +33,9 @@ Harvard, Kultur und Konzerte hängen am Datum und lassen sich nur ablehnen.
 | `entwurf/` | die Vorlage |
 
 Fehlt für einen Tag etwas, springt der Vorrat ein, danach wiederholt sich Älteres. Eine Ausgabe bleibt also nie leer.
+In beiden Apps lässt sich zu früheren Ausgaben zurückblättern, bis zu 60 Tage. Sie zeigen nur, was für den Tag geplant war, Termine mit festem Datum.
+Die Regeln dazu stehen in `app/frueher.js`.
+
 Mit `?tag=2026-12-31` zeigt eine App die Ausgabe eines bestimmten Tages, ohne etwas zu merken.
 
 Das Repository ist öffentlich. Familienfotos, Grüße, Schlüssel und Adressen gehören nicht hinein. Lektionen kommen nur aus veröffentlichten

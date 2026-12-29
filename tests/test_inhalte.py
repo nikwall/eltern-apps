@@ -94,7 +94,7 @@ class Inhalte(unittest.TestCase):
             if b.get("bild"):
                 (IN.BILDER / b["bild"]).write_bytes(b"x")
         self.assertEqual(IN.aufraeumen(self.D, IN.plus(self.tage[0], 12)), 0)
-        n = IN.aufraeumen(self.D, IN.plus(self.tage[-1], 37))
+        n = IN.aufraeumen(self.D, IN.plus(self.tage[-1], IN.BEHALTEN + 1))
         self.assertGreaterEqual(n, len(self.tage))
         self.assertEqual(IN.pruefen(self.D), [])
         A = json.loads((IN.LOKAL / "archiv.json").read_text(encoding="utf-8"))

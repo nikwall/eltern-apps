@@ -4,6 +4,7 @@ import assert from "node:assert/strict";
 import { readFileSync } from "node:fs";
 import { execFileSync } from "node:child_process";
 import { ausgabetag, plus, wann, termineAm, ersatzTermine, beitragAm, nummer, ersteAb, esc, APPS } from "../app/kern.js";
+import { geplantAm, termineDamals, fruehereTage, ohneHeute } from "../app/frueher.js";
 
 const D = JSON.parse(readFileSync(new URL("../inhalte/inhalte.json", import.meta.url), "utf8"));
 
@@ -74,4 +75,23 @@ print(json.dumps({i: [I.moeglich(b, I.plus("2026-12-20", n)) for n in range(70)]
   const aus = JSON.parse(execFileSync("python", ["-c", py], { cwd: new URL("..", import.meta.url), encoding: "utf8" }));
   for (const [id, tage] of Object.entries(aus)) tage.forEach((t, n) => assert.equal(wann(D.beitraege[id], plus("2026-12-20", n))?.tag ?? null, t, `${id} ${n}`));
   assert.ok(ersatzTermine(D, "kultur", "2026-12-26", []).length > 3);
+});
+
+test("Eine frühere Ausgabe zeigt nur, was für den Tag geplant war, nie den Vorrat", () => {
+  const T = { erste: "2026-12-24", beitraege: { w1: { rubrik: "witz" }, w3: { rubrik: "witz" }, p9: { rubrik: "postkarte" }, k1: { termine: [["2026-12-26", "20 Uhr"]] }, k2: { termine: [["2026-12-25", "19 Uhr"]] }, k3: { immer: true } },
+    plan: { "2026-12-23": { witz: "w1" }, "2026-12-24": { witz: "w1" }, "2026-12-25": { witz: "geloescht", konzerte: ["k1"] }, "2026-12-26": { witz: "w3", konzerte: ["k1", "k2", "k3"] }, "2026-12-27": { witz: "w3" } }, pool: { witz: [], postkarte: ["p9"], konzerte: [] } };
+  assert.equal(geplantAm(T, "witz", "2026-12-24"), "w1");
+  assert.equal(geplantAm(T, "witz", "2026-12-25"), null); // abgelehnt, also Lücke
+  assert.equal(geplantAm(T, "postkarte", "2026-12-24"), null);
+  assert.equal(beitragAm(T, "postkarte", "2026-12-24"), "p9"); // heute dagegen springt der Vorrat ein
+  assert.deepEqual(termineDamals(T, "konzerte", "2026-12-26", ["k3"]), ["k1"]); // k2 war vorbei, k3 entfernt
+  assert.equal(wann(T.beitraege.k1, "2026-12-26", true).text, "Samstag, 26.12., 20 Uhr");
+  assert.equal(wann(T.beitraege.k1, "2026-12-25", true).text, "Samstag, 26.12., 20 Uhr");
+  // nichts vor der ersten Ausgabe, kein leerer Tag, nichts Kommendes
+  assert.deepEqual(fruehereTage(T, "martin", "2026-12-27"), ["2026-12-24", "2026-12-26"]);
+  assert.deepEqual(fruehereTage(T, "martin", "2026-12-24"), []);
+  assert.deepEqual(fruehereTage(T, "brigitte", "2026-12-27"), []);
+  assert.equal(ohneHeute("Heute 10 bis 17 Uhr, bei uns 16 bis 23 Uhr"), "10 bis 17 Uhr, bei uns 16 bis 23 Uhr");
+  assert.equal(ohneHeute("Heute von Sonnenaufgang bis Sonnenuntergang"), "Von Sonnenaufgang bis Sonnenuntergang");
+  assert.equal(ohneHeute("Täglich 9 bis 17 Uhr"), "Täglich 9 bis 17 Uhr");
 });

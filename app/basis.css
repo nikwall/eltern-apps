@@ -16,6 +16,16 @@ nav a { flex: none; display: inline-flex; align-items: center; min-height: 44px;
 .termine li { display: flex; flex-direction: column; gap: 4px; padding: 14px 0; }
 .wartet { padding: 14px 0; font-style: italic; }
 .entfernen { align-self: flex-start; display: inline-flex; align-items: center; gap: 6px; min-height: 44px; margin-top: 6px; padding: 0 14px; background: #ffffff; }
+/* Blättern: Pfeile neben dem Datum, unten Knöpfe mit dem Tag im Klartext */
+.blaettern { display: flex; align-items: center; justify-content: space-between; gap: 4px; width: 100%; }
+.pfeil { flex: none; display: inline-flex; align-items: center; justify-content: center; width: 44px; height: 44px; padding: 0; border: 0; background: none; }
+.tag { flex: 1; min-width: 0; }
+.tag:focus { outline: none; }
+.zuheute { align-self: stretch; width: 100%; min-height: 44px; padding: 0 14px; }
+.weiter { display: flex; justify-content: space-between; gap: 10px; }
+.weiter button { flex: 1; display: inline-flex; align-items: center; justify-content: center; gap: 6px; min-height: 52px; padding: 6px 10px; background: #ffffff; }
+.weiter svg { flex: none; }
+footer .klein + .weiter { margin-top: 14px; }
 footer { padding: 18px 16px calc(32px + env(safe-area-inset-bottom)); text-align: center; }
 .laden, .keinnetz { padding: 40vh 24px 0; text-align: center; font-family: sans-serif; }
 .keinnetz h1 { font-size: 24px; }
