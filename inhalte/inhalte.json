@@ -1,6 +1,6 @@
 {
  "erste": "2026-12-24",
- "zaehler": 134,
+ "zaehler": 154,
  "beitraege": {
   "p1": {
    "rubrik": "postkarte",
@@ -1525,34 +1525,10 @@
    "text": "Der Richter: „Warum haben Sie die gefundene Brieftasche nicht sofort abgegeben?“ – „Es war schon spät, Herr Richter.“ – „Und am nächsten Morgen?“ – „Da war sie leer.“",
    "rubrik": "witz"
   },
-  "witz-128": {
-   "titel": "Jede Nacht",
-   "kurz": "Jede Nacht",
-   "text": "„Herr Doktor, jede Nacht spielen Mäuse unter meinem Bett Fußball.“ – „Nehmen Sie heute Abend diese Tablette, dann ist Ruhe.“ – „Geht das auch morgen? Heute ist Endspiel.“",
-   "rubrik": "witz"
-  },
-  "witz-129": {
-   "titel": "Die Blutprobe",
-   "kurz": "Die Blutprobe",
-   "text": "Der Verteidiger kommt in die Zelle: „Ihre Blutprobe ist zurück. Ich habe eine schlechte und eine gute Nachricht.“ – „Erst die schlechte.“ – „Es ist dasselbe Blut wie am Tatort.“ – „Und die gute?“ – „Ihr Cholesterin ist hervorragend.“",
-   "rubrik": "witz"
-  },
   "witz-130": {
    "titel": "Der Chauffeur",
    "kurz": "Der Chauffeur",
    "text": "Der Papst will auf der Autobahn einmal selbst ans Steuer, sein Chauffeur setzt sich nach hinten. Prompt hält die Polizei sie an. Der junge Beamte funkt seinen Chef an: „Ich habe hier jemanden, der ist richtig wichtig.“ – „Der Bürgermeister?“ – „Wichtiger.“ – „Der Bundeskanzler?“ – „Noch wichtiger.“ – „Wer denn dann?“ – „Keine Ahnung. Aber der Papst ist sein Chauffeur.“",
-   "rubrik": "witz"
-  },
-  "witz-131": {
-   "titel": "Kostenloser Rat",
-   "kurz": "Kostenloser Rat",
-   "text": "Ein Arzt klagt auf einem Fest: „Überall wollen die Leute kostenlosen Rat von mir. Was machen Sie dagegen, Herr Anwalt?“ – „Ich gebe den Rat und schicke am nächsten Tag eine Rechnung.“ – „Großartig, das mache ich ab sofort auch!“ Am nächsten Tag liegt beim Arzt eine Rechnung im Briefkasten. Vom Anwalt.",
-   "rubrik": "witz"
-  },
-  "witz-132": {
-   "titel": "Bevor der Ärger losgeht",
-   "kurz": "Bevor der Ärger losgeht",
-   "text": "Ein Mann stürmt in die Kneipe: „Schnell ein Bier, bevor der Ärger losgeht!“ Er trinkt es in einem Zug. „Noch eins, bevor der Ärger losgeht!“ Nach dem fünften fragt der Wirt: „Wann geht der Ärger denn los?“ – „Jetzt. Ich habe kein Geld dabei.“",
    "rubrik": "witz"
   },
   "witz-133": {
@@ -1561,11 +1537,245 @@
    "text": "Der Wirt presst mit der Faust eine Zitrone aus: „1.000 Euro für jeden, der da noch einen Tropfen rausholt.“ Ein Möbelpacker versucht es, ein Ringer, ein Schmied. Nichts. Dann kommt ein schmächtiger Mann mit Aktentasche und drückt noch drei Tropfen heraus. „Donnerwetter! Was machen Sie beruflich?“ – „Finanzamt.“",
    "rubrik": "witz"
   },
-  "witz-134": {
-   "titel": "Abgerechnet",
-   "kurz": "Abgerechnet",
-   "text": "Ein Anwalt steht vor Petrus und schimpft: „Das muss ein Irrtum sein. Ich bin erst 52!“ Petrus blättert in den Akten: „Merkwürdig. Nach den Stunden, die Sie abgerechnet haben, sind Sie 94.“",
+  "witz-135": {
+   "titel": "Himmel gegen Hölle",
+   "text": "Gott ruft den Teufel an: „Wie wär’s mit einem Fußballspiel, Himmel gegen Hölle?“ – „Gern. Aber ihr habt keine Chance.“ – „Wieso das denn? Wir haben doch alle guten Spieler hier oben.“ – „Mag sein. Aber wir haben die Schiedsrichter.“",
+   "kurz": "Himmel gegen Hölle",
    "rubrik": "witz"
+  },
+  "witz-136": {
+   "titel": "18 Meter 72",
+   "text": "Der Richter fragt den Zeugen: „Wie weit waren Sie von der Unfallstelle entfernt?“ – „18 Meter und 72 Zentimeter.“ – „Woher wissen Sie das denn so genau?“ – „Ich habe sofort nachgemessen. Ich dachte mir schon, dass irgendein Idiot danach fragt.“",
+   "kurz": "18 Meter 72",
+   "rubrik": "witz"
+  },
+  "witz-137": {
+   "titel": "Der Pfarrer und der Busfahrer",
+   "text": "Ein Pfarrer und ein Busfahrer stehen vor der Himmelstür. Den Busfahrer lässt Petrus sofort hinein, der Pfarrer muss warten. „Ich habe vierzig Jahre lang gepredigt!“, beschwert er sich. „Eben“, sagt Petrus. „Wenn du gepredigt hast, haben alle geschlafen. Wenn er gefahren ist, haben alle gebetet.“",
+   "kurz": "Der Pfarrer und der Busfahrer",
+   "rubrik": "witz"
+  },
+  "harvard-138": {
+   "titel": "Ordovician Oceans: Meerestiere vor den Dinosauriern",
+   "kurz": "Ordovician Oceans",
+   "ort": "Harvard Museum of Natural History, 26 Oxford Street",
+   "wann": "Heute 9 bis 17 Uhr, bei uns 15 bis 23 Uhr",
+   "text": "Vor rund 480 Millionen Jahren wurde es im Meer plötzlich voll. Das Museum zeigt Fossilien aus Marokko, viele zum ersten Mal öffentlich, darunter das Gehirn eines Trilobiten. Es ist das einzige Stück dieser Art auf der Welt.",
+   "eintritt": "Eintritt 20 Dollar",
+   "quelle": "hmsc.harvard.edu",
+   "beleg": "https://hmsc.harvard.edu/exhibitions/ordovician-oceans/",
+   "rubrik": "harvard"
+  },
+  "lektion-139": {
+   "titel": "Der Fluch des Gewinners",
+   "text": "Wer eine Auktion gewinnt, hat oft zu viel bezahlt: Alle anderen hielten die Sache für weniger wert.",
+   "art": "Projekt",
+   "herkunft": "Projekt Game Theory, step by step, nach dem Kurs 15.025 am MIT",
+   "credit": "Foto: Gmihail, CC BY-SA 3.0 rs, Wikimedia Commons, Ausschnitt. Blumenauktion in Aalsmeer, 1982.",
+   "alt": "Saal der Blumenauktion in Aalsmeer: Bieter an Pulten, vorn Wagen mit Blumen und zwei große Auktionsuhren",
+   "kurz": "Der Fluch des Gewinners",
+   "rubrik": "lektion",
+   "bild": "lektion-139.jpg",
+   "masse": [
+    1200,
+    1187
+   ]
+  },
+  "musikb-140": {
+   "titel": "Just What I Needed",
+   "wer": "The Cars",
+   "jahr": "1978",
+   "spotify": "4alHo6RGd0D3OUbTPExTHN",
+   "text": "Radiosender in Boston spielten schon 1977 das Demoband, lange vor der ersten Platte. Es wurde dort einer der meistgewünschten Titel.",
+   "beleg": "https://en.wikipedia.org/wiki/Just_What_I_Needed",
+   "kurz": "Just What I Needed",
+   "rubrik": "musikb"
+  },
+  "musikm-141": {
+   "titel": "Paint It Black",
+   "wer": "The Rolling Stones",
+   "jahr": "1966",
+   "spotify": "63T7DJ1AFDD6Bn8VzG6JE8",
+   "text": "Geplant war ein langsamer Soul. Dann kam Brian Jones mit der Sitar, und das Lied wurde Platz 1 in England und den USA.",
+   "beleg": "https://de.wikipedia.org/wiki/Paint_It_Black",
+   "kurz": "Paint It Black",
+   "rubrik": "musikm"
+  },
+  "musikm-142": {
+   "titel": "Alles klar auf der Andrea Doria",
+   "wer": "Udo Lindenberg",
+   "jahr": "1973",
+   "spotify": "7J5xzs2XGtGFjoBYfGQwnd",
+   "text": "Lindenbergs Durchbruch und der erste ganz große Erfolg für Rockmusik mit deutschen Texten.",
+   "beleg": "https://www.t-online.de/unterhaltung/kino/id_87158330/neuer-film-wie-udo-lindenberg-zum-guten-gewissen-der-nation-wurde.html",
+   "kurz": "Alles klar auf der Andrea Doria",
+   "rubrik": "musikm"
+  },
+  "musikm-143": {
+   "titel": "(I Can’t Get No) Satisfaction",
+   "kurz": "Satisfaction",
+   "wer": "The Rolling Stones",
+   "jahr": "1965",
+   "spotify": "2PzU4IB8Dr6mxV3lHuaG34",
+   "text": "Keith Richards nahm das Riff nachts im Halbschlaf auf Kassette auf. Danach waren auf dem Band 40 Minuten Schnarchen.",
+   "beleg": "https://www.biography.com/musicians/keith-richards-satisfaction-rolling-stones",
+   "rubrik": "musikm"
+  },
+  "forschung-144": {
+   "titel": "So schnell lernt ein erwachsenes Gehirn",
+   "wer": "Neu vom MIT",
+   "quelle": "MIT News, 23. Dezember 2026",
+   "text": "Bisher hieß es, Nervenzellen in der Hirnrinde brauchen zum Lernen viele Wiederholungen. Forscher am MIT haben nun bei Mäusen gesehen, dass sich die Verbindungen dort schon nach einem einzigen Mal ändern können.",
+   "beleg": "https://news.mit.edu/2026/study-may-explain-how-adult-brain-can-learn-new-information-quickly-1223",
+   "kurz": "So schnell lernt ein erwachsenes Gehirn",
+   "rubrik": "forschung"
+  },
+  "forschung-145": {
+   "titel": "Hautcremes mit verstecktem Kortison",
+   "wer": "Neu aus Harvard",
+   "quelle": "Harvard Gazette, 25. November 2026",
+   "text": "Forscher prüften 18 frei verkäufliche Hautmittel aus den USA, die verdächtig gut wirken sollten. In einem Drittel steckte ein sehr starkes Kortison, das nicht auf der Packung stand.",
+   "beleg": "https://news.harvard.edu/gazette/story/2026/11/what-you-dont-know-might-hurt-you-when-it-comes-to-skin-care-products/",
+   "kurz": "Hautcremes mit verstecktem Kortison",
+   "rubrik": "forschung"
+  },
+  "quiz-146": {
+   "titel": "1974: Wer schoss den Elfmeter?",
+   "jahr": "1974",
+   "frage": "WM-Finale in München, Deutschland liegt 0:1 hinten und bekommt einen Elfmeter. Wer schießt?",
+   "opts": [
+    "Paul Breitner",
+    "Gerd Müller",
+    "Uli Hoeneß",
+    "Wolfgang Overath"
+   ],
+   "richtig": 0,
+   "aufloesung": "Paul Breitner, obwohl er als Schütze gar nicht vorgesehen war. Er traf in der 25. Minute zum 1:1.",
+   "beleg": "https://www.dfb.de/news/wm-1974-der-triumph-im-eigenen-land",
+   "kurz": "1974: Wer schoss den Elfmeter?",
+   "rubrik": "quiz"
+  },
+  "quiz-147": {
+   "titel": "1977: Von wem sind die Aaseekugeln?",
+   "jahr": "1977",
+   "frage": "Am Aasee in Münster werden drei riesige Kugeln aus Beton aufgestellt. Von welchem Künstler?",
+   "opts": [
+    "Joseph Beuys",
+    "Donald Judd",
+    "Claes Oldenburg",
+    "Henry Moore"
+   ],
+   "richtig": 2,
+   "aufloesung": "Claes Oldenburg. Er wollte Kugeln über die ganze Stadt verteilen, das Geld reichte für drei.",
+   "beleg": "https://www.skulptur-projekte-archiv.de/de-de/1977/projects/23/",
+   "kurz": "1977: Von wem sind die Aaseekugeln?",
+   "rubrik": "quiz"
+  },
+  "quiz-148": {
+   "titel": "1969: Wer blieb oben?",
+   "jahr": "1969",
+   "frage": "Armstrong und Aldrin landen auf dem Mond. Wer kreist währenddessen allein in der Kapsel um den Mond?",
+   "opts": [
+    "Jim Lovell",
+    "Michael Collins",
+    "John Glenn",
+    "Alan Shepard"
+   ],
+   "richtig": 1,
+   "aufloesung": "Michael Collins. Einsam fand er es nicht: Er hatte heißen Kaffee und eine schöne Aussicht.",
+   "beleg": "https://www.scientificamerican.com/article/michael-collins-apollo-11-astronaut-who-orbited-moon-dies-at-90/",
+   "kurz": "1969: Wer blieb oben?",
+   "rubrik": "quiz"
+  },
+  "postkarte-149": {
+   "titel": "Auf Augenhöhe",
+   "quelle": "Gemälde: Caravaggio, um 1600",
+   "alt": "Postkarte: Caravaggios Narziss blickt auf sein Spiegelbild im Wasser, dazu „Endlich mal ein Gespräch auf Augenhöhe.“",
+   "beleg": "https://commons.wikimedia.org/wiki/File:Narcissus-Caravaggio_(1594-96)_edited.jpg",
+   "kurz": "Auf Augenhöhe",
+   "rubrik": "postkarte",
+   "bild": "postkarte-149.jpg",
+   "masse": [
+    1100,
+    1162
+   ]
+  },
+  "postkarte-150": {
+   "titel": "Ganz klar",
+   "quelle": "Gemälde: Caspar David Friedrich, um 1817",
+   "alt": "Postkarte: Friedrichs Wanderer über dem Nebelmeer, dazu „Von hier oben sieht man es ganz klar: Ich hatte recht.“",
+   "beleg": "https://commons.wikimedia.org/wiki/File:Caspar_David_Friedrich_-_Wanderer_above_the_sea_of_fog.jpg",
+   "kurz": "Ganz klar",
+   "rubrik": "postkarte",
+   "bild": "postkarte-150.jpg",
+   "masse": [
+    1100,
+    1156
+   ]
+  },
+  "postkarte-151": {
+   "titel": "Alle ehrlich",
+   "quelle": "Gemälde: Georges de La Tour, um 1630",
+   "alt": "Postkarte: La Tours Falschspieler mit dem Karo-Ass, dazu „Wir spielen hier alle ehrlich. Manche nur mit mehr Karten.“",
+   "beleg": "https://commons.wikimedia.org/wiki/File:La_Tour_Le_Tricheur_Louvre_RF1972-8.jpg",
+   "kurz": "Alle ehrlich",
+   "rubrik": "postkarte",
+   "bild": "postkarte-151.jpg",
+   "masse": [
+    1100,
+    1162
+   ]
+  },
+  "kultur-152": {
+   "titel": "Vor 50 Jahren: Münster 1977",
+   "kurz": "Münster 1977 in Fotos",
+   "ort": "Stadtmuseum Münster. Pressefotos aus dem Jahr, als die Kugeln an den Aasee kamen",
+   "zeiten": {
+    "2": "10 bis 18 Uhr",
+    "3": "10 bis 18 Uhr",
+    "4": "10 bis 18 Uhr",
+    "5": "10 bis 18 Uhr",
+    "6": "11 bis 18 Uhr",
+    "7": "11 bis 18 Uhr"
+   },
+   "zu": [
+    "2026-12-31"
+   ],
+   "bis": "2027-11-21",
+   "beleg": "https://www.stadt-muenster.de/museum/ausstellungen",
+   "rubrik": "kultur"
+  },
+  "kultur-153": {
+   "titel": "Begegnungen: Reiseporträts von Pan Walther",
+   "kurz": "Pan Walther: Reiseporträts",
+   "ort": "Stadtmuseum Münster, bis 17. Januar. Menschen in Griechenland, Tunesien oder der Türkei, in Schwarz-Weiß",
+   "zeiten": {
+    "2": "10 bis 18 Uhr",
+    "3": "10 bis 18 Uhr",
+    "4": "10 bis 18 Uhr",
+    "5": "10 bis 18 Uhr",
+    "6": "11 bis 18 Uhr",
+    "7": "11 bis 18 Uhr"
+   },
+   "zu": [
+    "2026-12-31"
+   ],
+   "bis": "2027-01-17",
+   "beleg": "https://www.stadt-muenster.de/museum/ausstellungen",
+   "rubrik": "kultur"
+  },
+  "konzerte-154": {
+   "titel": "Motörblast: Motörhead Tribute",
+   "kurz": "Motörblast (Motörhead)",
+   "ort": "Rare Guitar, Hafenstraße, Münster. Tribute an Motörhead seit 2006, Karten ab 20 Euro",
+   "termine": [
+    [
+     "2027-01-16",
+     "20 Uhr"
+    ]
+   ],
+   "beleg": "https://bar.rareguitar.de/event/motoerblast-europes-no-1-motoerhead-tribute-band/",
+   "rubrik": "konzerte"
   }
  },
  "plan": {
@@ -1775,7 +1985,7 @@
    ],
    "postkarte": "postkarte-103",
    "forschung": "forschung-116",
-   "witz": "witz-128"
+   "witz": "witz-133"
   },
   "2027-01-03": {
    "boston": "b3a",
@@ -1796,7 +2006,7 @@
    "musikb": "musikb-119",
    "musikm": "musikm-121",
    "quiz": "quiz-123",
-   "witz": "witz-129"
+   "witz": "witz-130"
   },
   "2027-01-04": {
    "boston": "b4a",
@@ -1817,12 +2027,32 @@
    "musikm": "musikm-122",
    "quiz": "quiz-124",
    "lektion": "lektion-125",
-   "witz": "witz-130"
+   "witz": "witz-135"
+  },
+  "2027-01-05": {
+   "boston": "b5a",
+   "postkarte": "postkarte-107",
+   "kultur": [
+    "e6",
+    "e2",
+    "e3"
+   ],
+   "konzerte": [
+    "k10",
+    "k9",
+    "k11"
+   ],
+   "witz": "witz-136",
+   "harvard": "harvard-138",
+   "lektion": "lektion-139",
+   "musikb": "musikb-140",
+   "musikm": "musikm-141",
+   "forschung": "forschung-144",
+   "quiz": "quiz-146"
   }
  },
  "pool": {
   "boston": [
-   "b5a",
    "b6a",
    "b7a",
    "b8a"
@@ -1830,20 +2060,31 @@
   "harvard": [],
   "lektion": [],
   "musikb": [],
-  "musikm": [],
-  "forschung": [],
+  "musikm": [
+   "musikm-142",
+   "musikm-143"
+  ],
+  "forschung": [
+   "forschung-145"
+  ],
   "postkarte": [
-   "postkarte-107"
+   "postkarte-149",
+   "postkarte-150",
+   "postkarte-151"
   ],
-  "quiz": [],
+  "quiz": [
+   "quiz-147",
+   "quiz-148"
+  ],
   "witz": [
-   "witz-131",
-   "witz-132",
-   "witz-133",
-   "witz-134"
+   "witz-137"
   ],
-  "kultur": [],
+  "kultur": [
+   "kultur-153",
+   "kultur-152"
+  ],
   "konzerte": [
+   "konzerte-154",
    "k11",
    "k12"
   ]
