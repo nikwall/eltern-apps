@@ -1,6 +1,6 @@
 {
  "erste": "2026-12-24",
- "zaehler": 154,
+ "zaehler": 174,
  "beitraege": {
   "p1": {
    "rubrik": "postkarte",
@@ -1776,6 +1776,287 @@
    ],
    "beleg": "https://bar.rareguitar.de/event/motoerblast-europes-no-1-motoerhead-tribute-band/",
    "rubrik": "konzerte"
+  },
+  "harvard-155": {
+   "titel": "Mexodus: ein Hip-Hop-Musical über die Flucht nach Mexiko",
+   "kurz": "Mexodus",
+   "ort": "American Repertory Theater, Loeb Drama Center, Cambridge",
+   "wann": "Heute 11.30 und 19.30 Uhr, bei uns 17.30 und 1.30 Uhr",
+   "text": "Viele Versklavte flohen in den Norden der USA. Weniger bekannt ist der Weg nach Süden, über den Rio Grande nach Mexiko. Davon erzählt dieses Stück mit zwei Menschen, die einander helfen. Die Musik entsteht live auf der Bühne, Schicht für Schicht.",
+   "eintritt": "Karten ab 45 Dollar",
+   "quelle": "americanrepertorytheater.org",
+   "beleg": "https://americanrepertorytheater.org/shows-events/mexodus/",
+   "rubrik": "harvard"
+  },
+  "harvard-156": {
+   "titel": "Carmen Winant: Double Jeopardy",
+   "kurz": "Carmen Winant: Double Jeopardy",
+   "ort": "Harvard Radcliffe Institute, Byerly Hall, 8 Garden Street",
+   "wann": "Heute 12 bis 16.45 Uhr, bei uns 18 bis 22.45 Uhr",
+   "text": "In den 70er- und 80er-Jahren begannen Frauen, sich gemeinsam gegen häusliche Gewalt zu wehren, und nutzten dafür auch Videokameras. Die Künstlerin Carmen Winant hat mehr als 200 Kassetten aus dieser Zeit digitalisiert und daraus Bilder und Videos gemacht.",
+   "eintritt": "Eintritt frei",
+   "quelle": "radcliffe.harvard.edu",
+   "beleg": "https://www.radcliffe.harvard.edu/event/2026-carmen-winant-double-jeopardy-exhibition",
+   "ab": "2027-01-08",
+   "bis": "2027-02-12",
+   "zu": [
+    "2027-01-09",
+    "2027-01-10",
+    "2027-01-11",
+    "2027-01-16",
+    "2027-01-17",
+    "2027-01-18",
+    "2027-01-23",
+    "2027-01-24",
+    "2027-01-25",
+    "2027-01-30",
+    "2027-01-31",
+    "2027-02-01",
+    "2027-02-06",
+    "2027-02-07",
+    "2027-02-08"
+   ],
+   "rubrik": "harvard"
+  },
+  "harvard-157": {
+   "titel": "Indian Painting: eine Geschichte der Farben",
+   "kurz": "Indian Painting",
+   "ort": "Harvard Art Museums, 32 Quincy Street",
+   "wann": "Heute 10 bis 17 Uhr, bei uns 16 bis 23 Uhr",
+   "text": "Indische Malerei aus fast neun Jahrhunderten. Allein für den Gott Krishna sind mindestens drei verschiedene Blautöne zu sehen. Ab dem frühen 19. Jahrhundert kam ein neuer dazu: Berliner Blau.",
+   "eintritt": "Eintritt frei",
+   "quelle": "harvardartmuseums.org",
+   "beleg": "https://harvardartmuseums.org/exhibitions/6873/indian-painting-history-of-colors",
+   "ab": "2027-01-23",
+   "bis": "2027-02-12",
+   "zu": [
+    "2027-01-25",
+    "2027-02-01",
+    "2027-02-08"
+   ],
+   "rubrik": "harvard"
+  },
+  "lektion-158": {
+   "titel": "Ein Rad, das Eindruck macht",
+   "kurz": "Ein Rad, das Eindruck macht",
+   "text": "Ein Signal überzeugt nur, wenn es für Lügner zu teuer ist: Ein schwacher Pfau kann sich so ein Rad kaum leisten.",
+   "art": "Projekt",
+   "herkunft": "Projekt Game Theory, step by step, nach dem Kurs 15.025 am MIT",
+   "credit": "Foto: Jatin Sindhu, CC BY-SA 4.0, Wikimedia Commons",
+   "alt": "Ein Pfau schlägt sein Rad",
+   "rubrik": "lektion",
+   "bild": "lektion-158.jpg",
+   "masse": [
+    960,
+    588
+   ]
+  },
+  "lektion-159": {
+   "titel": "Ein Teelöffel Stern",
+   "kurz": "Ein Teelöffel Stern",
+   "text": "Neben Sirius, dem hellen Stern unten, steht ein ausgebrannter Stern, so groß wie die Erde: Ein Teelöffel davon wiegt mehrere Tonnen.",
+   "art": "Kurs",
+   "herkunft": "Kurs ASTRON 1, Harvard College",
+   "credit": "Foto: Akira Fujii, ESA/Hubble, gemeinfrei, Wikimedia Commons",
+   "alt": "Der Winterhimmel mit dem hellen Stern Sirius",
+   "rubrik": "lektion",
+   "bild": "lektion-159.jpg",
+   "masse": [
+    960,
+    667
+   ]
+  },
+  "lektion-160": {
+   "titel": "Silber ist Beifang",
+   "kurz": "Silber ist Beifang",
+   "text": "Drei Viertel des Silbers aus Bergwerken fallen nebenbei an, wenn nach Blei, Zink, Kupfer oder Gold gegraben wird.",
+   "art": "Projekt",
+   "herkunft": "Projekt The Silver Board, nach dem World Silver Survey 2026",
+   "credit": "Foto: Alchemist-hp, CC BY-SA 3.0 de, Wikimedia Commons",
+   "alt": "Ein verzweigter Kristall aus reinem Silber",
+   "rubrik": "lektion",
+   "bild": "lektion-160.jpg",
+   "masse": [
+    960,
+    753
+   ]
+  },
+  "musikb-161": {
+   "titel": "Diamonds & Rust",
+   "kurz": "Diamonds & Rust",
+   "wer": "Joan Baez",
+   "jahr": "1975",
+   "spotify": "4O0sGJdqpHMaWz7KoVd7tb",
+   "text": "Ihr erstes Konzert gab Joan Baez im Club 47 in Cambridge, gleich beim Harvard Square. Den Club gibt es noch, er heißt heute Passim.",
+   "beleg": "https://en.wikipedia.org/wiki/Joan_Baez",
+   "rubrik": "musikb"
+  },
+  "musikb-162": {
+   "titel": "I’m Shipping Up to Boston",
+   "kurz": "I’m Shipping Up to Boston",
+   "wer": "Dropkick Murphys",
+   "jahr": "2005",
+   "spotify": "7rSERmjAT38lC5QhJ8hnQc",
+   "text": "Ein Seemann fährt nach Boston, um sein Holzbein zu suchen. Der Text lag auf einem Zettel im Nachlass von Woody Guthrie, die Band machte ein Lied daraus.",
+   "beleg": "https://en.wikipedia.org/wiki/I%27m_Shipping_Up_to_Boston",
+   "rubrik": "musikb"
+  },
+  "musikb-163": {
+   "titel": "Hot Stuff",
+   "kurz": "Hot Stuff",
+   "wer": "Donna Summer",
+   "jahr": "1979",
+   "spotify": "5at6RPZEtktP9X6mfWqsDs",
+   "text": "Donna Summer kam aus Boston und sang mit zehn zum ersten Mal in der Kirche vor. 1968 ging sie für das Musical „Hair“ nach München, dort begann ihre Karriere.",
+   "beleg": "https://en.wikipedia.org/wiki/Donna_Summer",
+   "rubrik": "musikb"
+  },
+  "musikm-164": {
+   "titel": "Smoke on the Water",
+   "kurz": "Smoke on the Water",
+   "wer": "Deep Purple",
+   "jahr": "1972",
+   "spotify": "5SAUIWdZ04OxYfJFDchC7S",
+   "text": "Eine wahre Geschichte: 1971 schoss jemand beim Konzert von Frank Zappa in Montreux mit einer Leuchtpistole, und das Casino brannte ab. Deep Purple wollte dort gerade aufnehmen.",
+   "beleg": "https://en.wikipedia.org/wiki/Smoke_on_the_Water",
+   "rubrik": "musikm"
+  },
+  "musikm-165": {
+   "titel": "The Thrill Is Gone",
+   "kurz": "The Thrill Is Gone",
+   "wer": "B.B. King",
+   "jahr": "1969",
+   "spotify": "4NQfrmGs9iQXVQI9IpRhjM",
+   "text": "Das Lied war schon 18 Jahre alt, als B.B. King es aufnahm, mit Streichern, für einen Blues ungewohnt. Es wurde einer seiner größten Erfolge und brachte ihm einen Grammy.",
+   "beleg": "https://en.wikipedia.org/wiki/The_Thrill_Is_Gone",
+   "rubrik": "musikm"
+  },
+  "forschung-166": {
+   "titel": "Ein Roboter, der taucht und fliegt",
+   "kurz": "Ein Roboter, der taucht und fliegt",
+   "wer": "Neu vom MIT",
+   "quelle": "MIT News, 9. Juli 2026",
+   "text": "Papageitaucher und Möwen können beides, jetzt kann es auch eine Maschine: Sie schwimmt unter Wasser, schlägt sich mit den Flügeln heraus und fliegt weiter. Sie wiegt weniger als 300 Gramm und soll einmal Proben aus dem Meer holen.",
+   "beleg": "https://news.mit.edu/2026/new-flapping-robot-swims-and-flies-like-diving-bird-0709",
+   "rubrik": "forschung"
+  },
+  "forschung-167": {
+   "titel": "Ein leises Rauschen für den Schlaf",
+   "kurz": "Ein leises Rauschen für den Schlaf",
+   "wer": "Neu vom MIT",
+   "quelle": "MIT News, 9. September 2026",
+   "text": "Im Schlaf spült Flüssigkeit Abfallstoffe aus dem Gehirn. Forscher am MIT konnten diese Wellen verstärken, mit ganz kurzen, sanften Rauschtönen im richtigen Moment. Ob das auch dem Gedächtnis hilft, wollen sie als Nächstes prüfen.",
+   "beleg": "https://news.mit.edu/2026/pink-noise-burst-may-mean-more-restorative-sleep-0909",
+   "rubrik": "forschung"
+  },
+  "forschung-168": {
+   "titel": "Was passiert ohne rotes Fleisch?",
+   "kurz": "Was passiert ohne rotes Fleisch?",
+   "wer": "Neu aus Harvard",
+   "quelle": "Harvard Gazette, 11. Dezember 2026",
+   "text": "Ein Zeckenbiss kann gegen rotes Fleisch allergisch machen. Forscher verglichen die Werte solcher Patienten vorher und nachher: Gewicht, Cholesterin und Blutzucker wurden besser, aber nur ein wenig. Im Schnitt nahmen sie 0,8 Kilo ab.",
+   "beleg": "https://news.harvard.edu/gazette/story/2026/12/what-happens-when-you-curb-red-meat/",
+   "rubrik": "forschung"
+  },
+  "postkarte-169": {
+   "titel": "Stillgehalten",
+   "kurz": "Stillgehalten",
+   "quelle": "Aquarell: Albrecht Dürer, 1502",
+   "alt": "Postkarte: Dürers Feldhase, dazu „Ich habe stillgehalten. Berühmt wurde Dürer.“",
+   "beleg": "https://commons.wikimedia.org/wiki/File:Albrecht_D%C3%BCrer_-_Hare,_1502_-_Google_Art_Project.jpg",
+   "rubrik": "postkarte",
+   "bild": "postkarte-169.jpg",
+   "masse": [
+    1100,
+    1162
+   ]
+  },
+  "boston-170": {
+   "titel": "Longfellow House",
+   "kurz": "Longfellow House",
+   "viertel": "Cambridge",
+   "text": "In diesem Haus von 1759 hatte George Washington sein Hauptquartier, als er Boston belagerte. Später lebte der Dichter Henry Wadsworth Longfellow fast 50 Jahre hier.",
+   "credit": "Foto: Daderot, CC BY-SA 3.0, Wikimedia Commons",
+   "alt": "Das gelbe Longfellow House in Cambridge mit weißen Säulen und schwarzen Fensterläden",
+   "beleg": "https://en.wikipedia.org/wiki/Longfellow_House%E2%80%93Washington%27s_Headquarters_National_Historic_Site",
+   "rubrik": "boston",
+   "bild": "boston-170.jpg",
+   "masse": [
+    960,
+    718
+   ]
+  },
+  "quiz-171": {
+   "titel": "1970: Ausgerechnet wer?",
+   "kurz": "1970: Ausgerechnet wer?",
+   "jahr": "1970",
+   "frage": "WM-Halbfinale gegen Italien, das Jahrhundertspiel. Wer trifft in der Nachspielzeit zum 1:1?",
+   "opts": [
+    "Uwe Seeler",
+    "Gerd Müller",
+    "Karl-Heinz Schnellinger",
+    "Wolfgang Overath"
+   ],
+   "richtig": 2,
+   "aufloesung": "Karl-Heinz Schnellinger. „Ausgerechnet Schnellinger!“, rief Ernst Huberty im Fernsehen, denn der Verteidiger spielte in Italien, beim AC Mailand.",
+   "beleg": "https://de.wikipedia.org/wiki/Jahrhundertspiel",
+   "rubrik": "quiz"
+  },
+  "quiz-172": {
+   "titel": "1980: Wo entstanden die Grünen?",
+   "kurz": "1980: Wo entstanden die Grünen?",
+   "jahr": "1980",
+   "frage": "Mitte Januar wird die Bundespartei Die Grünen gegründet. In welcher Stadt?",
+   "opts": [
+    "Karlsruhe",
+    "Freiburg",
+    "Frankfurt",
+    "Bonn"
+   ],
+   "richtig": 0,
+   "aufloesung": "In Karlsruhe, am 13. Januar 1980. Drei Jahre später saßen die Grünen im Bundestag.",
+   "beleg": "https://de.wikipedia.org/wiki/B%C3%BCndnis_90/Die_Gr%C3%BCnen",
+   "rubrik": "quiz"
+  },
+  "kultur-173": {
+   "titel": "Euridice Zaituna Kala: Daylighting",
+   "kurz": "Euridice Zaituna Kala",
+   "ort": "Kunsthalle Münster, Hafenweg 28, bis 24. Januar. Bilder auf farbigem Glas, Eintritt frei",
+   "zeiten": {
+    "2": "12 bis 18 Uhr",
+    "3": "12 bis 18 Uhr",
+    "4": "12 bis 18 Uhr",
+    "5": "12 bis 18 Uhr",
+    "6": "12 bis 18 Uhr",
+    "7": "12 bis 18 Uhr"
+   },
+   "zu": [
+    "2026-12-31",
+    "2027-01-01"
+   ],
+   "bis": "2027-01-24",
+   "beleg": "https://www.kunsthallemuenster.de/",
+   "rubrik": "kultur"
+  },
+  "kultur-174": {
+   "titel": "Krippe aus Neapel",
+   "kurz": "Krippe aus Neapel",
+   "ort": "Stadtmuseum Münster, bis 10. Januar. Über 250 Jahre alt, mit sechzehn prachtvoll gekleideten Figuren",
+   "zeiten": {
+    "2": "10 bis 18 Uhr",
+    "3": "10 bis 18 Uhr",
+    "4": "10 bis 18 Uhr",
+    "5": "10 bis 18 Uhr",
+    "6": "11 bis 18 Uhr",
+    "7": "11 bis 18 Uhr"
+   },
+   "zu": [
+    "2026-12-31",
+    "2027-01-01"
+   ],
+   "bis": "2027-01-10",
+   "beleg": "https://www.stadt-muenster.de/museum/ausstellungen",
+   "rubrik": "kultur"
   }
  },
  "plan": {
@@ -2049,37 +2330,71 @@
    "musikm": "musikm-141",
    "forschung": "forschung-144",
    "quiz": "quiz-146"
+  },
+  "2027-01-06": {
+   "boston": "b6a",
+   "musikm": "musikm-142",
+   "forschung": "forschung-145",
+   "postkarte": "postkarte-149",
+   "quiz": "quiz-147",
+   "witz": "witz-137",
+   "kultur": [
+    "kultur-153",
+    "kultur-152",
+    "e6"
+   ],
+   "konzerte": [
+    "k10",
+    "k9",
+    "konzerte-154"
+   ],
+   "harvard": "harvard-155",
+   "lektion": "lektion-158",
+   "musikb": "musikb-161"
   }
  },
  "pool": {
   "boston": [
-   "b6a",
    "b7a",
-   "b8a"
+   "b8a",
+   "boston-170"
   ],
-  "harvard": [],
-  "lektion": [],
-  "musikb": [],
+  "harvard": [
+   "harvard-156",
+   "harvard-157"
+  ],
+  "lektion": [
+   "lektion-159",
+   "lektion-160"
+  ],
+  "musikb": [
+   "musikb-162",
+   "musikb-163"
+  ],
   "musikm": [
-   "musikm-142",
-   "musikm-143"
+   "musikm-143",
+   "musikm-164",
+   "musikm-165"
   ],
   "forschung": [
-   "forschung-145"
+   "forschung-166",
+   "forschung-167",
+   "forschung-168"
   ],
   "postkarte": [
-   "postkarte-149",
    "postkarte-150",
-   "postkarte-151"
+   "postkarte-151",
+   "postkarte-169"
   ],
   "quiz": [
-   "quiz-147",
-   "quiz-148"
+   "quiz-148",
+   "quiz-171",
+   "quiz-172"
   ],
-  "witz": [
-   "witz-137"
-  ],
+  "witz": [],
   "kultur": [
+   "kultur-174",
+   "kultur-173",
    "kultur-153",
    "kultur-152"
   ],
