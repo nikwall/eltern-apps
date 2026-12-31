@@ -1,6 +1,6 @@
 {
  "erste": "2026-12-24",
- "zaehler": 174,
+ "zaehler": 188,
  "beitraege": {
   "p1": {
    "rubrik": "postkarte",
@@ -2057,6 +2057,168 @@
    "bis": "2027-01-10",
    "beleg": "https://www.stadt-muenster.de/museum/ausstellungen",
    "rubrik": "kultur"
+  },
+  "harvard-175": {
+   "titel": "50 Shades of Modern: Schätze der Houghton Library",
+   "kurz": "50 Shades of Modern",
+   "ort": "Houghton Library, Harvard Yard",
+   "wann": "Heute 10 bis 17 Uhr, bei uns 16 bis 23 Uhr",
+   "text": "Was sammelt eine Bibliothek für seltene Bücher heute? Zu sehen sind Notizen von Henry David Thoreau zu einem Schiffbruch, Porträtfotos schwarzer Amerikaner aus den 1860er- bis 1880er-Jahren, Comics und ein Roman, den 1981 ein Computer geschrieben hat. Nur noch bis 8. Januar.",
+   "eintritt": "Offen für alle",
+   "quelle": "library.harvard.edu",
+   "beleg": "https://library.harvard.edu/exhibits/50-shades-modern",
+   "rubrik": "harvard"
+  },
+  "harvard-176": {
+   "titel": "Music on a Mission: der Jazzpianist Randy Weston",
+   "kurz": "Randy Weston",
+   "ort": "Loeb Music Library, 3 Oxford Street",
+   "wann": "Heute 9 bis 17 Uhr, bei uns 15 bis 23 Uhr",
+   "text": "Der Pianist und Komponist Randy Weston wäre 2026 hundert Jahre alt geworden. Die Musikbibliothek zeigt Stücke aus seinem Nachlass: ein handgemachtes Plakat von einer Reise durch Afrika 1967, eine Einladung zu einem Fest bei Duke Ellington und eine Probe im Schnee der französischen Alpen.",
+   "eintritt": "Offen für alle",
+   "quelle": "library.harvard.edu",
+   "beleg": "https://library.harvard.edu/exhibits/music-mission",
+   "ab": "2027-01-08",
+   "bis": "2027-01-22",
+   "zu": [
+    "2027-01-09",
+    "2027-01-10",
+    "2027-01-16",
+    "2027-01-17",
+    "2027-01-18"
+   ],
+   "rubrik": "harvard"
+  },
+  "harvard-177": {
+   "titel": "Science Through Its Instruments: Wissenschaft zum Ansehen",
+   "kurz": "Alte Instrumente",
+   "ort": "Collection of Historical Scientific Instruments, Cambridge",
+   "wann": "Heute 11 bis 16 Uhr, bei uns 17 bis 22 Uhr",
+   "text": "Seit 1672 sammelt Harvard Geräte für Lehre und Forschung, mehr als 25.000 sind es heute. Die Ausstellung zeigt an ihnen, wie an der Universität geforscht, gelehrt und gelernt wurde.",
+   "eintritt": "Eintritt frei",
+   "quelle": "hmsc.harvard.edu",
+   "beleg": "https://hmsc.harvard.edu/exhibitions/",
+   "ab": "2027-01-08",
+   "bis": "2027-01-31",
+   "zu": [
+    "2027-01-09",
+    "2027-01-12",
+    "2027-01-16",
+    "2027-01-23",
+    "2027-01-30"
+   ],
+   "rubrik": "harvard"
+  },
+  "witz-178": {
+   "titel": "Der leere Platz",
+   "kurz": "Der leere Platz",
+   "text": "WM-Finale, das Stadion ist seit Monaten ausverkauft. Nur ein Platz bleibt leer. „Wer kommt denn da nicht?“, fragt einer den Mann daneben. – „Der Platz gehört meiner Frau. Sie ist leider gestorben.“ – „Das tut mir leid. Wollte denn keiner von der Familie oder den Freunden mitkommen?“ – „Nein. Die sind alle auf der Beerdigung.“",
+   "rubrik": "witz"
+  },
+  "witz-179": {
+   "titel": "Die Spende",
+   "kurz": "Die Spende",
+   "text": "Das Finanzamt ruft beim Pfarrer an: „Herr Schulte schreibt in seiner Steuererklärung, er habe Ihrer Gemeinde 10.000 Euro gespendet. Stimmt das?“ Der Pfarrer überlegt kurz: „Noch nicht. Aber er wird.“",
+   "rubrik": "witz"
+  },
+  "witz-180": {
+   "titel": "Der Hund am Skattisch",
+   "kurz": "Der Hund am Skattisch",
+   "text": "In der Kneipe spielen zwei Männer Skat, der dritte am Tisch ist ein Hund. „Donnerwetter“, sagt ein Gast, „so einen klugen Hund habe ich noch nie gesehen.“ – „So klug ist der gar nicht“, sagt der eine Spieler. „Immer wenn er ein gutes Blatt hat, wedelt er mit dem Schwanz.“",
+   "rubrik": "witz"
+  },
+  "witz-181": {
+   "titel": "Zwei Boote und ein Hubschrauber",
+   "kurz": "Zwei Boote",
+   "text": "Hochwasser im Dorf. Die Feuerwehr kommt mit dem Boot und will den Pfarrer aus der Kirche holen. „Nicht nötig“, ruft er, „der Herr wird mir helfen.“ Das zweite Boot schickt er auch weg, da steht er schon auf der Empore. Vom Kirchturm winkt er sogar den Hubschrauber weiter. Er ertrinkt. Im Himmel beschwert er sich: „Herr, warum hast du mir nicht geholfen?“ – „Ich habe dir zwei Boote und einen Hubschrauber geschickt.“",
+   "rubrik": "witz"
+  },
+  "lektion-182": {
+   "titel": "Das Weltall als Rosinenkuchen",
+   "kurz": "Das Weltall als Rosinenkuchen",
+   "text": "Im aufgehenden Rosinenkuchen rückt jede Rosine von jeder anderen weg: So dehnt sich auch das Weltall, und keine Galaxie sitzt in der Mitte.",
+   "art": "Kurs",
+   "herkunft": "Kurs ASTRON 1, Harvard College",
+   "credit": "Foto: NASA, ESA/Hubble, images.nasa.gov",
+   "alt": "Tausende bunte Galaxien vor schwarzem Himmel, aufgenommen vom Weltraumteleskop Hubble",
+   "beleg": "https://images.nasa.gov/details/GSFC_20171208_Archive_e000394",
+   "rubrik": "lektion",
+   "bild": "lektion-182.jpg",
+   "masse": [
+    1200,
+    1148
+   ]
+  },
+  "lektion-183": {
+   "titel": "107.000 Kilometer in der Stunde",
+   "kurz": "107.000 Kilometer in der Stunde",
+   "text": "Mit 30 Kilometern in der Sekunde fliegt die Erde um die Sonne, und niemand merkt etwas davon.",
+   "art": "Kurs",
+   "herkunft": "Kurs ASTRON 1, Harvard College",
+   "credit": "Foto: NASA, Apollo 17, 7. Dezember 1972, gemeinfrei",
+   "alt": "Die Erde aus dem All: Afrika, Arabien und das Eis der Antarktis unter weißen Wolken",
+   "beleg": "https://images.nasa.gov/details/as17-148-22727",
+   "rubrik": "lektion",
+   "bild": "lektion-183.jpg",
+   "masse": [
+    1200,
+    1200
+   ]
+  },
+  "musikb-184": {
+   "titel": "Moonlight in Vermont",
+   "kurz": "Moonlight in Vermont",
+   "wer": "Ella Fitzgerald & Louis Armstrong",
+   "jahr": "1956",
+   "spotify": "67kOW1UgKIbsj55JRvKobf",
+   "text": "Ein Liebeslied an Vermont, den Nachbarn von Massachusetts. Der Text reimt sich nirgends, und jede Strophe ist ein Haiku. Auf Hochzeiten in Vermont ist es oft der erste Tanz.",
+   "beleg": "https://en.wikipedia.org/wiki/Moonlight_in_Vermont_(song)",
+   "rubrik": "musikb"
+  },
+  "musikb-185": {
+   "titel": "Centerfold",
+   "kurz": "Centerfold",
+   "wer": "The J. Geils Band",
+   "jahr": "1981",
+   "spotify": "1ynmMEK1fkyiZ6Z6F3ThEt",
+   "text": "Die Band fand sich in den 60ern in Worcester, Massachusetts, und wurde in den Clubs von Boston groß. Mit diesem Lied stand sie 1982 sechs Wochen auf Platz 1 der USA.",
+   "beleg": "https://stereogum.com/2085437/the-number-ones-the-j-geils-bands-centerfold/columns/the-number-ones",
+   "rubrik": "musikb"
+  },
+  "musikm-186": {
+   "titel": "Sympathy for the Devil",
+   "kurz": "Sympathy for the Devil",
+   "wer": "The Rolling Stones",
+   "jahr": "1968",
+   "spotify": "1Ud6moTC0KyXMq1Oxfien0",
+   "text": "Marianne Faithfull gab Mick Jagger den Roman „Der Meister und Margarita“ von Bulgakow. Daraus wurde ein langsames Lied zur Gitarre und erst nach vielen Versuchen im Studio die Samba.",
+   "beleg": "https://www.udiscovermusic.com/stories/the-rolling-stones-sympathy-for-the-devil-feature/",
+   "rubrik": "musikm"
+  },
+  "forschung-187": {
+   "titel": "Der Mann unter dem Straßenpflaster",
+   "kurz": "Der Mann unter dem Straßenpflaster",
+   "wer": "Neu aus Harvard",
+   "quelle": "Harvard Gazette, 24. August 2026",
+   "text": "In Sardis in der Türkei lag eine fast 2.500 Jahre alte Marmorstatue mit dem Gesicht nach unten in einer römischen Straße, als Pflasterstein. Der junge Mann ist über zwei Meter groß und fast vollständig erhalten. Wen er zeigt, weiß noch niemand.",
+   "beleg": "https://news.harvard.edu/gazette/story/2026/08/mystery-statue-unearthed-at-sardis-archaeological-dig/",
+   "rubrik": "forschung"
+  },
+  "quiz-188": {
+   "titel": "1976: Wo sang Biermann?",
+   "kurz": "1976: Wo sang Biermann?",
+   "jahr": "1976",
+   "frage": "Wolf Biermann gibt sein erstes Konzert auf einer Reise durch den Westen. Drei Tage später bürgert die DDR ihn aus. In welcher Stadt sang er?",
+   "opts": [
+    "Hamburg",
+    "Dortmund",
+    "Frankfurt",
+    "Köln"
+   ],
+   "richtig": 3,
+   "aufloesung": "In Köln, am 13. November 1976 in der Sporthalle vor 7.000 Zuschauern. Eingeladen hatte ihn die IG Metall, der WDR übertrug live.",
+   "beleg": "https://de.wikipedia.org/wiki/Wolf_Biermann",
+   "rubrik": "quiz"
   }
  },
  "plan": {
@@ -2351,47 +2513,74 @@
    "harvard": "harvard-155",
    "lektion": "lektion-158",
    "musikb": "musikb-161"
+  },
+  "2027-01-07": {
+   "boston": "b7a",
+   "lektion": "lektion-159",
+   "musikb": "musikb-162",
+   "musikm": "musikm-143",
+   "forschung": "forschung-166",
+   "postkarte": "postkarte-150",
+   "quiz": "quiz-148",
+   "kultur": [
+    "kultur-174",
+    "kultur-173",
+    "kultur-153"
+   ],
+   "konzerte": [
+    "k10",
+    "k9",
+    "konzerte-154"
+   ],
+   "harvard": "harvard-175",
+   "witz": "witz-178"
   }
  },
  "pool": {
   "boston": [
-   "b7a",
    "b8a",
    "boston-170"
   ],
   "harvard": [
    "harvard-156",
-   "harvard-157"
+   "harvard-157",
+   "harvard-176",
+   "harvard-177"
   ],
   "lektion": [
-   "lektion-159",
-   "lektion-160"
+   "lektion-160",
+   "lektion-182",
+   "lektion-183"
   ],
   "musikb": [
-   "musikb-162",
-   "musikb-163"
+   "musikb-163",
+   "musikb-184",
+   "musikb-185"
   ],
   "musikm": [
-   "musikm-143",
    "musikm-164",
-   "musikm-165"
+   "musikm-165",
+   "musikm-186"
   ],
   "forschung": [
-   "forschung-166",
    "forschung-167",
-   "forschung-168"
+   "forschung-168",
+   "forschung-187"
   ],
   "postkarte": [
-   "postkarte-150",
    "postkarte-151",
    "postkarte-169"
   ],
   "quiz": [
-   "quiz-148",
    "quiz-171",
-   "quiz-172"
+   "quiz-172",
+   "quiz-188"
   ],
-  "witz": [],
+  "witz": [
+   "witz-179",
+   "witz-180",
+   "witz-181"
+  ],
   "kultur": [
    "kultur-174",
    "kultur-173",
