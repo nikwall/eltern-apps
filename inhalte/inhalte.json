@@ -1,6 +1,6 @@
 {
  "erste": "2026-12-24",
- "zaehler": 188,
+ "zaehler": 195,
  "beitraege": {
   "p1": {
    "rubrik": "postkarte",
@@ -2219,6 +2219,93 @@
    "aufloesung": "In Köln, am 13. November 1976 in der Sporthalle vor 7.000 Zuschauern. Eingeladen hatte ihn die IG Metall, der WDR übertrug live.",
    "beleg": "https://de.wikipedia.org/wiki/Wolf_Biermann",
    "rubrik": "quiz"
+  },
+  "harvard-189": {
+   "titel": "Recent Acquisitions: neue Schätze der Houghton Library",
+   "kurz": "Recent Acquisitions",
+   "ort": "Houghton Library, Harvard Yard",
+   "wann": "Heute 10 bis 17 Uhr, bei uns 16 bis 23 Uhr",
+   "text": "Was hat die Bibliothek für seltene Bücher neu bekommen? Zu sehen sind ein Almanach des schwarzen Forschers Benjamin Banneker von 1795 und die Alben der Tiertrainerin Emilie Vandermeersch. Sie zog mit „wunderbaren Vögeln“ durch Europa, die Rechenaufgaben lösten.",
+   "eintritt": "Offen für alle",
+   "quelle": "library.harvard.edu",
+   "beleg": "https://library.harvard.edu/exhibits/recent-acquisitions-1",
+   "ab": "2027-01-11",
+   "bis": "2027-01-29",
+   "zu": [
+    "2027-01-16",
+    "2027-01-17",
+    "2027-01-18",
+    "2027-01-23",
+    "2027-01-24"
+   ],
+   "rubrik": "harvard"
+  },
+  "lektion-190": {
+   "titel": "Die Venus ist ein Treibhaus",
+   "kurz": "Die Venus ist ein Treibhaus",
+   "text": "Merkur ist näher an der Sonne, aber die Venus ist heißer: Ihre dichte Hülle hält die Wärme fest, am Boden sind es 467 Grad.",
+   "art": "Kurs",
+   "herkunft": "Kurs ASTRON 1, Harvard College",
+   "credit": "Foto: NASA/JPL-Caltech, Mariner 10, images.nasa.gov, Ausschnitt",
+   "alt": "Die Venus vor schwarzem Himmel, ganz in helle Wolken gehüllt",
+   "beleg": "https://science.nasa.gov/venus/venus-facts/",
+   "rubrik": "lektion",
+   "bild": "lektion-190.jpg",
+   "masse": [
+    1100,
+    1096
+   ]
+  },
+  "musikb-191": {
+   "titel": "Weekend in New England",
+   "kurz": "Weekend in New England",
+   "wer": "Barry Manilow",
+   "jahr": "1976",
+   "spotify": "5XWmnuSMexMy6WRYz5rSfq",
+   "text": "Zurück in der Stadt denkt einer an das Wochenende am Meer und an den Menschen, den er dort traf. Für viele New Yorker ist die Küste hinauf nach Massachusetts der liebste kurze Ausflug zu zweit.",
+   "beleg": "https://en.wikipedia.org/wiki/Weekend_in_New_England",
+   "rubrik": "musikb"
+  },
+  "musikm-192": {
+   "titel": "Über sieben Brücken musst du gehn",
+   "kurz": "Über sieben Brücken musst du gehn",
+   "wer": "Karat",
+   "jahr": "1978",
+   "spotify": "6lhzUwb3Ggfi1tPR3YoIh6",
+   "text": "Das Original kommt aus der DDR, geschrieben für einen Fernsehfilm. Peter Maffay hörte es im Radio, besuchte Karat 1980 beim Konzert in Wiesbaden und fragte, ob er es nachspielen darf.",
+   "beleg": "https://de.wikipedia.org/wiki/%C3%9Cber_sieben_Br%C3%BCcken_mu%C3%9Ft_du_gehn",
+   "rubrik": "musikm"
+  },
+  "forschung-193": {
+   "titel": "Im Traum ein Mörder, im Leben nicht",
+   "kurz": "Im Traum ein Mörder, im Leben nicht",
+   "wer": "Neu aus Harvard",
+   "quelle": "Harvard Gazette, 10. September 2026",
+   "text": "Viele Menschen träumen, sie hätten jemanden umgebracht. Meist geht es dann gar nicht um die Tat, sondern um die Angst, erwischt zu werden. Die Traumforscherin Deirdre Barrett sagt: Ein schlechter Mensch ist man deshalb nicht. Oft steckt etwas dahinter, das im Alltag noch ungelöst ist.",
+   "beleg": "https://news.harvard.edu/gazette/story/2026/09/does-having-a-bad-dream-make-you-a-bad-person/",
+   "rubrik": "forschung"
+  },
+  "quiz-194": {
+   "titel": "1973: Gegen wen traf Netzer?",
+   "kurz": "1973: Gegen wen traf Netzer?",
+   "jahr": "1973",
+   "frage": "Pokalfinale in Düsseldorf: Günter Netzer wechselt sich in der Verlängerung selbst ein und schießt Gladbach zum Sieg. Wer war der Gegner?",
+   "opts": [
+    "Schalke 04",
+    "1. FC Köln",
+    "Bayern München",
+    "Kickers Offenbach"
+   ],
+   "richtig": 1,
+   "aufloesung": "Der 1. FC Köln. „Ich spiel dann jetzt“, sagte Netzer zu Trainer Weisweiler. Mit der zweiten Ballberührung traf er zum 2:1. Danach ging er zu Real Madrid.",
+   "beleg": "https://de.wikipedia.org/wiki/DFB-Pokal_1972/73",
+   "rubrik": "quiz"
+  },
+  "witz-195": {
+   "titel": "Fußball im Himmel",
+   "kurz": "Fußball im Himmel",
+   "text": "Zwei Freunde aus der Kreisliga versprechen sich: Wer zuerst stirbt, sagt dem anderen Bescheid, ob es im Himmel Fußball gibt. Der Stürmer stirbt zuerst. Eine Woche später hört der Torwart nachts seine Stimme: „Ich habe eine gute und eine schlechte Nachricht.“ – „Erst die gute.“ – „Es gibt hier Fußball. Herrlicher Rasen, jeden Samstag ein Spiel.“ – „Und die schlechte?“ – „Diesen Samstag stehst du im Tor.“",
+   "rubrik": "witz"
   }
  },
  "plan": {
@@ -2534,52 +2621,71 @@
    ],
    "harvard": "harvard-175",
    "witz": "witz-178"
+  },
+  "2027-01-08": {
+   "boston": "b8a",
+   "harvard": "harvard-156",
+   "lektion": "lektion-160",
+   "musikb": "musikb-163",
+   "musikm": "musikm-164",
+   "forschung": "forschung-167",
+   "postkarte": "postkarte-151",
+   "quiz": "quiz-171",
+   "witz": "witz-179",
+   "kultur": [
+    "kultur-174",
+    "kultur-173",
+    "kultur-153"
+   ],
+   "konzerte": [
+    "k10",
+    "k9",
+    "konzerte-154"
+   ]
   }
  },
  "pool": {
   "boston": [
-   "b8a",
    "boston-170"
   ],
   "harvard": [
-   "harvard-156",
    "harvard-157",
    "harvard-176",
-   "harvard-177"
+   "harvard-177",
+   "harvard-189"
   ],
   "lektion": [
-   "lektion-160",
    "lektion-182",
-   "lektion-183"
+   "lektion-183",
+   "lektion-190"
   ],
   "musikb": [
-   "musikb-163",
    "musikb-184",
-   "musikb-185"
+   "musikb-185",
+   "musikb-191"
   ],
   "musikm": [
-   "musikm-164",
    "musikm-165",
-   "musikm-186"
+   "musikm-186",
+   "musikm-192"
   ],
   "forschung": [
-   "forschung-167",
    "forschung-168",
-   "forschung-187"
+   "forschung-187",
+   "forschung-193"
   ],
   "postkarte": [
-   "postkarte-151",
    "postkarte-169"
   ],
   "quiz": [
-   "quiz-171",
    "quiz-172",
-   "quiz-188"
+   "quiz-188",
+   "quiz-194"
   ],
   "witz": [
-   "witz-179",
    "witz-180",
-   "witz-181"
+   "witz-181",
+   "witz-195"
   ],
   "kultur": [
    "kultur-174",
